@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:37:19.939674+00:00",
+  "generated_at": "2026-11-29T17:40:45.534813+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -203,58 +203,6 @@
           "country": "International",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-11-29T04:00:00-05:00",
-              "title": "Philippines @ Iran",
-              "away": "Philippines",
-              "home": "Iran",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/iran-philippines-1921206"
-            },
-            {
-              "time": "2026-11-29T07:00:00-05:00",
-              "title": "Australia @ Jordan",
-              "away": "Australia",
-              "home": "Jordan",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/jordan-australia-1921207"
-            },
-            {
-              "time": "2026-11-29T08:00:00-05:00",
-              "title": "Japan @ Qatar",
-              "away": "Japan",
-              "home": "Qatar",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/qatar-japan-1921204"
-            },
-            {
-              "time": "2026-11-29T10:30:00-05:00",
-              "title": "Portugal @ Georgia",
-              "away": "Portugal",
-              "home": "Georgia",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/georgia-portugal-1921092"
-            },
             {
               "time": "2026-11-29T11:00:00-05:00",
               "title": "South Korea @ Saudi Arabia",
@@ -780,6 +728,30 @@
               "notes": [],
               "venue": "TBD",
               "raw": "https://www.livesportsontv.com/match/texas-legends-osceola-magic-1960590"
+            },
+            {
+              "time": "2026-11-29T17:00:00-05:00",
+              "title": "Agua Caliente Clippers @ Salt Lake City Stars",
+              "away": "Agua Caliente Clippers",
+              "home": "Salt Lake City Stars",
+              "channels": [
+                "NBA App"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/salt-lake-city-stars-agua-caliente-clippers-1960591"
+            },
+            {
+              "time": "2026-11-29T18:00:00-05:00",
+              "title": "Rip City Remix @ Coachella Valley Lakers",
+              "away": "Rip City Remix",
+              "home": "Coachella Valley Lakers",
+              "channels": [
+                "NBA App"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/coachella-valley-lakers-rip-city-remix-1960592"
             }
           ]
         },
@@ -838,6 +810,19 @@
               "notes": [],
               "venue": "Henrico Sports & Events Center, Glen Allen, VA",
               "raw": "https://www.livesportsontv.com/match/vcu-florida-state-1990781"
+            },
+            {
+              "time": "2026-11-29T12:00:00-05:00",
+              "title": "North Carolina Central @ Tennessee State",
+              "away": "North Carolina Central",
+              "home": "Tennessee State",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Colonial Life Arena, Columbia, SC",
+              "raw": "https://www.livesportsontv.com/match/tennessee-state-north-carolina-central-2001728"
             },
             {
               "time": "2026-11-29T13:00:00-05:00",
@@ -903,19 +888,55 @@
               "notes": [],
               "venue": "Chace Athletic Center, Smithfield, RI",
               "raw": "https://www.livesportsontv.com/match/bryant-boston-university-1990788"
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Ice Hockey",
+      "leagues": [
+        {
+          "league": "NHL",
+          "country": "USA",
+          "gender": "male",
+          "events": [
             {
-              "time": "2026-11-29T13:00:00-05:00",
-              "title": "St. Bonaventure @ Canisius",
-              "away": "St. Bonaventure",
-              "home": "Canisius",
+              "time": "2026-11-29T14:00:00-05:00",
+              "title": "Minnesota Wild @ Chicago Blackhawks",
+              "away": "Minnesota Wild",
+              "home": "Chicago Blackhawks",
               "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
+                "Fubo Sports",
+                "Chicago Sports Network",
+                "NHL Network",
+                "Wild+",
+                "Sportsnet",
+                "Sportsnet NOW",
+                "Sportsnet+",
+                "TVA Sports"
               ],
               "notes": [],
-              "venue": "Koessler Athletic Center, Buffalo, NY",
-              "raw": "https://www.livesportsontv.com/match/canisius-st-bonaventure-1990789"
+              "venue": "United Center",
+              "raw": "https://www.livesportsontv.com/match/chicago-blackhawks-minnesota-wild-1959497"
+            },
+            {
+              "time": "2026-11-29T17:00:00-05:00",
+              "title": "Vancouver Canucks @ Boston Bruins",
+              "away": "Vancouver Canucks",
+              "home": "Boston Bruins",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "NESN",
+                "Sportsnet",
+                "Sportsnet NOW",
+                "Sportsnet+",
+                "TVA Sports"
+              ],
+              "notes": [],
+              "venue": "TD Garden",
+              "raw": "https://www.livesportsontv.com/match/boston-bruins-vancouver-canucks-1959498"
             }
           ]
         }
