@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T07:55:05.407872+00:00",
+  "generated_at": "2026-11-30T21:13:14.923756+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 60,
+  "total_events": 56,
   "sports": [
     {
       "sport": "American Football",
@@ -24,6 +24,8 @@
                 "ESPN",
                 "ESPN2",
                 "ESPN Deportes",
+                "WSOC-ABC",
+                "WMOR",
                 "TSN+",
                 "TSN1",
                 "TSN3",
@@ -39,6 +41,40 @@
       ]
     },
     {
+      "sport": "Baseball",
+      "leagues": [
+        {
+          "league": "LBPRC",
+          "events": [
+            {
+              "time": "2026-11-30T18:21:00-05:00",
+              "title": "Criollos Caguas @ Indios de Mayaguez",
+              "away": "Criollos Caguas",
+              "home": "Indios de Mayaguez",
+              "channels": [
+                "ViX"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/indios-de-mayaguez-criollos-caguas-1988504"
+            },
+            {
+              "time": "2026-11-30T18:21:00-05:00",
+              "title": "Leones de Ponce @ San Juan",
+              "away": "Leones de Ponce",
+              "home": "San Juan",
+              "channels": [
+                "ViX"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/san-juan-leones-de-ponce-1988505"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "sport": "Basketball",
       "leagues": [
         {
@@ -46,71 +82,6 @@
           "country": "International",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-11-30T11:30:00-05:00",
-              "title": "Estonia @ Finland",
-              "away": "Estonia",
-              "home": "Finland",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/finland-estonia-1921327"
-            },
-            {
-              "time": "2026-11-30T12:00:00-05:00",
-              "title": "Slovenia @ Hungary",
-              "away": "Slovenia",
-              "home": "Hungary",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/hungary-slovenia-1921330"
-            },
-            {
-              "time": "2026-11-30T12:30:00-05:00",
-              "title": "Latvia @ Israel",
-              "away": "Latvia",
-              "home": "Israel",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/israel-latvia-1921331"
-            },
-            {
-              "time": "2026-11-30T13:30:00-05:00",
-              "title": "Poland @ Germany",
-              "away": "Poland",
-              "home": "Germany",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/germany-poland-1921329"
-            },
-            {
-              "time": "2026-11-30T14:00:00-05:00",
-              "title": "Netherlands @ Croatia",
-              "away": "Netherlands",
-              "home": "Croatia",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/croatia-netherlands-1921326"
-            },
             {
               "time": "2026-11-30T14:30:00-05:00",
               "title": "Sweden @ France",
@@ -171,19 +142,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-11-30T12:00:00-05:00",
-              "title": "Southwestern Adventist @ Texas A&M-CC",
-              "away": "Southwestern Adventist",
-              "home": "Texas A&M-CC",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Hilliard Center, Corpus Christi, TX",
-              "raw": "https://www.livesportsontv.com/match/texas-am-cc-southwestern-adventist-1990849"
-            },
             {
               "time": "2026-11-30T18:30:00-05:00",
               "title": "Rider @ UConn",
@@ -301,6 +259,19 @@
               "notes": [],
               "venue": "CFSB Center, Murray, KY",
               "raw": "https://www.livesportsontv.com/match/murray-state-washington-state-1990865"
+            },
+            {
+              "time": "2026-11-30T20:00:00-05:00",
+              "title": "Western Illinois @ Houston Christian",
+              "away": "Western Illinois",
+              "home": "Houston Christian",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Sharp Gymnasium, Houston, TX",
+              "raw": "https://www.livesportsontv.com/match/houston-christian-western-illinois-1990866"
             }
           ]
         },
@@ -601,6 +572,30 @@
       ]
     },
     {
+      "sport": "Gymnastics",
+      "leagues": [
+        {
+          "league": "Artistic Gymnastics World Championships",
+          "country": "International",
+          "gender": "mixed",
+          "events": [
+            {
+              "time": "2026-11-30T21:00:00-05:00",
+              "title": "Artistic Gymnastics World Championships",
+              "away": null,
+              "home": null,
+              "channels": [
+                "Peacock"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/artistic-gymnastics-world-championships-2001916"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "sport": "Ice Hockey",
       "leagues": [
         {
@@ -608,24 +603,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-11-30T13:00:00-05:00",
-              "title": "Ottawa Senators @ Nashville Predators",
-              "away": "Ottawa Senators",
-              "home": "Nashville Predators",
-              "channels": [
-                "Fubo Sports",
-                "NHL Network",
-                "Scripps 66",
-                "Sportsnet+",
-                "TSN+",
-                "RDS",
-                "TSN5"
-              ],
-              "notes": [],
-              "venue": "Bridgestone Arena",
-              "raw": "https://www.livesportsontv.com/match/nashville-predators-ottawa-senators-1960046"
-            },
             {
               "time": "2026-11-30T19:00:00-05:00",
               "title": "Carolina Hurricanes @ New York Rangers",
@@ -756,26 +733,6 @@
           ]
         },
         {
-          "league": "Ekstraklasa",
-          "country": "Poland",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-11-30T13:00:00-05:00",
-              "title": "Cracovia Kraków @ Korona Kielce",
-              "away": "Cracovia Kraków",
-              "home": "Korona Kielce",
-              "channels": [
-                "beIN SPORTS Xtra",
-                "beIN SPORTS Xtra (Canada)"
-              ],
-              "notes": [],
-              "venue": "Exbud Arena",
-              "raw": "https://www.livesportsontv.com/match/korona-kielce-cracovia-krakow-1901738"
-            }
-          ]
-        },
-        {
           "league": "La Liga",
           "country": "Spain",
           "gender": "male",
@@ -799,23 +756,42 @@
           ]
         },
         {
-          "league": "Serie A",
+          "league": "Liga Portugal",
+          "country": "Portugal",
+          "gender": "male",
           "events": [
             {
-              "time": "2026-11-30T12:30:00-05:00",
-              "title": "Atalanta @ Lecce",
-              "away": "Atalanta",
-              "home": "Lecce",
+              "time": "2026-11-30T15:15:00-05:00",
+              "title": "Sporting Braga @ Casa Pia",
+              "away": "Sporting Braga",
+              "home": "Casa Pia",
               "channels": [
-                "Paramount+ (US)",
-                "NBC Universo",
-                "TeleXitos",
-                "DAZN Canada"
+                "beIN SPORTS 4"
               ],
               "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/lecce-atalanta-1899146"
+              "venue": "Estadio Municipal de Rio Maior (Rio Maior Lisbon, Portugal)",
+              "raw": "https://www.livesportsontv.com/match/casa-pia-sporting-braga-1922446"
             },
+            {
+              "time": "2026-11-30T15:15:00-05:00",
+              "title": "Famalicão @ Benfica",
+              "away": "Famalicão",
+              "home": "Benfica",
+              "channels": [
+                "beIN Sport USA",
+                "beIN Sport USA Espanol",
+                "beIN Sport Canada",
+                "beIN Sport Canada Espanol"
+              ],
+              "notes": [],
+              "venue": "Estadio da Luz (Lisbon, Portugal)",
+              "raw": "https://www.livesportsontv.com/match/benfica-famalicao-1922451"
+            }
+          ]
+        },
+        {
+          "league": "Serie A",
+          "events": [
             {
               "time": "2026-11-30T14:45:00-05:00",
               "title": "AC Milan @ Cagliari",
@@ -941,24 +917,11 @@
               "notes": [],
               "venue": "Betty Lou Mays Field, Waco",
               "raw": "https://www.livesportsontv.com/match/baylor-colorado-2001669"
-            },
-            {
-              "time": "2026-11-30T21:00:00-05:00",
-              "title": "Grand Canyon @ San Francisco",
-              "away": "Grand Canyon",
-              "home": "San Francisco",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "San Francisco, CA",
-              "raw": "https://www.livesportsontv.com/match/san-francisco-grand-canyon-1988618"
             }
           ]
         }
       ]
     }
   ],
-  "parsed_from": "jsonld:60 match pages"
+  "parsed_from": "jsonld:56 match pages"
 }
