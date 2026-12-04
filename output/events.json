@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:53:05.466206+00:00",
+  "generated_at": "2026-12-04T23:47:50.695586+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -92,18 +92,6 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-04T12:05:00-05:00",
-              "title": "Herbert Hoover - South Charleston",
-              "away": null,
-              "home": null,
-              "channels": [
-                "SportsNet Pittsburgh"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/herbert-hoover-south-charleston-2002590"
-            },
-            {
               "time": "2026-12-04T19:00:00-05:00",
               "title": "George Washington - Martinsburg",
               "away": null,
@@ -152,20 +140,6 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-04T16:15:00-05:00",
-              "title": "Sierra Canyon - Archbishop Stepinac",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Sling TV",
-                "NBA TV",
-                "NBA TV Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/sierra-canyon-archbishop-stepinac-2002644"
-            },
-            {
               "time": "2026-12-04T20:00:00-05:00",
               "title": "Papillion La Vista (MO) - Liberty (MO)",
               "away": null,
@@ -185,18 +159,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-04T16:00:00-05:00",
-              "title": "Jarvis Christian @ Prairie View A&M",
-              "away": "Jarvis Christian",
-              "home": "Prairie View A&M",
-              "channels": [
-                "SWAC TV"
-              ],
-              "notes": [],
-              "venue": "William J. Nicks Building, Prairie View, TX",
-              "raw": "https://www.livesportsontv.com/match/prairie-view-am-jarvis-christian-1998342"
-            },
             {
               "time": "2026-12-04T18:00:00-05:00",
               "title": "Grambling State @ Tennessee State",
@@ -320,6 +282,19 @@
               "notes": [],
               "venue": "Leo D. Mahoney Arena, Fairfield, CT",
               "raw": "https://www.livesportsontv.com/match/fairfield-manhattan-1991901"
+            },
+            {
+              "time": "2026-12-04T19:00:00-05:00",
+              "title": "Quinnipiac @ Iona",
+              "away": "Quinnipiac",
+              "home": "Iona",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Hynes Athletics Center, New Rochelle, NY",
+              "raw": "https://www.livesportsontv.com/match/iona-quinnipiac-1991902"
             }
           ]
         },
@@ -441,69 +416,10 @@
           ]
         },
         {
-          "league": "Super League Basketball",
-          "country": "United Kingdom",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-04T14:30:00-05:00",
-              "title": "Manchester Basketball @ Caledonia Gladiators",
-              "away": "Manchester Basketball",
-              "home": "Caledonia Gladiators",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/caledonia-gladiators-manchester-basketball-1955137"
-            },
-            {
-              "time": "2026-12-04T14:30:00-05:00",
-              "title": "Sheffield Sharks @ Leicester Riders",
-              "away": "Sheffield Sharks",
-              "home": "Leicester Riders",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/leicester-riders-sheffield-sharks-1955138"
-            }
-          ]
-        },
-        {
           "league": "Women's College Basketball",
           "country": "USA",
           "gender": "female",
           "events": [
-            {
-              "time": "2026-12-04T11:00:00-05:00",
-              "title": "Marquette @ Xavier",
-              "away": "Marquette",
-              "home": "Xavier",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Cintas Center, Cincinnati, OH",
-              "raw": "https://www.livesportsontv.com/match/xavier-marquette-1991891"
-            },
-            {
-              "time": "2026-12-04T14:00:00-05:00",
-              "title": "Providence @ St. John's",
-              "away": "Providence",
-              "home": "St. John's",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Carnesecca Arena, Queens, NY",
-              "raw": "https://www.livesportsontv.com/match/st-johns-providence-1991892"
-            },
             {
               "time": "2026-12-04T18:30:00-05:00",
               "title": "Ball State @ Cincinnati",
@@ -606,6 +522,32 @@
               "notes": [],
               "venue": "Baxter Arena, Omaha, NE",
               "raw": "https://www.livesportsontv.com/match/nebraska-omaha-stephen-f-austin-1997974"
+            },
+            {
+              "time": "2026-12-04T20:00:00-05:00",
+              "title": "Schreiner @ Tarleton State",
+              "away": "Schreiner",
+              "home": "Tarleton State",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "EECU Center, Stephenville, TX",
+              "raw": "https://www.livesportsontv.com/match/tarleton-state-schreiner-1992309"
+            },
+            {
+              "time": "2026-12-04T21:00:00-05:00",
+              "title": "Boise State @ San Francisco",
+              "away": "Boise State",
+              "home": "San Francisco",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "The Sobrato Center, San Francisco, CA",
+              "raw": "https://www.livesportsontv.com/match/san-francisco-boise-state-1991912"
             }
           ]
         }
@@ -813,6 +755,57 @@
               "notes": [],
               "venue": "Mullins Center, Amherst, MA",
               "raw": "https://www.livesportsontv.com/match/umass-amherst-northeastern-1997963"
+            },
+            {
+              "time": "2026-12-04T19:00:00-05:00",
+              "title": "UMass Lowell @ Boston College",
+              "away": "UMass Lowell",
+              "home": "Boston College",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Conte Forum, Chestnut Hill, MA",
+              "raw": "https://www.livesportsontv.com/match/boston-college-umass-lowell-1997964"
+            },
+            {
+              "time": "2026-12-04T19:00:00-05:00",
+              "title": "Miami (OH) @ Western Michigan",
+              "away": "Miami (OH)",
+              "home": "Western Michigan",
+              "channels": [
+                "NCHC.tv"
+              ],
+              "notes": [],
+              "venue": "Harry W. Lawson Ice Arena, Kalamazoo, MI",
+              "raw": "https://www.livesportsontv.com/match/western-michigan-miami-oh-1997965"
+            },
+            {
+              "time": "2026-12-04T19:00:00-05:00",
+              "title": "St. Lawrence @ Quinnipiac",
+              "away": "St. Lawrence",
+              "home": "Quinnipiac",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "M&T Bank Arena, Hamden, CT",
+              "raw": "https://www.livesportsontv.com/match/quinnipiac-st-lawrence-1997966"
+            },
+            {
+              "time": "2026-12-04T19:00:00-05:00",
+              "title": "Harvard @ Rensselaer",
+              "away": "Harvard",
+              "home": "Rensselaer",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Houston Field House, Troy, NY",
+              "raw": "https://www.livesportsontv.com/match/rensselaer-harvard-1997967"
             }
           ]
         },
