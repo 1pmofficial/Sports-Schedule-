@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:27:26.796784+00:00",
+  "generated_at": "2026-12-05T17:02:50.172576+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -169,6 +169,18 @@
               "notes": [],
               "venue": "TBD",
               "raw": "https://www.livesportsontv.com/match/palmer-ridge-timnath-2003330"
+            },
+            {
+              "time": "2026-12-05T12:00:00-05:00",
+              "title": "CHSAA Class 3A",
+              "away": null,
+              "home": null,
+              "channels": [
+                "Altitude"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/chsaa-class-3a-2003651"
             },
             {
               "time": "2026-12-05T14:00:00-05:00",
@@ -552,26 +564,6 @@
           ]
         },
         {
-          "league": "Tauihi Basketball",
-          "country": "New Zealand",
-          "gender": "female",
-          "events": [
-            {
-              "time": "2026-12-05T01:30:00-05:00",
-              "title": "Tokomanawa Queens - Mainland Pouakai",
-              "away": null,
-              "home": null,
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/tokomanawa-queens-mainland-pouakai-2003166"
-            }
-          ]
-        },
-        {
           "league": "Women's College Basketball",
           "country": "USA",
           "gender": "female",
@@ -879,6 +871,39 @@
               "notes": [],
               "venue": "T-Mobile Arena",
               "raw": "https://www.livesportsontv.com/match/vegas-golden-knights-winnipeg-jets-1963127"
+            },
+            {
+              "time": "2026-12-05T20:00:00-05:00",
+              "title": "Philadelphia Flyers @ Minnesota Wild",
+              "away": "Philadelphia Flyers",
+              "home": "Minnesota Wild",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "NBC Sports Philadelphia",
+                "Wild+",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Grand Casino Arena",
+              "raw": "https://www.livesportsontv.com/match/minnesota-wild-philadelphia-flyers-1963128"
+            },
+            {
+              "time": "2026-12-05T22:00:00-05:00",
+              "title": "Utah Mammoth @ Los Angeles Kings",
+              "away": "Utah Mammoth",
+              "home": "Los Angeles Kings",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Utah 16",
+                "Angels Broadcast Television",
+                "Mammoth+",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Crypto.com Arena",
+              "raw": "https://www.livesportsontv.com/match/los-angeles-kings-utah-mammoth-1963129"
             }
           ]
         }
@@ -892,30 +917,6 @@
           "country": "Turkiye",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-05T05:00:00-05:00",
-              "title": "Pinar Karsiyaka @ Esenler Erokspor",
-              "away": "Pinar Karsiyaka",
-              "home": "Esenler Erokspor",
-              "channels": [
-                "DAZN US"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/esenler-erokspor-pinar-karsiyaka-1945030"
-            },
-            {
-              "time": "2026-12-05T07:30:00-05:00",
-              "title": "Bahcesehir Kol. @ Petkim Spor",
-              "away": "Bahcesehir Kol.",
-              "home": "Petkim Spor",
-              "channels": [
-                "DAZN US"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/petkim-spor-bahcesehir-kol-1945033"
-            },
             {
               "time": "2026-12-05T10:00:00-05:00",
               "title": "Bursaspor @ Merkezefendi",
