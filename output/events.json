@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T19:41:22.093246+00:00",
+  "generated_at": "2026-12-17T23:32:15.022250+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 60,
+  "total_events": 53,
   "sports": [
     {
       "sport": "American Football",
@@ -12,20 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-17T16:00:00-05:00",
-              "title": "Muenster - Shiner",
-              "away": null,
-              "home": null,
-              "channels": [
-                "MyNetworkTV",
-                "CW 33",
-                "CW 39"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/muenster-shiner-2007238"
-            },
             {
               "time": "2026-12-17T20:00:00-05:00",
               "title": "Gunter - Columbus",
@@ -66,6 +52,28 @@
               "notes": [],
               "venue": "SoFi Stadium",
               "raw": "https://www.livesportsontv.com/match/los-angeles-chargers-san-francisco-49ers-1894912"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Baseball",
+      "leagues": [
+        {
+          "league": "LBPRC",
+          "events": [
+            {
+              "time": "2026-12-17T18:21:00-05:00",
+              "title": "Cangrejeros @ Gigantes de Carolina",
+              "away": "Cangrejeros",
+              "home": "Gigantes de Carolina",
+              "channels": [
+                "ViX"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/gigantes-de-carolina-cangrejeros-1988532"
             }
           ]
         }
@@ -117,19 +125,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-17T14:00:00-05:00",
-              "title": "Judson University @ IU Indianapolis",
-              "away": "Judson University",
-              "home": "IU Indianapolis",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "James T. Morris Arena, Indianapolis, IN",
-              "raw": "https://www.livesportsontv.com/match/iu-indianapolis-judson-university-1998964"
-            },
             {
               "time": "2026-12-17T18:00:00-05:00",
               "title": "Illinois State @ Murray State",
@@ -248,6 +243,19 @@
               "notes": [],
               "venue": "Burr Gymnasium, Washington, DC",
               "raw": "https://www.livesportsontv.com/match/howard-north-carolina-at-1998514"
+            },
+            {
+              "time": "2026-12-17T20:30:00-05:00",
+              "title": "Champion Christian @ Central Arkansas",
+              "away": "Champion Christian",
+              "home": "Central Arkansas",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Farris Center, Conway, AR",
+              "raw": "https://www.livesportsontv.com/match/central-arkansas-champion-christian-1998508"
             }
           ]
         },
@@ -317,34 +325,6 @@
           "country": "USA",
           "gender": "female",
           "events": [
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Sam Houston @ Texas A&M",
-              "away": "Sam Houston",
-              "home": "Texas A&M",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "SEC Network +"
-              ],
-              "notes": [],
-              "venue": "Reed Arena, College Station, TX",
-              "raw": "https://www.livesportsontv.com/match/texas-am-sam-houston-1998486"
-            },
-            {
-              "time": "2026-12-17T16:00:00-05:00",
-              "title": "Jacksonville @ University of Georgia",
-              "away": "Jacksonville",
-              "home": "University of Georgia",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "SEC Network +"
-              ],
-              "notes": [],
-              "venue": "Stegeman Coliseum, Athens, GA",
-              "raw": "https://www.livesportsontv.com/match/university-of-georgia-jacksonville-1998487"
-            },
             {
               "time": "2026-12-17T17:00:00-05:00",
               "title": "Jackson State @ Auburn",
@@ -453,6 +433,31 @@
               "notes": [],
               "venue": "Kirby Sports Center, Easton, PA",
               "raw": "https://www.livesportsontv.com/match/lafayette-penn-state-brandywine-1998965"
+            },
+            {
+              "time": "2026-12-17T18:00:00-05:00",
+              "title": "Lyon College @ Central Arkansas",
+              "away": "Lyon College",
+              "home": "Central Arkansas",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Farris Center (Conway, AR)",
+              "raw": "https://www.livesportsontv.com/match/central-arkansas-lyon-college-2007253"
+            },
+            {
+              "time": "2026-12-17T18:30:00-05:00",
+              "title": "Thomas (GA) @ Florida A&M",
+              "away": "Thomas (GA)",
+              "home": "Florida A&M",
+              "channels": [
+                "SWAC TV"
+              ],
+              "notes": [],
+              "venue": "Al Lawson Center, Tallahassee, FL",
+              "raw": "https://www.livesportsontv.com/match/florida-am-thomas-ga-1998496"
             }
           ]
         }
@@ -796,176 +801,113 @@
       "sport": "Soccer",
       "leagues": [
         {
-          "league": "UEFA Conference League",
-          "country": "International",
+          "league": "English League Cup",
+          "country": "England",
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Getafe @ Ajax",
-              "away": "Getafe",
-              "home": "Ajax",
+              "time": "2026-12-17T17:00:00-05:00",
+              "title": "Semifinal Draw",
+              "away": null,
+              "home": null,
               "channels": [
-                "Paramount+ (US)",
-                "ViX",
-                "DAZN Canada"
+                "Paramount+ (US)"
               ],
               "notes": [],
-              "venue": "Johan Cruijff ArenA (Amsterdam, Netherlands)",
-              "raw": "https://www.livesportsontv.com/match/ajax-getafe-1960158"
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/semifinal-draw-2009326"
+            }
+          ]
+        },
+        {
+          "league": "Major Arena Soccer League",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-17T22:05:00-05:00",
+              "title": "Empire Strykers - Utica City FC",
+              "away": null,
+              "home": null,
+              "channels": [
+                "CBS Sports Golazo Network",
+                "Victory+"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/empire-strykers-utica-city-fc-2002594"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Volleyball",
+      "leagues": [
+        {
+          "league": "Women's College Volleyball",
+          "country": "USA",
+          "gender": "female",
+          "events": [
+            {
+              "time": "2026-12-17T18:30:00-05:00",
+              "title": "Penn State @ Louisville",
+              "away": "Penn State",
+              "home": "Louisville",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ESPN",
+                "TSN+"
+              ],
+              "notes": [],
+              "venue": "Alamodome, San Antonio, Texas",
+              "raw": "https://www.livesportsontv.com/match/louisville-penn-state-2006495"
             },
             {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Lincoln Red Imps @ Monaco",
-              "away": "Lincoln Red Imps",
-              "home": "Monaco",
+              "time": "2026-12-17T21:00:00-05:00",
+              "title": "Wisconsin @ Pittsburgh",
+              "away": "Wisconsin",
+              "home": "Pittsburgh",
               "channels": [
-                "Paramount+ (US)",
-                "ViX",
-                "DAZN Canada"
+                "Sling TV",
+                "ESPN Unlimited",
+                "ESPN",
+                "TSN+"
               ],
               "notes": [],
-              "venue": "Stade Louis II, Monaco (Monaco, France)",
-              "raw": "https://www.livesportsontv.com/match/monaco-lincoln-red-imps-1960160"
-            },
+              "venue": "Alamodome, San Antonio, Texas",
+              "raw": "https://www.livesportsontv.com/match/pittsburgh-wisconsin-2006343"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Wintersports",
+      "leagues": [
+        {
+          "league": "Curling",
+          "country": "International",
+          "gender": "mixed",
+          "events": [
             {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Trabzonspor @ Red Star Belgrade",
-              "away": "Trabzonspor",
-              "home": "Red Star Belgrade",
+              "time": "2026-12-17T19:00:00-05:00",
+              "title": "Grand Slam of Curling Players' Cup",
+              "away": null,
+              "home": null,
               "channels": [
-                "Paramount+ (US)",
-                "ViX",
-                "DAZN Canada"
+                "Sportsnet East",
+                "Sportsnet NOW"
               ],
               "notes": [],
-              "venue": "Stadion Rajko Mitic (Belgrade, Serbia)",
-              "raw": "https://www.livesportsontv.com/match/red-star-belgrade-trabzonspor-1960163"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Kairat @ FC Twente",
-              "away": "Kairat",
-              "home": "FC Twente",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "De Grolsch Veste (Enschede, Netherlands)",
-              "raw": "https://www.livesportsontv.com/match/fc-twente-kairat-1960166"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Riga @ Borac Banja Luka",
-              "away": "Riga",
-              "home": "Borac Banja Luka",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "Banja Luka Stadium (Banja Luka, Bosnia and Herzegovina)",
-              "raw": "https://www.livesportsontv.com/match/borac-banja-luka-riga-1960167"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "FC Iberia 1999 @ Jablonec",
-              "away": "FC Iberia 1999",
-              "home": "Jablonec",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "Stadion Strelnice (Jablonec nad Nisou, Czechia)",
-              "raw": "https://www.livesportsontv.com/match/jablonec-fc-iberia-1999-1960170"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Sint-Truiden @ Lugano",
-              "away": "Sint-Truiden",
-              "home": "Lugano",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "AIL Arena (Lugano, Switzerland)",
-              "raw": "https://www.livesportsontv.com/match/lugano-sint-truiden-1961373"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Brighton & Hove Albion @ Panathinaikos",
-              "away": "Brighton & Hove Albion",
-              "home": "Panathinaikos",
-              "channels": [
-                "Paramount+ (US)",
-                "CBS Sports Network",
-                "ViX",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "Apostolos Nikolaidis Stadium (Athens, Greece)",
-              "raw": "https://www.livesportsontv.com/match/panathinaikos-brighton-hove-albion-1961378"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Mjällby AIF @ Atalanta",
-              "away": "Mjällby AIF",
-              "home": "Atalanta",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "New Balance Arena (Bergamo, Italy)",
-              "raw": "https://www.livesportsontv.com/match/atalanta-mjallby-aif-1961463"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Egnatia Rrogozhinë @ Sporting Braga",
-              "away": "Egnatia Rrogozhinë",
-              "home": "Sporting Braga",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "Estadio Municipal de Braga (Braga, Portugal)",
-              "raw": "https://www.livesportsontv.com/match/sporting-braga-egnatia-rrogozhine-1961464"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Hajduk Split @ FC Midtjylland",
-              "away": "Hajduk Split",
-              "home": "FC Midtjylland",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "MCH Arena (Herning, Denmark)",
-              "raw": "https://www.livesportsontv.com/match/fc-midtjylland-hajduk-split-1961465"
-            },
-            {
-              "time": "2026-12-17T15:00:00-05:00",
-              "title": "Brann @ Gent",
-              "away": "Brann",
-              "home": "Gent",
-              "channels": [
-                "Paramount+ (US)",
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "Planet Group Arena (Ghent, Belgium)",
-              "raw": "https://www.livesportsontv.com/match/gent-brann-1961466"
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/grand-slam-of-curling-players-cup-2005288"
             }
           ]
         }
       ]
     }
   ],
-  "parsed_from": "jsonld:60 match pages"
+  "parsed_from": "jsonld:53 match pages"
 }
