@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:11:56.488646+00:00",
+  "generated_at": "2026-12-17T19:41:22.093246+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -13,24 +13,14 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-17T12:00:00-05:00",
-              "title": "Canadian - Jefferson",
-              "away": null,
-              "home": null,
-              "channels": [
-                "MyNetworkTV"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/canadian-jefferson-2007237"
-            },
-            {
               "time": "2026-12-17T16:00:00-05:00",
               "title": "Muenster - Shiner",
               "away": null,
               "home": null,
               "channels": [
-                "MyNetworkTV"
+                "MyNetworkTV",
+                "CW 33",
+                "CW 39"
               ],
               "notes": [],
               "venue": "TBD",
@@ -42,7 +32,9 @@
               "away": null,
               "home": null,
               "channels": [
-                "MyNetworkTV"
+                "MyNetworkTV",
+                "CW 33",
+                "CW 39"
               ],
               "notes": [],
               "venue": "TBD",
@@ -326,70 +318,6 @@
           "gender": "female",
           "events": [
             {
-              "time": "2026-12-17T11:00:00-05:00",
-              "title": "University of Delaware @ Stony Brook",
-              "away": "University of Delaware",
-              "home": "Stony Brook",
-              "channels": [
-                "SNY",
-                "FloSports"
-              ],
-              "notes": [],
-              "venue": "Stony Brook Arena, Stony Brook, NY",
-              "raw": "https://www.livesportsontv.com/match/stony-brook-university-of-delaware-1998482"
-            },
-            {
-              "time": "2026-12-17T11:00:00-05:00",
-              "title": "Alice Lloyd @ Morehead State",
-              "away": "Alice Lloyd",
-              "home": "Morehead State",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Ellis T. Johnson Arena, Morehead, KY",
-              "raw": "https://www.livesportsontv.com/match/morehead-state-alice-lloyd-1998483"
-            },
-            {
-              "time": "2026-12-17T11:00:00-05:00",
-              "title": "Campbell @ East Carolina",
-              "away": "Campbell",
-              "home": "East Carolina",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Williams Arena at Minges Coliseum, Greenville, NC",
-              "raw": "https://www.livesportsontv.com/match/east-carolina-campbell-1998484"
-            },
-            {
-              "time": "2026-12-17T12:00:00-05:00",
-              "title": "Eastern Illinois @ DePaul",
-              "away": "Eastern Illinois",
-              "home": "DePaul",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Wintrust Arena, Chicago, IL",
-              "raw": "https://www.livesportsontv.com/match/depaul-eastern-illinois-1998485"
-            },
-            {
-              "time": "2026-12-17T12:00:00-05:00",
-              "title": "Delaware State @ Wisconsin",
-              "away": "Delaware State",
-              "home": "Wisconsin",
-              "channels": [
-                "Big Ten Plus"
-              ],
-              "notes": [],
-              "venue": "Kohl Center, Madison, WI",
-              "raw": "https://www.livesportsontv.com/match/wisconsin-delaware-state-1998526"
-            },
-            {
               "time": "2026-12-17T15:00:00-05:00",
               "title": "Sam Houston @ Texas A&M",
               "away": "Sam Houston",
@@ -458,6 +386,73 @@
               "notes": [],
               "venue": "Carmichael Arena, Chapel Hill, NC",
               "raw": "https://www.livesportsontv.com/match/north-carolina-georgia-tech-1998491"
+            },
+            {
+              "time": "2026-12-17T18:00:00-05:00",
+              "title": "Nicholls @ Houston Christian",
+              "away": "Nicholls",
+              "home": "Houston Christian",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Sharp Gymnasium, Houston, TX",
+              "raw": "https://www.livesportsontv.com/match/houston-christian-nicholls-1998492"
+            },
+            {
+              "time": "2026-12-17T18:00:00-05:00",
+              "title": "NC State @ Florida State",
+              "away": "NC State",
+              "home": "Florida State",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ACC Network X"
+              ],
+              "notes": [],
+              "venue": "Donald L. Tucker Center, Tallahassee, FL",
+              "raw": "https://www.livesportsontv.com/match/florida-state-nc-state-1998493"
+            },
+            {
+              "time": "2026-12-17T18:00:00-05:00",
+              "title": "Duquesne @ Akron",
+              "away": "Duquesne",
+              "home": "Akron",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "James A. Rhodes Arena, Akron, OH",
+              "raw": "https://www.livesportsontv.com/match/akron-duquesne-1998494"
+            },
+            {
+              "time": "2026-12-17T18:00:00-05:00",
+              "title": "Norfolk State @ Florida",
+              "away": "Norfolk State",
+              "home": "Florida",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "SEC Network +"
+              ],
+              "notes": [],
+              "venue": "Tower Hill Arena, Gainesville, FL",
+              "raw": "https://www.livesportsontv.com/match/florida-norfolk-state-1998495"
+            },
+            {
+              "time": "2026-12-17T18:00:00-05:00",
+              "title": "Penn State Brandywine @ Lafayette",
+              "away": "Penn State Brandywine",
+              "home": "Lafayette",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Kirby Sports Center, Easton, PA",
+              "raw": "https://www.livesportsontv.com/match/lafayette-penn-state-brandywine-1998965"
             }
           ]
         }
@@ -777,25 +772,6 @@
           ]
         },
         {
-          "league": "SPHL",
-          "country": "USA",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-17T11:30:00-05:00",
-              "title": "Quad City Storm @ Peoria Rivermen",
-              "away": "Quad City Storm",
-              "home": "Peoria Rivermen",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/peoria-rivermen-quad-city-storm-2006055"
-            }
-          ]
-        },
-        {
           "league": "WHL",
           "country": "Canada",
           "gender": "male",
@@ -959,6 +935,32 @@
               "notes": [],
               "venue": "Estadio Municipal de Braga (Braga, Portugal)",
               "raw": "https://www.livesportsontv.com/match/sporting-braga-egnatia-rrogozhine-1961464"
+            },
+            {
+              "time": "2026-12-17T15:00:00-05:00",
+              "title": "Hajduk Split @ FC Midtjylland",
+              "away": "Hajduk Split",
+              "home": "FC Midtjylland",
+              "channels": [
+                "Paramount+ (US)",
+                "ViX"
+              ],
+              "notes": [],
+              "venue": "MCH Arena (Herning, Denmark)",
+              "raw": "https://www.livesportsontv.com/match/fc-midtjylland-hajduk-split-1961465"
+            },
+            {
+              "time": "2026-12-17T15:00:00-05:00",
+              "title": "Brann @ Gent",
+              "away": "Brann",
+              "home": "Gent",
+              "channels": [
+                "Paramount+ (US)",
+                "ViX"
+              ],
+              "notes": [],
+              "venue": "Planet Group Arena (Ghent, Belgium)",
+              "raw": "https://www.livesportsontv.com/match/gent-brann-1961466"
             }
           ]
         }
