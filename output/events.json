@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:04:58.616135+00:00",
+  "generated_at": "2026-12-19T11:52:45.776722+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -184,7 +184,9 @@
               "away": null,
               "home": null,
               "channels": [
+                "Sling TV",
                 "MyNetworkTV",
+                "NBC",
                 "CW 33",
                 "CW 39"
               ],
@@ -645,40 +647,10 @@
           ]
         },
         {
-          "league": "NBL",
-          "events": [
-            {
-              "time": "2026-12-19T04:00:00-05:00",
-              "title": "Sydney Kings @ South East Melbourne",
-              "away": "Sydney Kings",
-              "home": "South East Melbourne",
-              "channels": [
-                "Sling TV",
-                "NBA TV"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/south-east-melbourne-sydney-kings-1900618"
-            }
-          ]
-        },
-        {
           "league": "Women's College Basketball",
           "country": "USA",
           "gender": "female",
           "events": [
-            {
-              "time": "2026-12-19T00:30:00-05:00",
-              "title": "San Francisco @ Ball State",
-              "away": "San Francisco",
-              "home": "Ball State",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "Seabury Hall, Makawao, HI",
-              "raw": "https://www.livesportsontv.com/match/ball-state-san-francisco-1998853"
-            },
             {
               "time": "2026-12-19T11:00:00-05:00",
               "title": "North Carolina Central @ Florida International",
@@ -792,6 +764,18 @@
               "notes": [],
               "venue": "UD Arena, Dayton, OH",
               "raw": "https://www.livesportsontv.com/match/dayton-purdue-1999044"
+            },
+            {
+              "time": "2026-12-19T13:00:00-05:00",
+              "title": "Colgate @ Le Moyne",
+              "away": "Colgate",
+              "home": "Le Moyne",
+              "channels": [
+                "NEC Front Row"
+              ],
+              "notes": [],
+              "venue": "Ted Grant Court, Syracuse, NY",
+              "raw": "https://www.livesportsontv.com/match/le-moyne-colgate-1999046"
             }
           ]
         }
@@ -816,6 +800,18 @@
               "notes": [],
               "venue": "TBD",
               "raw": "https://www.livesportsontv.com/match/rochester-americans-hamilton-1926076"
+            },
+            {
+              "time": "2026-12-19T16:00:00-05:00",
+              "title": "Springfield Thunderbirds @ Charlotte Checkers",
+              "away": "Springfield Thunderbirds",
+              "home": "Charlotte Checkers",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/charlotte-checkers-springfield-thunderbirds-1926077"
             }
           ]
         },
