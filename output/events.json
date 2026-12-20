@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:44:06.988907+00:00",
+  "generated_at": "2026-12-20T16:04:24.832585+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -235,58 +235,6 @@
           "country": "Spain",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-20T06:00:00-05:00",
-              "title": "Basquet Girona @ Manresa",
-              "away": "Basquet Girona",
-              "home": "Manresa",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/manresa-basquet-girona-1950009"
-            },
-            {
-              "time": "2026-12-20T06:00:00-05:00",
-              "title": "Leyma Coruna @ Obradoiro CAB",
-              "away": "Leyma Coruna",
-              "home": "Obradoiro CAB",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/obradoiro-cab-leyma-coruna-1950010"
-            },
-            {
-              "time": "2026-12-20T06:30:00-05:00",
-              "title": "Tenerife @ Valencia",
-              "away": "Tenerife",
-              "home": "Valencia",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/valencia-tenerife-1950011"
-            },
-            {
-              "time": "2026-12-20T06:30:00-05:00",
-              "title": "MoraBanc Andorra @ Saski Baskonia",
-              "away": "MoraBanc Andorra",
-              "home": "Saski Baskonia",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/saski-baskonia-morabanc-andorra-1950013"
-            },
             {
               "time": "2026-12-20T11:00:00-05:00",
               "title": "Barcelona @ Bilbao",
@@ -797,17 +745,56 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-20T09:00:00-05:00",
-              "title": "London Lions @ Surrey 89ers",
-              "away": "London Lions",
-              "home": "Surrey 89ers",
+              "time": "2026-12-20T10:00:00-05:00",
+              "title": "Newcastle Eagles @ Manchester Basketball",
+              "away": "Newcastle Eagles",
+              "home": "Manchester Basketball",
               "channels": [
                 "DAZN US",
                 "DAZN Canada"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/surrey-89ers-london-lions-1955160"
+              "raw": "https://www.livesportsontv.com/match/manchester-basketball-newcastle-eagles-1955153"
+            },
+            {
+              "time": "2026-12-20T11:00:00-05:00",
+              "title": "Cheshire Phoenix @ Leicester Riders",
+              "away": "Cheshire Phoenix",
+              "home": "Leicester Riders",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/leicester-riders-cheshire-phoenix-1955154"
+            },
+            {
+              "time": "2026-12-20T11:00:00-05:00",
+              "title": "Bristol Flyers @ Liverpool",
+              "away": "Bristol Flyers",
+              "home": "Liverpool",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/liverpool-bristol-flyers-1955155"
+            },
+            {
+              "time": "2026-12-20T11:00:00-05:00",
+              "title": "Caledonia Gladiators @ Sheffield Sharks",
+              "away": "Caledonia Gladiators",
+              "home": "Sheffield Sharks",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/sheffield-sharks-caledonia-gladiators-1955156"
             }
           ]
         },
@@ -942,6 +929,31 @@
               "notes": [],
               "venue": "TD Arena, Charleston, SC",
               "raw": "https://www.livesportsontv.com/match/college-of-charleston-richmond-1999654"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "leagues": [
+        {
+          "league": "Süper Lig",
+          "country": "Turkiye",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-20T10:00:00-05:00",
+              "title": "Bahcesehir Kol. @ Anadolu Efes",
+              "away": "Bahcesehir Kol.",
+              "home": "Anadolu Efes",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/anadolu-efes-bahcesehir-kol-1945040"
             }
           ]
         }
