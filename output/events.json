@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:16:00.213246+00:00",
+  "generated_at": "2026-12-21T14:55:20.422165+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -63,6 +63,7 @@
                 "ESPN Unlimited",
                 "NFL+",
                 "NFL Network",
+                "ABC",
                 "ESPN",
                 "ESPN2",
                 "ESPN Deportes",
@@ -469,16 +470,16 @@
             },
             {
               "time": "2026-12-21T14:00:00-05:00",
-              "title": "San Diego Clippers - Windy City Bulls",
-              "away": null,
-              "home": null,
+              "title": "Windy City Bulls @ Agua Caliente Clippers",
+              "away": "Windy City Bulls",
+              "home": "Agua Caliente Clippers",
               "channels": [
                 "Sling TV",
                 "NBA TV"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/san-diego-clippers-windy-city-bulls-2010089"
+              "raw": "https://www.livesportsontv.com/match/agua-caliente-clippers-windy-city-bulls-2010089"
             },
             {
               "time": "2026-12-21T14:30:00-05:00",
@@ -496,9 +497,9 @@
             },
             {
               "time": "2026-12-21T16:30:00-05:00",
-              "title": "Austin Spurs - Osceola Magic",
-              "away": null,
-              "home": null,
+              "title": "Osceola Magic @ Austin Spurs",
+              "away": "Osceola Magic",
+              "home": "Austin Spurs",
               "channels": [
                 "Sling TV",
                 "NBA TV",
@@ -689,6 +690,28 @@
       ]
     },
     {
+      "sport": "Golf",
+      "leagues": [
+        {
+          "league": "WTGL",
+          "events": [
+            {
+              "time": "2026-12-21T20:00:00-05:00",
+              "title": "Los Angeles Golf Club - Motor City Golf Club",
+              "away": null,
+              "home": null,
+              "channels": [
+                "ION"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/los-angeles-golf-club-motor-city-golf-club-1992562"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "sport": "Ice Hockey",
       "leagues": [
         {
@@ -805,26 +828,6 @@
     {
       "sport": "Soccer",
       "leagues": [
-        {
-          "league": "A-League",
-          "country": "Australia",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-21T03:00:00-05:00",
-              "title": "Central Coast Mariners @ Macarthur",
-              "away": "Central Coast Mariners",
-              "home": "Macarthur",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Campbelltown Stadium",
-              "raw": "https://www.livesportsontv.com/match/macarthur-central-coast-mariners-1929877"
-            }
-          ]
-        },
         {
           "league": "CONCACAF Champions Cup",
           "country": "International",
