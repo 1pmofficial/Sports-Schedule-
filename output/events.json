@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T07:04:42.365036+00:00",
+  "generated_at": "2026-12-23T14:47:57.370008+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 60,
+  "total_events": 58,
   "sports": [
     {
       "sport": "American Football",
@@ -779,19 +779,6 @@
           "gender": "mixed",
           "events": [
             {
-              "time": "2026-12-23T07:40:00-05:00",
-              "title": "Trofee Veldrijden",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Sling TV",
-                "HBO Max (US)"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/trofee-veldrijden-2006344"
-            },
-            {
               "time": "2026-12-23T09:00:00-05:00",
               "title": "Trofee Veldrijden",
               "away": null,
@@ -960,60 +947,47 @@
               "raw": "https://www.livesportsontv.com/match/al-ahli-al-nassr-2010241"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "sport": "Wintersports",
+      "leagues": [
         {
-          "league": "Women's College Soccer",
-          "country": "USA",
-          "gender": "female",
+          "league": "Alpine World Cup",
+          "country": "International",
+          "gender": "mixed",
           "events": [
             {
-              "time": "2026-12-23T15:30:00-05:00",
-              "title": "Boise State @ New Mexico",
-              "away": "Boise State",
-              "home": "New Mexico",
+              "time": "2026-12-23T11:45:00-05:00",
+              "title": "Slalom (Men) - Race 1",
+              "away": null,
+              "home": null,
               "channels": [
-                "Sling TV",
-                "USA Network"
+                "Peacock",
+                "CBC Gem"
               ],
               "notes": [],
-              "venue": "San Juan Capistrano, California",
-              "raw": "https://www.livesportsontv.com/match/new-mexico-boise-state-2000669"
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/slalom-m-race-1-1994981"
             },
             {
-              "time": "2026-12-23T17:30:00-05:00",
-              "title": "UTSA @ Air Force",
-              "away": "UTSA",
-              "home": "Air Force",
+              "time": "2026-12-23T15:00:00-05:00",
+              "title": "Slalom (Men) - Race 2",
+              "away": null,
+              "home": null,
               "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN"
+                "Peacock",
+                "CBC Gem"
               ],
               "notes": [],
-              "venue": "Fort Worth, Texas",
-              "raw": "https://www.livesportsontv.com/match/air-force-utsa-2004709"
-            },
-            {
-              "time": "2026-12-23T21:00:00-05:00",
-              "title": "Liberty @ New Mexico",
-              "away": "Liberty",
-              "home": "New Mexico",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "ESPN Deportes",
-                "TSN+",
-                "TSN3"
-              ],
-              "notes": [],
-              "venue": "Frisco, Texas",
-              "raw": "https://www.livesportsontv.com/match/new-mexico-liberty-2004710"
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/slalom-m-race-2-1994982"
             }
           ]
         }
       ]
     }
   ],
-  "parsed_from": "jsonld:60 match pages"
+  "parsed_from": "jsonld:58 match pages"
 }
