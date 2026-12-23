@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T14:47:57.370008+00:00",
+  "generated_at": "2026-12-23T20:34:31.311126+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 58,
+  "total_events": 44,
   "sports": [
     {
       "sport": "American Football",
@@ -139,58 +139,6 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-23T11:45:00-05:00",
-              "title": "Joventut Badalona @ Bnei Herzliya",
-              "away": "Joventut Badalona",
-              "home": "Bnei Herzliya",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/bnei-herzliya-joventut-badalona-1932726"
-            },
-            {
-              "time": "2026-12-23T12:00:00-05:00",
-              "title": "Cibona @ Galatasaray",
-              "away": "Cibona",
-              "home": "Galatasaray",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/galatasaray-cibona-1928627"
-            },
-            {
-              "time": "2026-12-23T12:00:00-05:00",
-              "title": "Strasbourg @ Legia Warsawa",
-              "away": "Strasbourg",
-              "home": "Legia Warsawa",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/legia-warsawa-strasbourg-1928628"
-            },
-            {
-              "time": "2026-12-23T12:30:00-05:00",
-              "title": "Telekom Baskets Bonn @ FC Porto",
-              "away": "Telekom Baskets Bonn",
-              "home": "FC Porto",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/fc-porto-telekom-baskets-bonn-1932727"
-            },
-            {
               "time": "2026-12-23T14:00:00-05:00",
               "title": "Hapoel Holon @ Cholet",
               "away": "Hapoel Holon",
@@ -288,18 +236,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-23T13:00:00-05:00",
-              "title": "NJIT @ Wagner",
-              "away": "NJIT",
-              "home": "Wagner",
-              "channels": [
-                "NEC Front Row"
-              ],
-              "notes": [],
-              "venue": "Spiro Sports Center, Staten Island, NY",
-              "raw": "https://www.livesportsontv.com/match/wagner-njit-2000627"
-            },
             {
               "time": "2026-12-23T14:00:00-05:00",
               "title": "Ohio @ Robert Morris",
@@ -681,117 +617,6 @@
               "raw": "https://www.livesportsontv.com/match/los-angeles-clippers-golden-state-warriors-1950833"
             }
           ]
-        },
-        {
-          "league": "Women's College Basketball",
-          "country": "USA",
-          "gender": "female",
-          "events": [
-            {
-              "time": "2026-12-23T12:00:00-05:00",
-              "title": "Xavier @ Seton Hall",
-              "away": "Xavier",
-              "home": "Seton Hall",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Walsh Gymnasium, South Orange, NJ",
-              "raw": "https://www.livesportsontv.com/match/seton-hall-xavier-2000624"
-            },
-            {
-              "time": "2026-12-23T12:00:00-05:00",
-              "title": "Providence @ Georgetown",
-              "away": "Providence",
-              "home": "Georgetown",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "McDonough Arena, Washington, DC",
-              "raw": "https://www.livesportsontv.com/match/georgetown-providence-2000625"
-            },
-            {
-              "time": "2026-12-23T12:00:00-05:00",
-              "title": "Norfolk State @ High Point",
-              "away": "Norfolk State",
-              "home": "High Point",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Qubein Center, High Point, NC",
-              "raw": "https://www.livesportsontv.com/match/high-point-norfolk-state-2000626"
-            },
-            {
-              "time": "2026-12-23T13:00:00-05:00",
-              "title": "UConn @ Villanova",
-              "away": "UConn",
-              "home": "Villanova",
-              "channels": [
-                "Peacock",
-                "NBC Sports Network"
-              ],
-              "notes": [],
-              "venue": "Finneran Pavilion, Villanova, PA",
-              "raw": "https://www.livesportsontv.com/match/villanova-uconn-2000628"
-            },
-            {
-              "time": "2026-12-23T13:00:00-05:00",
-              "title": "Incarnate Word @ SMU",
-              "away": "Incarnate Word",
-              "home": "SMU",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ACC Network X"
-              ],
-              "notes": [],
-              "venue": "Moody Coliseum (Dallas), Dallas, TX",
-              "raw": "https://www.livesportsontv.com/match/smu-incarnate-word-2000629"
-            },
-            {
-              "time": "2026-12-23T13:00:00-05:00",
-              "title": "Colorado State @ Loyola Chicago",
-              "away": "Colorado State",
-              "home": "Loyola Chicago",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Gentile Arena, Chicago, IL",
-              "raw": "https://www.livesportsontv.com/match/loyola-chicago-colorado-state-2000630"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Cycling",
-      "leagues": [
-        {
-          "league": "Cyclo-cross",
-          "country": "International",
-          "gender": "mixed",
-          "events": [
-            {
-              "time": "2026-12-23T09:00:00-05:00",
-              "title": "Trofee Veldrijden",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Sling TV",
-                "HBO Max (US)"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/trofee-veldrijden-2006732"
-            }
-          ]
         }
       ]
     },
@@ -924,33 +749,6 @@
       ]
     },
     {
-      "sport": "Soccer",
-      "leagues": [
-        {
-          "league": "Saudi Super Cup",
-          "country": "Saudi Arabia",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-23T11:00:00-05:00",
-              "title": "Al Nassr @ Al Ahli",
-              "away": "Al Nassr",
-              "home": "Al Ahli",
-              "channels": [
-                "Sling TV",
-                "FOX Deportes",
-                "FOX Sports 2",
-                "FOX One"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/al-ahli-al-nassr-2010241"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "sport": "Wintersports",
       "leagues": [
         {
@@ -958,19 +756,6 @@
           "country": "International",
           "gender": "mixed",
           "events": [
-            {
-              "time": "2026-12-23T11:45:00-05:00",
-              "title": "Slalom (Men) - Race 1",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Peacock",
-                "CBC Gem"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/slalom-m-race-1-1994981"
-            },
             {
               "time": "2026-12-23T15:00:00-05:00",
               "title": "Slalom (Men) - Race 2",
@@ -989,5 +774,5 @@
       ]
     }
   ],
-  "parsed_from": "jsonld:58 match pages"
+  "parsed_from": "jsonld:44 match pages"
 }
