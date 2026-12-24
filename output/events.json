@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T16:20:28.327443+00:00",
+  "generated_at": "2026-12-24T21:56:10.397781+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 5,
+  "total_events": 2,
   "sports": [
     {
       "sport": "American Football",
@@ -12,23 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-24T14:30:00-05:00",
-              "title": "Wyoming @ Tulane",
-              "away": "Wyoming",
-              "home": "Tulane",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "ESPN Deportes",
-                "TSN+",
-                "TSN2"
-              ],
-              "notes": [],
-              "venue": "University Stadium (NM), Albuquerque, NM",
-              "raw": "https://www.livesportsontv.com/match/tulane-wyoming-1966694"
-            },
             {
               "time": "2026-12-24T19:00:00-05:00",
               "title": "San Diego State @ UNLV",
@@ -75,61 +58,7 @@
           ]
         }
       ]
-    },
-    {
-      "sport": "Equestrian",
-      "leagues": [
-        {
-          "league": "Horse Racing",
-          "country": "International",
-          "gender": "mixed",
-          "events": [
-            {
-              "time": "2026-12-24T12:00:00-05:00",
-              "title": "America's Day at the Races",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Sling TV",
-                "FOX Sports 2",
-                "FOX One",
-                "FOX Sports Racing"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/americas-day-at-the-races-2006093"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Fighting",
-      "leagues": [
-        {
-          "league": "Boxing",
-          "country": "International",
-          "gender": "mixed",
-          "events": [
-            {
-              "time": "2026-12-24T14:00:00-05:00",
-              "title": "Cedric Doumbe @ Jake Paul",
-              "away": "Cedric Doumbe",
-              "home": "Jake Paul",
-              "channels": [
-                "Prime Video (US)",
-                "DAZN US",
-                "DAZN Canada",
-                "Prime Video (CA)"
-              ],
-              "notes": [],
-              "venue": "Coca-Cola Arena, Dubai",
-              "raw": "https://www.livesportsontv.com/match/jake-paul-cedric-doumbe-2007562"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "parsed_from": "jsonld:5 match pages"
+  "parsed_from": "jsonld:2 match pages"
 }
