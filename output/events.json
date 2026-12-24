@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T20:34:31.311126+00:00",
+  "generated_at": "2026-12-24T01:20:41.187261+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 44,
+  "total_events": 31,
   "sports": [
     {
       "sport": "American Football",
@@ -12,40 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-23T14:00:00-05:00",
-              "title": "Louisiana @ Jacksonville State",
-              "away": "Louisiana",
-              "home": "Jacksonville State",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "ESPN Deportes",
-                "TSN+",
-                "TSN3"
-              ],
-              "notes": [],
-              "venue": "Caesars Superdome, New Orleans, LA",
-              "raw": "https://www.livesportsontv.com/match/jacksonville-state-louisiana-1966690"
-            },
-            {
-              "time": "2026-12-23T17:30:00-05:00",
-              "title": "UTSA @ Air Force",
-              "away": "UTSA",
-              "home": "Air Force",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "ESPN Deportes",
-                "TSN+",
-                "TSN3"
-              ],
-              "notes": [],
-              "venue": "Amon G. Carter Stadium, Fort Worth, TX",
-              "raw": "https://www.livesportsontv.com/match/air-force-utsa-1966691"
-            },
             {
               "time": "2026-12-23T19:30:00-05:00",
               "title": "Stanford @ Oregon State",
@@ -134,87 +100,6 @@
       "sport": "Basketball",
       "leagues": [
         {
-          "league": "Basketball Champions League",
-          "country": "International",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-23T14:00:00-05:00",
-              "title": "Hapoel Holon @ Cholet",
-              "away": "Hapoel Holon",
-              "home": "Cholet",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/cholet-hapoel-holon-1932715"
-            },
-            {
-              "time": "2026-12-23T14:00:00-05:00",
-              "title": "Subotica @ RASTA Vechta II",
-              "away": "Subotica",
-              "home": "RASTA Vechta II",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/rasta-vechta-ii-subotica-1973306"
-            },
-            {
-              "time": "2026-12-23T14:30:00-05:00",
-              "title": "Reggiana @ Pardubice",
-              "away": "Reggiana",
-              "home": "Pardubice",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/pardubice-reggiana-1932708"
-            },
-            {
-              "time": "2026-12-23T14:30:00-05:00",
-              "title": "Juventus @ Unicaja",
-              "away": "Juventus",
-              "home": "Unicaja",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/unicaja-juventus-1932709"
-            }
-          ]
-        },
-        {
-          "league": "High School Basketball",
-          "country": "USA",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-23T17:30:00-05:00",
-              "title": "City of Palms Classic",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN U",
-                "ESPN2"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/city-of-palms-classic-2009485"
-            }
-          ]
-        },
-        {
           "league": "LNB",
           "events": [
             {
@@ -236,73 +121,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-23T14:00:00-05:00",
-              "title": "Ohio @ Robert Morris",
-              "away": "Ohio",
-              "home": "Robert Morris",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "UPMC Events Center, Moon Township, PA",
-              "raw": "https://www.livesportsontv.com/match/robert-morris-ohio-2000631"
-            },
-            {
-              "time": "2026-12-23T15:00:00-05:00",
-              "title": "Georgetown @ UConn",
-              "away": "Georgetown",
-              "home": "UConn",
-              "channels": [
-                "Peacock",
-                "NBC Sports Network"
-              ],
-              "notes": [],
-              "venue": "PeoplesBank Arena, Hartford, CT",
-              "raw": "https://www.livesportsontv.com/match/uconn-georgetown-2000632"
-            },
-            {
-              "time": "2026-12-23T15:30:00-05:00",
-              "title": "New Mexico @ Boise State",
-              "away": "New Mexico",
-              "home": "Boise State",
-              "channels": [
-                "Sling TV",
-                "USA Network"
-              ],
-              "notes": [],
-              "venue": "Pavilion (CA), San Juan Capistrano, CA",
-              "raw": "https://www.livesportsontv.com/match/boise-state-new-mexico-2000633"
-            },
-            {
-              "time": "2026-12-23T18:00:00-05:00",
-              "title": "Marquette @ Butler",
-              "away": "Marquette",
-              "home": "Butler",
-              "channels": [
-                "Sling TV",
-                "FOX Sports 1",
-                "FOX One",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "Hinkle Fieldhouse, Indianapolis, IN",
-              "raw": "https://www.livesportsontv.com/match/butler-marquette-2000634"
-            },
-            {
-              "time": "2026-12-23T18:00:00-05:00",
-              "title": "Santa Clara @ Oregon State",
-              "away": "Santa Clara",
-              "home": "Oregon State",
-              "channels": [
-                "Sling TV",
-                "USA Network"
-              ],
-              "notes": [],
-              "venue": "Pavilion (CA), San Juan Capistrano, CA",
-              "raw": "https://www.livesportsontv.com/match/oregon-state-santa-clara-2000635"
-            },
             {
               "time": "2026-12-23T19:00:00-05:00",
               "title": "West Virginia Tech @ Marshall",
@@ -747,32 +565,7 @@
           ]
         }
       ]
-    },
-    {
-      "sport": "Wintersports",
-      "leagues": [
-        {
-          "league": "Alpine World Cup",
-          "country": "International",
-          "gender": "mixed",
-          "events": [
-            {
-              "time": "2026-12-23T15:00:00-05:00",
-              "title": "Slalom (Men) - Race 2",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Peacock",
-                "CBC Gem"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/slalom-m-race-2-1994982"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "parsed_from": "jsonld:44 match pages"
+  "parsed_from": "jsonld:31 match pages"
 }
