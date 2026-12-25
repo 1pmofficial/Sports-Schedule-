@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T10:12:42.444943+00:00",
+  "generated_at": "2026-12-25T17:37:26.804626+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 12,
+  "total_events": 9,
   "sports": [
     {
       "sport": "American Football",
@@ -192,69 +192,6 @@
       ]
     },
     {
-      "sport": "Cycling",
-      "leagues": [
-        {
-          "league": "Cyclo-cross",
-          "country": "International",
-          "gender": "mixed",
-          "events": [
-            {
-              "time": "2026-12-25T07:40:00-05:00",
-              "title": "Superprestige",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Sling TV",
-                "HBO Max (US)"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/cyclo-cross-superprestige-2006891"
-            },
-            {
-              "time": "2026-12-25T09:10:00-05:00",
-              "title": "Superprestige",
-              "away": null,
-              "home": null,
-              "channels": [
-                "Sling TV",
-                "HBO Max (US)"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/cyclo-cross-superprestige-2006896"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Equestrian",
-      "leagues": [
-        {
-          "league": "Horse Racing",
-          "country": "International",
-          "gender": "mixed",
-          "events": [
-            {
-              "time": "2026-12-25T07:30:00-05:00",
-              "title": "Riyadh Season Horse Racing",
-              "away": null,
-              "home": null,
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/riyadh-season-horse-racing-2007778"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "sport": "Soccer",
       "leagues": [
         {
@@ -280,5 +217,5 @@
       ]
     }
   ],
-  "parsed_from": "jsonld:12 match pages"
+  "parsed_from": "jsonld:9 match pages"
 }
