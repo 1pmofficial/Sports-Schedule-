@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T17:37:26.804626+00:00",
+  "generated_at": "2026-12-25T22:44:05.650158+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 9,
+  "total_events": 5,
   "sports": [
     {
       "sport": "American Football",
@@ -12,27 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-25T13:00:00-05:00",
-              "title": "Green Bay Packers @ Chicago Bears",
-              "away": "Green Bay Packers",
-              "home": "Chicago Bears",
-              "channels": [
-                "NFL+",
-                "NBC 5 Chicago",
-                "Netflix (US)",
-                "WGBA-NBC",
-                "WTMJ-NBC",
-                "TSN+",
-                "RDS",
-                "TSN1",
-                "TSN3",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "Soldier Field",
-              "raw": "https://www.livesportsontv.com/match/chicago-bears-green-bay-packers-1894929"
-            },
             {
               "time": "2026-12-25T16:30:00-05:00",
               "title": "Buffalo Bills @ Denver Broncos",
@@ -87,48 +66,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-25T12:00:00-05:00",
-              "title": "San Antonio Spurs @ New York Knicks",
-              "away": "San Antonio Spurs",
-              "home": "New York Knicks",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ABC",
-                "ESPN",
-                "ESPN2",
-                "ESPN Deportes",
-                "Disney+",
-                "TSN+",
-                "TSN4",
-                "TSN5",
-                "TSN"
-              ],
-              "notes": [],
-              "venue": "New York Madison Square Garden",
-              "raw": "https://www.livesportsontv.com/match/new-york-knicks-san-antonio-spurs-1948255"
-            },
-            {
-              "time": "2026-12-25T14:30:00-05:00",
-              "title": "Miami Heat @ Boston Celtics",
-              "away": "Miami Heat",
-              "home": "Boston Celtics",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ABC",
-                "ESPN",
-                "ESPN Deportes",
-                "TSN+",
-                "TSN4",
-                "TSN5",
-                "TSN"
-              ],
-              "notes": [],
-              "venue": "Boston TD Garden",
-              "raw": "https://www.livesportsontv.com/match/boston-celtics-miami-heat-1948256"
-            },
             {
               "time": "2026-12-25T17:00:00-05:00",
               "title": "Philadelphia 76ers @ Los Angeles Lakers",
@@ -190,32 +127,7 @@
           ]
         }
       ]
-    },
-    {
-      "sport": "Soccer",
-      "leagues": [
-        {
-          "league": "Süper Lig",
-          "country": "Turkiye",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-25T11:00:00-05:00",
-              "title": "Trabzonspor @ Bahcesehir Kol.",
-              "away": "Trabzonspor",
-              "home": "Bahcesehir Kol.",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/bahcesehir-kol-trabzonspor-1970506"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "parsed_from": "jsonld:9 match pages"
+  "parsed_from": "jsonld:5 match pages"
 }
