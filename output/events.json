@@ -1,35 +1,12 @@
 {
-  "generated_at": "2026-12-24T21:56:10.397781+00:00",
+  "generated_at": "2026-12-25T02:23:23.564829+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 2,
+  "total_events": 1,
   "sports": [
     {
       "sport": "American Football",
       "leagues": [
-        {
-          "league": "College Football",
-          "country": "USA",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-24T19:00:00-05:00",
-              "title": "San Diego State @ UNLV",
-              "away": "San Diego State",
-              "home": "UNLV",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "TSN+",
-                "TSN2"
-              ],
-              "notes": [],
-              "venue": "Clarence T.C. Ching Athletics Complex, Honolulu, HI",
-              "raw": "https://www.livesportsontv.com/match/unlv-san-diego-state-1966695"
-            }
-          ]
-        },
         {
           "league": "NFL",
           "country": "USA",
@@ -60,5 +37,5 @@
       ]
     }
   ],
-  "parsed_from": "jsonld:2 match pages"
+  "parsed_from": "jsonld:1 match pages"
 }
