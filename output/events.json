@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T02:23:23.564829+00:00",
+  "generated_at": "2026-12-25T10:12:42.444943+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 1,
+  "total_events": 12,
   "sports": [
     {
       "sport": "American Football",
@@ -13,13 +13,56 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-24T20:15:00-05:00",
-              "title": "Houston Texans @ Philadelphia Eagles",
-              "away": "Houston Texans",
-              "home": "Philadelphia Eagles",
+              "time": "2026-12-25T13:00:00-05:00",
+              "title": "Green Bay Packers @ Chicago Bears",
+              "away": "Green Bay Packers",
+              "home": "Chicago Bears",
               "channels": [
-                "Prime Video (US)",
                 "NFL+",
+                "NBC 5 Chicago",
+                "Netflix (US)",
+                "WGBA-NBC",
+                "WTMJ-NBC",
+                "TSN+",
+                "RDS",
+                "TSN1",
+                "TSN3",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "Soldier Field",
+              "raw": "https://www.livesportsontv.com/match/chicago-bears-green-bay-packers-1894929"
+            },
+            {
+              "time": "2026-12-25T16:30:00-05:00",
+              "title": "Buffalo Bills @ Denver Broncos",
+              "away": "Buffalo Bills",
+              "home": "Denver Broncos",
+              "channels": [
+                "NFL+",
+                "Netflix (US)",
+                "KUSA-NBC",
+                "TSN+",
+                "RDS",
+                "TSN1",
+                "TSN3",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "Empower Field at Mile High",
+              "raw": "https://www.livesportsontv.com/match/denver-broncos-buffalo-bills-1894930"
+            },
+            {
+              "time": "2026-12-25T20:15:00-05:00",
+              "title": "Los Angeles Rams @ Seattle Seahawks",
+              "away": "Los Angeles Rams",
+              "home": "Seattle Seahawks",
+              "channels": [
+                "Sling TV",
+                "NFL+",
+                "FOX",
+                "FOX Deportes",
+                "FOX One",
                 "TSN+",
                 "RDS",
                 "TSN1",
@@ -29,13 +72,213 @@
                 "DAZN Canada"
               ],
               "notes": [],
-              "venue": "Lincoln Financial Field",
-              "raw": "https://www.livesportsontv.com/match/philadelphia-eagles-houston-texans-1894928"
+              "venue": "Lumen Field",
+              "raw": "https://www.livesportsontv.com/match/seattle-seahawks-los-angeles-rams-1894931"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Basketball",
+      "leagues": [
+        {
+          "league": "NBA",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-25T12:00:00-05:00",
+              "title": "San Antonio Spurs @ New York Knicks",
+              "away": "San Antonio Spurs",
+              "home": "New York Knicks",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "ESPN",
+                "ESPN2",
+                "ESPN Deportes",
+                "Disney+",
+                "TSN+",
+                "TSN4",
+                "TSN5",
+                "TSN"
+              ],
+              "notes": [],
+              "venue": "New York Madison Square Garden",
+              "raw": "https://www.livesportsontv.com/match/new-york-knicks-san-antonio-spurs-1948255"
+            },
+            {
+              "time": "2026-12-25T14:30:00-05:00",
+              "title": "Miami Heat @ Boston Celtics",
+              "away": "Miami Heat",
+              "home": "Boston Celtics",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "ESPN",
+                "ESPN Deportes",
+                "TSN+",
+                "TSN4",
+                "TSN5",
+                "TSN"
+              ],
+              "notes": [],
+              "venue": "Boston TD Garden",
+              "raw": "https://www.livesportsontv.com/match/boston-celtics-miami-heat-1948256"
+            },
+            {
+              "time": "2026-12-25T17:00:00-05:00",
+              "title": "Philadelphia 76ers @ Los Angeles Lakers",
+              "away": "Philadelphia 76ers",
+              "home": "Los Angeles Lakers",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "ESPN",
+                "ESPN Deportes",
+                "TSN+",
+                "TSN4",
+                "TSN5",
+                "TSN"
+              ],
+              "notes": [],
+              "venue": "Los Angeles Crypto.com Arena",
+              "raw": "https://www.livesportsontv.com/match/los-angeles-lakers-philadelphia-76ers-1948257"
+            },
+            {
+              "time": "2026-12-25T20:00:00-05:00",
+              "title": "Oklahoma City Thunder @ Minnesota Timberwolves",
+              "away": "Oklahoma City Thunder",
+              "home": "Minnesota Timberwolves",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "ESPN",
+                "ESPN Deportes",
+                "Sportsnet",
+                "Sportsnet One",
+                "Sportsnet NOW"
+              ],
+              "notes": [],
+              "venue": "Minneapolis Target Center",
+              "raw": "https://www.livesportsontv.com/match/minnesota-timberwolves-oklahoma-city-thunder-1948258"
+            },
+            {
+              "time": "2026-12-25T22:30:00-05:00",
+              "title": "Denver Nuggets @ Golden State Warriors",
+              "away": "Denver Nuggets",
+              "home": "Golden State Warriors",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "ESPN",
+                "ESPN Deportes",
+                "Sportsnet",
+                "Sportsnet One",
+                "Sportsnet NOW"
+              ],
+              "notes": [],
+              "venue": "San Francisco Chase Center",
+              "raw": "https://www.livesportsontv.com/match/golden-state-warriors-denver-nuggets-1948259"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Cycling",
+      "leagues": [
+        {
+          "league": "Cyclo-cross",
+          "country": "International",
+          "gender": "mixed",
+          "events": [
+            {
+              "time": "2026-12-25T07:40:00-05:00",
+              "title": "Superprestige",
+              "away": null,
+              "home": null,
+              "channels": [
+                "Sling TV",
+                "HBO Max (US)"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/cyclo-cross-superprestige-2006891"
+            },
+            {
+              "time": "2026-12-25T09:10:00-05:00",
+              "title": "Superprestige",
+              "away": null,
+              "home": null,
+              "channels": [
+                "Sling TV",
+                "HBO Max (US)"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/cyclo-cross-superprestige-2006896"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Equestrian",
+      "leagues": [
+        {
+          "league": "Horse Racing",
+          "country": "International",
+          "gender": "mixed",
+          "events": [
+            {
+              "time": "2026-12-25T07:30:00-05:00",
+              "title": "Riyadh Season Horse Racing",
+              "away": null,
+              "home": null,
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/riyadh-season-horse-racing-2007778"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "leagues": [
+        {
+          "league": "Süper Lig",
+          "country": "Turkiye",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-25T11:00:00-05:00",
+              "title": "Trabzonspor @ Bahcesehir Kol.",
+              "away": "Trabzonspor",
+              "home": "Bahcesehir Kol.",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/bahcesehir-kol-trabzonspor-1970506"
             }
           ]
         }
       ]
     }
   ],
-  "parsed_from": "jsonld:1 match pages"
+  "parsed_from": "jsonld:12 match pages"
 }
