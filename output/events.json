@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:43:36.919009+00:00",
+  "generated_at": "2026-12-26T16:14:32.824412+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -161,7 +161,6 @@
               "away": "Tortona",
               "home": "Virtus Bologna",
               "channels": [
-                "DAZN US",
                 "DAZN Canada"
               ],
               "notes": [],
@@ -306,24 +305,6 @@
               "notes": [],
               "venue": "Inglewood Intuit Dome",
               "raw": "https://www.livesportsontv.com/match/los-angeles-clippers-memphis-grizzlies-1950841"
-            }
-          ]
-        },
-        {
-          "league": "NBL",
-          "events": [
-            {
-              "time": "2026-12-26T03:30:00-05:00",
-              "title": "South East Melbourne @ Tasmania JackJumpers",
-              "away": "South East Melbourne",
-              "home": "Tasmania JackJumpers",
-              "channels": [
-                "Sling TV",
-                "NBA TV"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/tasmania-jackjumpers-south-east-melbourne-1900729"
             }
           ]
         }
@@ -764,20 +745,6 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-26T09:10:00-05:00",
-              "title": "Adler Mannheim @ Langnau Tigers",
-              "away": "Adler Mannheim",
-              "home": "Langnau Tigers",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited",
-                "TSN+"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/langnau-tigers-adler-mannheim-1898449"
-            },
-            {
               "time": "2026-12-26T14:15:00-05:00",
               "title": "Collegiate Selects @ Frölunda HC",
               "away": "Collegiate Selects",
@@ -878,25 +845,74 @@
       "sport": "Soccer",
       "leagues": [
         {
-          "league": "Premier League",
+          "league": "A-League Women",
+          "country": "Australia",
+          "gender": "female",
+          "events": [
+            {
+              "time": "2026-12-26T23:15:00-05:00",
+              "title": "Sydney @ Melbourne City",
+              "away": "Sydney",
+              "home": "Melbourne City",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/melbourne-city-sydney-1961878"
+            }
+          ]
+        },
+        {
+          "league": "Championship",
           "country": "England",
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-26T07:30:00-05:00",
-              "title": "Leeds United @ Aston Villa",
-              "away": "Leeds United",
-              "home": "Aston Villa",
+              "time": "2026-12-26T10:00:00-05:00",
+              "title": "Birmingham City @ Blackburn Rovers",
+              "away": "Birmingham City",
+              "home": "Blackburn Rovers",
               "channels": [
-                "Sling TV",
-                "NBC Universo",
-                "USA Network",
+                "Paramount+ (US)",
                 "DAZN Canada"
               ],
               "notes": [],
-              "venue": "Villa Park (Birmingham, England)",
-              "raw": "https://www.livesportsontv.com/match/aston-villa-leeds-united-1914878"
+              "venue": "Ewood Park (Blackburn, England)",
+              "raw": "https://www.livesportsontv.com/match/blackburn-rovers-birmingham-city-1932041"
             },
+            {
+              "time": "2026-12-26T10:00:00-05:00",
+              "title": "Southampton @ Charlton Athletic",
+              "away": "Southampton",
+              "home": "Charlton Athletic",
+              "channels": [
+                "Paramount+ (US)"
+              ],
+              "notes": [],
+              "venue": "The Valley, Charlton (London, England)",
+              "raw": "https://www.livesportsontv.com/match/charlton-athletic-southampton-1932044"
+            },
+            {
+              "time": "2026-12-26T10:00:00-05:00",
+              "title": "Wrexham @ Stoke City",
+              "away": "Wrexham",
+              "home": "Stoke City",
+              "channels": [
+                "Paramount+ (US)"
+              ],
+              "notes": [],
+              "venue": "Bet365 Stadium (Stoke, England)",
+              "raw": "https://www.livesportsontv.com/match/stoke-city-wrexham-1932050"
+            }
+          ]
+        },
+        {
+          "league": "Premier League",
+          "country": "England",
+          "gender": "male",
+          "events": [
             {
               "time": "2026-12-26T10:00:00-05:00",
               "title": "Sunderland @ Everton",
@@ -971,6 +987,24 @@
               "notes": [],
               "venue": "The MKM Stadium (Hull, England)",
               "raw": "https://www.livesportsontv.com/match/hull-city-liverpool-fc-1914883"
+            },
+            {
+              "time": "2026-12-26T15:00:00-05:00",
+              "title": "Manchester City @ Newcastle United",
+              "away": "Manchester City",
+              "home": "Newcastle United",
+              "channels": [
+                "Sling TV",
+                "Peacock",
+                "NBC",
+                "NBC Universo",
+                "Telemundo",
+                "WHDT-TV",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "St James' Park (Newcastle, England)",
+              "raw": "https://www.livesportsontv.com/match/newcastle-united-manchester-city-1914886"
             }
           ]
         },
@@ -979,32 +1013,6 @@
           "country": "Turkiye",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-26T05:00:00-05:00",
-              "title": "Fenerbahce @ Merkezefendi",
-              "away": "Fenerbahce",
-              "home": "Merkezefendi",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/merkezefendi-fenerbahce-2004350"
-            },
-            {
-              "time": "2026-12-26T07:30:00-05:00",
-              "title": "Turk Telekom @ Galatasaray",
-              "away": "Turk Telekom",
-              "home": "Galatasaray",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/galatasaray-turk-telekom-1945049"
-            },
             {
               "time": "2026-12-26T10:00:00-05:00",
               "title": "Manisa @ Besiktas",
