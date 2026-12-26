@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T22:44:05.650158+00:00",
+  "generated_at": "2026-12-26T02:53:17.619437+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 5,
+  "total_events": 3,
   "sports": [
     {
       "sport": "American Football",
@@ -12,25 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-25T16:30:00-05:00",
-              "title": "Buffalo Bills @ Denver Broncos",
-              "away": "Buffalo Bills",
-              "home": "Denver Broncos",
-              "channels": [
-                "NFL+",
-                "Netflix (US)",
-                "KUSA-NBC",
-                "TSN+",
-                "RDS",
-                "TSN1",
-                "TSN3",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "Empower Field at Mile High",
-              "raw": "https://www.livesportsontv.com/match/denver-broncos-buffalo-bills-1894930"
-            },
             {
               "time": "2026-12-25T20:15:00-05:00",
               "title": "Los Angeles Rams @ Seattle Seahawks",
@@ -66,26 +47,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-25T17:00:00-05:00",
-              "title": "Philadelphia 76ers @ Los Angeles Lakers",
-              "away": "Philadelphia 76ers",
-              "home": "Los Angeles Lakers",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ABC",
-                "ESPN",
-                "ESPN Deportes",
-                "TSN+",
-                "TSN4",
-                "TSN5",
-                "TSN"
-              ],
-              "notes": [],
-              "venue": "Los Angeles Crypto.com Arena",
-              "raw": "https://www.livesportsontv.com/match/los-angeles-lakers-philadelphia-76ers-1948257"
-            },
             {
               "time": "2026-12-25T20:00:00-05:00",
               "title": "Oklahoma City Thunder @ Minnesota Timberwolves",
@@ -129,5 +90,5 @@
       ]
     }
   ],
-  "parsed_from": "jsonld:5 match pages"
+  "parsed_from": "jsonld:3 match pages"
 }
