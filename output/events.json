@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:01:51.660638+00:00",
+  "generated_at": "2026-12-27T14:24:48.484895+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -185,45 +185,6 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-27T06:00:00-05:00",
-              "title": "Breogan @ Saski Baskonia",
-              "away": "Breogan",
-              "home": "Saski Baskonia",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/saski-baskonia-breogan-1950015"
-            },
-            {
-              "time": "2026-12-27T06:00:00-05:00",
-              "title": "Manresa @ Joventut Badalona",
-              "away": "Manresa",
-              "home": "Joventut Badalona",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/joventut-badalona-manresa-1950016"
-            },
-            {
-              "time": "2026-12-27T07:00:00-05:00",
-              "title": "Bilbao @ Tenerife",
-              "away": "Bilbao",
-              "home": "Tenerife",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/tenerife-bilbao-1950017"
-            },
-            {
               "time": "2026-12-27T10:30:00-05:00",
               "title": "Unicaja @ Leyma Coruna",
               "away": "Unicaja",
@@ -408,23 +369,12 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-27T06:00:00-05:00",
-              "title": "Cantu @ BC Roma",
-              "away": "Cantu",
-              "home": "BC Roma",
-              "channels": [
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/bc-roma-cantu-1969956"
-            },
-            {
               "time": "2026-12-27T10:00:00-05:00",
               "title": "Maxima Roma @ Olimpia Milano",
               "away": "Maxima Roma",
               "home": "Olimpia Milano",
               "channels": [
+                "DAZN US",
                 "DAZN Canada"
               ],
               "notes": [],
@@ -933,6 +883,48 @@
       "sport": "Ice Hockey",
       "leagues": [
         {
+          "league": "NHL",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-27T15:00:00-05:00",
+              "title": "Philadelphia Flyers @ Chicago Blackhawks",
+              "away": "Philadelphia Flyers",
+              "home": "Chicago Blackhawks",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Chicago Sports Network",
+                "NBC Sports Philadelphia",
+                "Sportsnet",
+                "Sportsnet NOW",
+                "Sportsnet+",
+                "TVA Sports"
+              ],
+              "notes": [],
+              "venue": "United Center",
+              "raw": "https://www.livesportsontv.com/match/chicago-blackhawks-philadelphia-flyers-1973853"
+            },
+            {
+              "time": "2026-12-27T17:00:00-05:00",
+              "title": "New York Rangers @ St. Louis Blues",
+              "away": "New York Rangers",
+              "home": "St. Louis Blues",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "MSG Sportsnet 2",
+                "Blue Note+",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Enterprise Center",
+              "raw": "https://www.livesportsontv.com/match/st-louis-blues-new-york-rangers-1973854"
+            }
+          ]
+        },
+        {
           "league": "World Junior Championship",
           "country": "International",
           "gender": "male",
@@ -971,6 +963,40 @@
               "notes": [],
               "venue": "TBD",
               "raw": "https://www.livesportsontv.com/match/slovakia-u20-sweden-u20-1986943"
+            },
+            {
+              "time": "2026-12-27T18:00:00-05:00",
+              "title": "Norway U20 @ Switzerland U20",
+              "away": "Norway U20",
+              "home": "Switzerland U20",
+              "channels": [
+                "Sling TV",
+                "NHL Network",
+                "TSN+",
+                "TSN4",
+                "RDS Info",
+                "TSN 4K"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/switzerland-u20-norway-u20-1986944"
+            },
+            {
+              "time": "2026-12-27T20:30:00-05:00",
+              "title": "Finland U20 @ Germany U20",
+              "away": "Finland U20",
+              "home": "Germany U20",
+              "channels": [
+                "Sling TV",
+                "NHL Network",
+                "TSN+",
+                "TSN1",
+                "TSN4",
+                "RDS Info"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/germany-u20-finland-u20-1986945"
             }
           ]
         }
