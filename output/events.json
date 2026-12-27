@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T20:46:33.413079+00:00",
+  "generated_at": "2026-12-27T00:33:45.980651+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 55,
+  "total_events": 42,
   "sports": [
     {
       "sport": "American Football",
@@ -12,54 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-26T14:00:00-05:00",
-              "title": "James Madison @ Pittsburgh",
-              "away": "James Madison",
-              "home": "Pittsburgh",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "Disney+",
-                "TSN+"
-              ],
-              "notes": [],
-              "venue": "Fenway Park, Boston, MA",
-              "raw": "https://www.livesportsontv.com/match/pittsburgh-james-madison-1966697"
-            },
-            {
-              "time": "2026-12-26T15:30:00-05:00",
-              "title": "Illinois @ North Carolina",
-              "away": "Illinois",
-              "home": "North Carolina",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ABC",
-                "Disney+",
-                "TSN+",
-                "TSN2"
-              ],
-              "notes": [],
-              "venue": "Bank of America Stadium, Charlotte, NC",
-              "raw": "https://www.livesportsontv.com/match/north-carolina-illinois-1966698"
-            },
-            {
-              "time": "2026-12-26T17:30:00-05:00",
-              "title": "Marshall @ Central Michigan",
-              "away": "Marshall",
-              "home": "Central Michigan",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "TSN+"
-              ],
-              "notes": [],
-              "venue": "Hancock Whitney Stadium, Mobile, AL",
-              "raw": "https://www.livesportsontv.com/match/central-michigan-marshall-1966699"
-            },
             {
               "time": "2026-12-26T19:30:00-05:00",
               "title": "Minnesota @ UCF",
@@ -83,28 +35,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-26T16:30:00-05:00",
-              "title": "Cincinnati Bengals @ Indianapolis Colts",
-              "away": "Cincinnati Bengals",
-              "home": "Indianapolis Colts",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "NFL+",
-                "NFL Network",
-                "ESPN Deportes",
-                "WRTV-ABC",
-                "WLWT-NBC",
-                "TSN+",
-                "TSN5",
-                "RDS 2",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "Lucas Oil Stadium",
-              "raw": "https://www.livesportsontv.com/match/indianapolis-colts-cincinnati-bengals-2007066"
-            },
             {
               "time": "2026-12-26T20:00:00-05:00",
               "title": "Washington Commanders @ Minnesota Vikings",
@@ -157,18 +87,6 @@
           "league": "LBPRC",
           "events": [
             {
-              "time": "2026-12-26T16:21:00-05:00",
-              "title": "Indios de Mayaguez @ Leones de Ponce",
-              "away": "Indios de Mayaguez",
-              "home": "Leones de Ponce",
-              "channels": [
-                "ViX"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/leones-de-ponce-indios-de-mayaguez-1994446"
-            },
-            {
               "time": "2026-12-26T18:21:00-05:00",
               "title": "San Juan @ Cangrejeros",
               "away": "San Juan",
@@ -200,61 +118,10 @@
       "sport": "Basketball",
       "leagues": [
         {
-          "league": "Lega Basket Serie A",
-          "country": "Italy",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-26T14:00:00-05:00",
-              "title": "Tortona @ Virtus Bologna",
-              "away": "Tortona",
-              "home": "Virtus Bologna",
-              "channels": [
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/virtus-bologna-tortona-1940580"
-            }
-          ]
-        },
-        {
           "league": "NBA",
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-26T15:30:00-05:00",
-              "title": "Charlotte Hornets @ Atlanta Hawks",
-              "away": "Charlotte Hornets",
-              "home": "Atlanta Hawks",
-              "channels": [
-                "NBA League Pass",
-                "Atlanta News First",
-                "Peachtree Sports Network",
-                "TV 64",
-                "Prime Video (Local)",
-                "DAZN (Local)"
-              ],
-              "notes": [],
-              "venue": "Atlanta State Farm Arena",
-              "raw": "https://www.livesportsontv.com/match/atlanta-hawks-charlotte-hornets-1950835"
-            },
-            {
-              "time": "2026-12-26T17:00:00-05:00",
-              "title": "Indiana Pacers @ Utah Jazz",
-              "away": "Indiana Pacers",
-              "home": "Utah Jazz",
-              "channels": [
-                "NBA League Pass",
-                "Jazz+",
-                "KJZZ 14",
-                "DAZN (Local)"
-              ],
-              "notes": [],
-              "venue": "Salt Lake City Delta Center",
-              "raw": "https://www.livesportsontv.com/match/utah-jazz-indiana-pacers-1950836"
-            },
             {
               "time": "2026-12-26T18:00:00-05:00",
               "title": "New Orleans Pelicans @ Brooklyn Nets",
@@ -757,24 +624,6 @@
           "gender": "female",
           "events": [
             {
-              "time": "2026-12-26T14:00:00-05:00",
-              "title": "Ottawa @ Montreal",
-              "away": "Ottawa",
-              "home": "Montreal",
-              "channels": [
-                "YouTube US",
-                "SportsNet Pittsburgh +",
-                "MyNetworkTV",
-                "NESN",
-                "CBC",
-                "ICI",
-                "CBC Gem"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/montreal-ottawa-1979785"
-            },
-            {
               "time": "2026-12-26T19:00:00-05:00",
               "title": "Toronto @ Hamilton Havoc W",
               "away": "Toronto",
@@ -824,49 +673,10 @@
           ]
         },
         {
-          "league": "Spengler Cup",
-          "country": "International",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-26T14:15:00-05:00",
-              "title": "Collegiate Selects @ Frölunda HC",
-              "away": "Collegiate Selects",
-              "home": "Frölunda HC",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited",
-                "TSN+"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/frolunda-hc-collegiate-selects-1898450"
-            }
-          ]
-        },
-        {
           "league": "World Junior Championship",
           "country": "International",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-26T15:30:00-05:00",
-              "title": "Finland U20 @ Sweden U20",
-              "away": "Finland U20",
-              "home": "Sweden U20",
-              "channels": [
-                "Sling TV",
-                "NHL Network",
-                "TSN+",
-                "RDS",
-                "TSN3",
-                "TSN4",
-                "RDS Info"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/sweden-u20-finland-u20-1986939"
-            },
             {
               "time": "2026-12-26T18:00:00-05:00",
               "title": "Switzerland U20 @ Canada U20",
@@ -907,30 +717,6 @@
       ]
     },
     {
-      "sport": "Lacrosse",
-      "leagues": [
-        {
-          "league": "NLL",
-          "country": "International",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-26T17:00:00-05:00",
-              "title": "Georgia Swarm @ Oshawa FireWolves",
-              "away": "Georgia Swarm",
-              "home": "Oshawa FireWolves",
-              "channels": [
-                "FloSports"
-              ],
-              "notes": [],
-              "venue": "Tribute Communities Centre",
-              "raw": "https://www.livesportsontv.com/match/oshawa-firewolves-georgia-swarm-2002226"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "sport": "Soccer",
       "leagues": [
         {
@@ -952,34 +738,9 @@
               "raw": "https://www.livesportsontv.com/match/melbourne-city-sydney-1961878"
             }
           ]
-        },
-        {
-          "league": "Premier League",
-          "country": "England",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-26T15:00:00-05:00",
-              "title": "Manchester City @ Newcastle United",
-              "away": "Manchester City",
-              "home": "Newcastle United",
-              "channels": [
-                "Sling TV",
-                "Peacock",
-                "NBC",
-                "NBC Universo",
-                "Telemundo",
-                "WHDT-TV",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "St James' Park (Newcastle, England)",
-              "raw": "https://www.livesportsontv.com/match/newcastle-united-manchester-city-1914886"
-            }
-          ]
         }
       ]
     }
   ],
-  "parsed_from": "jsonld:55 match pages"
+  "parsed_from": "jsonld:42 match pages"
 }
