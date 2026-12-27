@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:24:48.484895+00:00",
+  "generated_at": "2026-12-27T19:37:19.645117+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -185,45 +185,6 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-27T10:30:00-05:00",
-              "title": "Unicaja @ Leyma Coruna",
-              "away": "Unicaja",
-              "home": "Leyma Coruna",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/leyma-coruna-unicaja-1950018"
-            },
-            {
-              "time": "2026-12-27T10:30:00-05:00",
-              "title": "Basket Zaragoza @ San Pablo Burgos",
-              "away": "Basket Zaragoza",
-              "home": "San Pablo Burgos",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/san-pablo-burgos-basket-zaragoza-1950019"
-            },
-            {
-              "time": "2026-12-27T11:00:00-05:00",
-              "title": "Forca Lleida @ MoraBanc Andorra",
-              "away": "Forca Lleida",
-              "home": "MoraBanc Andorra",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/morabanc-andorra-forca-lleida-1950020"
-            },
-            {
               "time": "2026-12-27T13:00:00-05:00",
               "title": "Valencia @ Basquet Girona",
               "away": "Valencia",
@@ -261,26 +222,6 @@
               "notes": [],
               "venue": "TBD",
               "raw": "https://www.livesportsontv.com/match/barcelona-real-madrid-1950023"
-            }
-          ]
-        },
-        {
-          "league": "BBL",
-          "country": "Germany",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-27T09:00:00-05:00",
-              "title": "Alba Berlin @ Veolia Towers Hamburg",
-              "away": "Alba Berlin",
-              "home": "Veolia Towers Hamburg",
-              "channels": [
-                "Sling TV",
-                "NBA TV"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/veolia-towers-hamburg-alba-berlin-1940048"
             }
           ]
         },
@@ -360,26 +301,6 @@
               "notes": [],
               "venue": "Gimnasio Colegio Los Leones",
               "raw": "https://www.livesportsontv.com/match/leones-quilpue-valdivia-2012104"
-            }
-          ]
-        },
-        {
-          "league": "Lega Basket Serie A",
-          "country": "Italy",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-27T10:00:00-05:00",
-              "title": "Maxima Roma @ Olimpia Milano",
-              "away": "Maxima Roma",
-              "home": "Olimpia Milano",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/olimpia-milano-maxima-roma-1969957"
             }
           ]
         },
@@ -784,65 +705,6 @@
           ]
         },
         {
-          "league": "Super League Basketball",
-          "country": "United Kingdom",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-27T10:00:00-05:00",
-              "title": "Sheffield Sharks @ Bristol Flyers",
-              "away": "Sheffield Sharks",
-              "home": "Bristol Flyers",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/bristol-flyers-sheffield-sharks-1955157"
-            },
-            {
-              "time": "2026-12-27T11:00:00-05:00",
-              "title": "Newcastle Eagles @ Leicester Riders",
-              "away": "Newcastle Eagles",
-              "home": "Leicester Riders",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/leicester-riders-newcastle-eagles-1955158"
-            },
-            {
-              "time": "2026-12-27T11:00:00-05:00",
-              "title": "Caledonia Gladiators @ Liverpool",
-              "away": "Caledonia Gladiators",
-              "home": "Liverpool",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/liverpool-caledonia-gladiators-1955159"
-            },
-            {
-              "time": "2026-12-27T12:30:00-05:00",
-              "title": "Manchester Basketball @ Cheshire Phoenix",
-              "away": "Manchester Basketball",
-              "home": "Cheshire Phoenix",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/cheshire-phoenix-manchester-basketball-1955161"
-            }
-          ]
-        },
-        {
           "league": "Women's College Basketball",
           "country": "USA",
           "gender": "female",
@@ -883,6 +745,62 @@
       "sport": "Ice Hockey",
       "leagues": [
         {
+          "league": "AHL",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-27T14:00:00-05:00",
+              "title": "Belleville Senators @ Toronto Marlies",
+              "away": "Belleville Senators",
+              "home": "Toronto Marlies",
+              "channels": [
+                "FloHockey",
+                "CITY Toronto"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/toronto-marlies-belleville-senators-1926099"
+            },
+            {
+              "time": "2026-12-27T15:00:00-05:00",
+              "title": "Laval Rocket @ Utica Comets",
+              "away": "Laval Rocket",
+              "home": "Utica Comets",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/utica-comets-laval-rocket-1926100"
+            },
+            {
+              "time": "2026-12-27T15:05:00-05:00",
+              "title": "Hartford Wolf Pack @ Lehigh Valley Phantoms",
+              "away": "Hartford Wolf Pack",
+              "home": "Lehigh Valley Phantoms",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/lehigh-valley-phantoms-hartford-wolf-pack-1926101"
+            },
+            {
+              "time": "2026-12-27T15:05:00-05:00",
+              "title": "Syracuse Crunch @ Rochester Americans",
+              "away": "Syracuse Crunch",
+              "home": "Rochester Americans",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/rochester-americans-syracuse-crunch-1926102"
+            }
+          ]
+        },
+        {
           "league": "NHL",
           "country": "USA",
           "gender": "male",
@@ -921,6 +839,94 @@
               "notes": [],
               "venue": "Enterprise Center",
               "raw": "https://www.livesportsontv.com/match/st-louis-blues-new-york-rangers-1973854"
+            },
+            {
+              "time": "2026-12-27T18:00:00-05:00",
+              "title": "Edmonton Oilers @ Columbus Blue Jackets",
+              "away": "Edmonton Oilers",
+              "home": "Columbus Blue Jackets",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Blue Jackets Hockey Network",
+                "Sportsnet",
+                "Sportsnet NOW",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Nationwide Arena",
+              "raw": "https://www.livesportsontv.com/match/columbus-blue-jackets-edmonton-oilers-1973855"
+            },
+            {
+              "time": "2026-12-27T19:00:00-05:00",
+              "title": "Dallas Stars @ Montreal Canadiens",
+              "away": "Dallas Stars",
+              "home": "Montreal Canadiens",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Prime Video (Local)",
+                "Sportsnet+",
+                "TSN+",
+                "RDS",
+                "TSN2"
+              ],
+              "notes": [],
+              "venue": "Centre Bell",
+              "raw": "https://www.livesportsontv.com/match/montreal-canadiens-dallas-stars-1973856"
+            },
+            {
+              "time": "2026-12-27T19:00:00-05:00",
+              "title": "Boston Bruins @ New Jersey Devils",
+              "away": "Boston Bruins",
+              "home": "New Jersey Devils",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "MSG Sportsnet",
+                "NESN",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Prudential Center",
+              "raw": "https://www.livesportsontv.com/match/new-jersey-devils-boston-bruins-1973857"
+            },
+            {
+              "time": "2026-12-27T19:00:00-05:00",
+              "title": "Ottawa Senators @ New York Islanders",
+              "away": "Ottawa Senators",
+              "home": "New York Islanders",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "MSG Sportsnet 2",
+                "Sportsnet+",
+                "TSN+",
+                "TSN5"
+              ],
+              "notes": [],
+              "venue": "UBS Arena",
+              "raw": "https://www.livesportsontv.com/match/new-york-islanders-ottawa-senators-1973858"
+            },
+            {
+              "time": "2026-12-27T20:00:00-05:00",
+              "title": "Colorado Avalanche @ Anaheim Ducks",
+              "away": "Colorado Avalanche",
+              "home": "Anaheim Ducks",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Altitude 2",
+                "FOX 11 Los Angeles",
+                "Prime Video (Local)",
+                "Sportsnet 360",
+                "Sportsnet One",
+                "Sportsnet NOW",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Honda Center",
+              "raw": "https://www.livesportsontv.com/match/anaheim-ducks-colorado-avalanche-1973859"
             }
           ]
         },
