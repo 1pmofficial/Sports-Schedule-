@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:16:43.520205+00:00",
+  "generated_at": "2026-12-29T00:58:24.098319+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -7,47 +7,6 @@
     {
       "sport": "American Football",
       "leagues": [
-        {
-          "league": "College Football",
-          "country": "USA",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Army @ Virginia Tech",
-              "away": "Army",
-              "home": "Virginia Tech",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "ESPN Deportes",
-                "TSN+",
-                "TSN3"
-              ],
-              "notes": [],
-              "venue": "Navy-Marine Corps Memorial Stadium, Annapolis, MD",
-              "raw": "https://www.livesportsontv.com/match/virginia-tech-army-1966701"
-            },
-            {
-              "time": "2026-12-28T17:00:00-05:00",
-              "title": "Duke @ Arizona",
-              "away": "Duke",
-              "home": "Arizona",
-              "channels": [
-                "ESPN Unlimited",
-                "CW",
-                "MyNetworkTV",
-                "Peachtree TV",
-                "KUNS-TV",
-                "WGN Canada"
-              ],
-              "notes": [],
-              "venue": "Snapdragon Stadium, San Diego, CA",
-              "raw": "https://www.livesportsontv.com/match/arizona-duke-1966702"
-            }
-          ]
-        },
         {
           "league": "NFL",
           "country": "USA",
@@ -82,6 +41,28 @@
       ]
     },
     {
+      "sport": "Baseball",
+      "leagues": [
+        {
+          "league": "LBPRC",
+          "events": [
+            {
+              "time": "2026-12-28T18:21:00-05:00",
+              "title": "Indios de Mayaguez @ Cangrejeros",
+              "away": "Indios de Mayaguez",
+              "home": "Cangrejeros",
+              "channels": [
+                "ViX"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/cangrejeros-indios-de-mayaguez-1994884"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "sport": "Basketball",
       "leagues": [
         {
@@ -90,131 +71,136 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-28T12:00:00-05:00",
-              "title": "Cairn @ Drexel",
-              "away": "Cairn",
-              "home": "Drexel",
+              "time": "2026-12-28T18:00:00-05:00",
+              "title": "Johns Hopkins @ Towson",
+              "away": "Johns Hopkins",
+              "home": "Towson",
               "channels": [
                 "FloSports"
               ],
               "notes": [],
-              "venue": "Daskalakis Athletic Center, Philadelphia, PA",
-              "raw": "https://www.livesportsontv.com/match/drexel-cairn-2001621"
+              "venue": "SECU Arena, Towson, MD",
+              "raw": "https://www.livesportsontv.com/match/towson-johns-hopkins-2013819"
             },
             {
-              "time": "2026-12-28T12:00:00-05:00",
-              "title": "Manhattanville @ Fairleigh Dickinson",
-              "away": "Manhattanville",
-              "home": "Fairleigh Dickinson",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Jackson State @ Mississippi",
+              "away": "Jackson State",
+              "home": "Mississippi",
               "channels": [
-                "NEC Front Row"
+                "Sling TV",
+                "ESPN Unlimited",
+                "SEC Network +"
               ],
               "notes": [],
-              "venue": "Bogota Savings Bank Center, Hackensack, NJ",
-              "raw": "https://www.livesportsontv.com/match/fairleigh-dickinson-manhattanville-2001622"
+              "venue": "The Sandy and John Black Pavilion at Ole Miss, Oxford, MS",
+              "raw": "https://www.livesportsontv.com/match/mississippi-jackson-state-2001570"
             },
             {
-              "time": "2026-12-28T13:00:00-05:00",
-              "title": "St. Thomas (FL) @ Florida Atlantic",
-              "away": "St. Thomas (FL)",
-              "home": "Florida Atlantic",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Abessinio Court at Eleanor R. Baldwin Arena, Boca Raton, FL",
-              "raw": "https://www.livesportsontv.com/match/florida-atlantic-st-thomas-fl-2001623"
-            },
-            {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Virginia Lynchburg @ South Carolina Upstate",
-              "away": "Virginia Lynchburg",
-              "home": "South Carolina Upstate",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Notre Dame (MD) @ James Madison",
+              "away": "Notre Dame (MD)",
+              "home": "James Madison",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "G.B. Hodge Center, Spartanburg, SC",
-              "raw": "https://www.livesportsontv.com/match/south-carolina-upstate-virginia-lynchburg-2001544"
+              "venue": "Atlantic Union Bank Center, Harrisonburg, VA",
+              "raw": "https://www.livesportsontv.com/match/james-madison-notre-dame-md-2001571"
             },
             {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Fort Lauderdale @ Jacksonville",
-              "away": "Fort Lauderdale",
-              "home": "Jacksonville",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Gardner-Webb @ Kentucky",
+              "away": "Gardner-Webb",
+              "home": "Kentucky",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "SEC Network"
+              ],
+              "notes": [],
+              "venue": "Rupp Arena, Lexington, KY",
+              "raw": "https://www.livesportsontv.com/match/kentucky-gardner-webb-2001578"
+            },
+            {
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Pfeiffer @ High Point",
+              "away": "Pfeiffer",
+              "home": "High Point",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Swisher Gymnasium, Jacksonville, FL",
-              "raw": "https://www.livesportsontv.com/match/jacksonville-fort-lauderdale-2001545"
+              "venue": "Qubein Center, High Point, NC",
+              "raw": "https://www.livesportsontv.com/match/high-point-pfeiffer-2001579"
             },
             {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Roberts Wesleyan @ St. Bonaventure",
-              "away": "Roberts Wesleyan",
-              "home": "St. Bonaventure",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Columbia International @ Presbyterian",
+              "away": "Columbia International",
+              "home": "Presbyterian",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Reilly Center, Saint Bonaventure, NY",
-              "raw": "https://www.livesportsontv.com/match/st-bonaventure-roberts-wesleyan-2001546"
+              "venue": "Templeton Center, Clinton, SC",
+              "raw": "https://www.livesportsontv.com/match/presbyterian-columbia-international-2001581"
             },
             {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Florida Tech @ Florida Gulf Coast",
-              "away": "Florida Tech",
-              "home": "Florida Gulf Coast",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Mobile @ South Alabama",
+              "away": "Mobile",
+              "home": "South Alabama",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Alico Arena, Fort Myers, FL",
-              "raw": "https://www.livesportsontv.com/match/florida-gulf-coast-florida-tech-2001624"
+              "venue": "Mitchell Center, Mobile, AL",
+              "raw": "https://www.livesportsontv.com/match/south-alabama-mobile-2001626"
             },
             {
-              "time": "2026-12-28T15:00:00-05:00",
-              "title": "Southern-New Orleans @ Southern University",
-              "away": "Southern-New Orleans",
-              "home": "Southern University",
+              "time": "2026-12-28T19:30:00-05:00",
+              "title": "Campbell @ Mississippi State",
+              "away": "Campbell",
+              "home": "Mississippi State",
               "channels": [
-                "SWAC TV"
+                "Sling TV",
+                "ESPN Unlimited",
+                "SEC Network +"
               ],
               "notes": [],
-              "venue": "F.G. Clark Activity Center, Baton Rouge, LA",
-              "raw": "https://www.livesportsontv.com/match/southern-university-southern-new-orleans-2001551"
+              "venue": "Humphrey Coliseum, Starkville, MS",
+              "raw": "https://www.livesportsontv.com/match/mississippi-state-campbell-2001584"
             },
             {
-              "time": "2026-12-28T15:00:00-05:00",
-              "title": "Morris College @ Winthrop",
-              "away": "Morris College",
-              "home": "Winthrop",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Winthrop Coliseum, Rock Hill, SC",
-              "raw": "https://www.livesportsontv.com/match/winthrop-morris-college-2001552"
-            },
-            {
-              "time": "2026-12-28T17:00:00-05:00",
-              "title": "Charleston Southern @ Old Dominion",
-              "away": "Charleston Southern",
-              "home": "Old Dominion",
+              "time": "2026-12-28T19:30:00-05:00",
+              "title": "Stetson @ Central Arkansas",
+              "away": "Stetson",
+              "home": "Central Arkansas",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Chartway Arena, Norfolk, VA",
-              "raw": "https://www.livesportsontv.com/match/old-dominion-charleston-southern-2001560"
+              "venue": "Farris Center, Conway, AR",
+              "raw": "https://www.livesportsontv.com/match/central-arkansas-stetson-2001585"
+            },
+            {
+              "time": "2026-12-28T19:30:00-05:00",
+              "title": "Bethel (TN) @ Western Kentucky",
+              "away": "Bethel (TN)",
+              "home": "Western Kentucky",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "E.A. Diddle Arena, Bowling Green, KY",
+              "raw": "https://www.livesportsontv.com/match/western-kentucky-bethel-tn-2001586"
             }
           ]
         },
@@ -371,136 +357,141 @@
           "gender": "female",
           "events": [
             {
-              "time": "2026-12-28T12:00:00-05:00",
-              "title": "Auburn-Montgomery @ West Georgia",
-              "away": "Auburn-Montgomery",
-              "home": "West Georgia",
+              "time": "2026-12-28T18:00:00-05:00",
+              "title": "Syracuse @ Duke",
+              "away": "Syracuse",
+              "home": "Duke",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ACC Network",
+                "TSN+"
+              ],
+              "notes": [],
+              "venue": "Cameron Indoor Stadium, Durham, NC",
+              "raw": "https://www.livesportsontv.com/match/duke-syracuse-2001565"
+            },
+            {
+              "time": "2026-12-28T18:00:00-05:00",
+              "title": "Fort Lauderdale @ Jacksonville",
+              "away": "Fort Lauderdale",
+              "home": "Jacksonville",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "The Coliseum, Carrollton, GA",
-              "raw": "https://www.livesportsontv.com/match/west-georgia-auburn-montgomery-2001541"
+              "venue": "Swisher Gymnasium, Jacksonville, FL",
+              "raw": "https://www.livesportsontv.com/match/jacksonville-fort-lauderdale-2001566"
             },
             {
-              "time": "2026-12-28T13:00:00-05:00",
-              "title": "Fresno State @ Bowling Green",
-              "away": "Fresno State",
-              "home": "Bowling Green",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Stroh Center, Bowling Green, OH",
-              "raw": "https://www.livesportsontv.com/match/bowling-green-fresno-state-2001542"
-            },
-            {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Morgan State @ Old Dominion",
-              "away": "Morgan State",
-              "home": "Old Dominion",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Chartway Arena, Norfolk, VA",
-              "raw": "https://www.livesportsontv.com/match/old-dominion-morgan-state-2001547"
-            },
-            {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Grace College @ IU Indianapolis",
-              "away": "Grace College",
-              "home": "IU Indianapolis",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "James T. Morris Arena, Indianapolis, IN",
-              "raw": "https://www.livesportsontv.com/match/iu-indianapolis-grace-college-2001548"
-            },
-            {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "College of Charleston @ Virginia Tech",
-              "away": "College of Charleston",
-              "home": "Virginia Tech",
+              "time": "2026-12-28T18:00:00-05:00",
+              "title": "Norfolk State @ Virginia",
+              "away": "Norfolk State",
+              "home": "Virginia",
               "channels": [
                 "Sling TV",
                 "ESPN Unlimited",
                 "ACC Network X"
               ],
               "notes": [],
-              "venue": "Cassell Coliseum, Blacksburg, VA",
-              "raw": "https://www.livesportsontv.com/match/virginia-tech-college-of-charleston-2001549"
+              "venue": "John Paul Jones Arena, Charlottesville, VA",
+              "raw": "https://www.livesportsontv.com/match/virginia-norfolk-state-2001567"
             },
             {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Wisconsin @ St. Thomas (MN)",
-              "away": "Wisconsin",
-              "home": "St. Thomas (MN)",
+              "time": "2026-12-28T18:00:00-05:00",
+              "title": "Gardner-Webb @ South Carolina",
+              "away": "Gardner-Webb",
+              "home": "South Carolina",
               "channels": [
-                "Summit League Network",
-                "Midco Sports Plus"
+                "Sling TV",
+                "ESPN Unlimited",
+                "SEC Network +"
               ],
               "notes": [],
-              "venue": "Lee & Penny Anderson Arena, Saint Paul, MN",
-              "raw": "https://www.livesportsontv.com/match/st-thomas-mn-wisconsin-2001620"
+              "venue": "Colonial Life Arena, Columbia, SC",
+              "raw": "https://www.livesportsontv.com/match/south-carolina-gardner-webb-2001568"
             },
             {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Nelson @ Abilene Christian",
-              "away": "Nelson",
-              "home": "Abilene Christian",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Bethune-Cookman @ Miami",
+              "away": "Bethune-Cookman",
+              "home": "Miami",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ACC Network X"
+              ],
+              "notes": [],
+              "venue": "Watsco Center, Coral Gables, FL",
+              "raw": "https://www.livesportsontv.com/match/miami-bethune-cookman-2001572"
+            },
+            {
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "UT Arlington @ West Florida",
+              "away": "UT Arlington",
+              "home": "West Florida",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Moody Coliseum (Abilene), Abilene, TX",
-              "raw": "https://www.livesportsontv.com/match/abilene-christian-nelson-2001625"
+              "venue": "UWF Field House, Pensacola, FL",
+              "raw": "https://www.livesportsontv.com/match/west-florida-ut-arlington-2001573"
             },
             {
-              "time": "2026-12-28T14:30:00-05:00",
-              "title": "NJIT @ Drexel",
-              "away": "NJIT",
-              "home": "Drexel",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Kennesaw State @ Clemson",
+              "away": "Kennesaw State",
+              "home": "Clemson",
               "channels": [
-                "FloSports"
+                "Sling TV",
+                "ESPN Unlimited",
+                "ACC Network X"
               ],
               "notes": [],
-              "venue": "Daskalakis Athletic Center, Philadelphia, PA",
-              "raw": "https://www.livesportsontv.com/match/drexel-njit-2001550"
+              "venue": "Littlejohn Coliseum, Clemson, SC",
+              "raw": "https://www.livesportsontv.com/match/clemson-kennesaw-state-2001574"
             },
             {
-              "time": "2026-12-28T15:00:00-05:00",
-              "title": "Kent State @ Kentucky",
-              "away": "Kent State",
-              "home": "Kentucky",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Louisiana Christian @ SE Louisiana",
+              "away": "Louisiana Christian",
+              "home": "SE Louisiana",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "University Center, Hammond, LA",
+              "raw": "https://www.livesportsontv.com/match/se-louisiana-louisiana-christian-2001575"
+            },
+            {
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "South Alabama @ Auburn",
+              "away": "South Alabama",
+              "home": "Auburn",
               "channels": [
                 "Sling TV",
                 "ESPN Unlimited",
                 "SEC Network +"
               ],
               "notes": [],
-              "venue": "Memorial Coliseum (KY), Lexington, KY",
-              "raw": "https://www.livesportsontv.com/match/kentucky-kent-state-2001554"
+              "venue": "Neville Arena, Auburn, AL",
+              "raw": "https://www.livesportsontv.com/match/auburn-south-alabama-2001576"
             },
             {
-              "time": "2026-12-28T15:00:00-05:00",
-              "title": "Georgia Southern @ University of Georgia",
-              "away": "Georgia Southern",
-              "home": "University of Georgia",
+              "time": "2026-12-28T19:00:00-05:00",
+              "title": "Defiance @ Cleveland State",
+              "away": "Defiance",
+              "home": "Cleveland State",
               "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "SEC Network +"
+                "ESPN Select",
+                "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Stegeman Coliseum, Athens, GA",
-              "raw": "https://www.livesportsontv.com/match/university-of-georgia-georgia-southern-2001555"
+              "venue": "Wolstein Center, Cleveland, OH",
+              "raw": "https://www.livesportsontv.com/match/cleveland-state-defiance-2001577"
             }
           ]
         }
@@ -588,25 +579,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-28T14:00:00-05:00",
-              "title": "Vegas Golden Knights @ Minnesota Wild",
-              "away": "Vegas Golden Knights",
-              "home": "Minnesota Wild",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited",
-                "Scripps 66",
-                "Wild+",
-                "Sportsnet",
-                "Sportsnet NOW",
-                "Sportsnet+",
-                "TVA Sports"
-              ],
-              "notes": [],
-              "venue": "Grand Casino Arena",
-              "raw": "https://www.livesportsontv.com/match/minnesota-wild-vegas-golden-knights-1974980"
-            },
             {
               "time": "2026-12-28T19:00:00-05:00",
               "title": "Detroit Red Wings @ Buffalo Sabres",
@@ -707,18 +679,6 @@
           "country": "Canada",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-28T14:05:00-05:00",
-              "title": "Kingston Frontenacs @ Oshawa Generals",
-              "away": "Kingston Frontenacs",
-              "home": "Oshawa Generals",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/oshawa-generals-kingston-frontenacs-1993277"
-            },
             {
               "time": "2026-12-28T19:00:00-05:00",
               "title": "Brantford Bulldogs @ Brampton Steelheads",
@@ -896,26 +856,72 @@
           ]
         },
         {
+          "league": "USHL",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-28T19:10:00-05:00",
+              "title": "Youngstown Phantoms @ Muskegon Lumberjacks",
+              "away": "Youngstown Phantoms",
+              "home": "Muskegon Lumberjacks",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/muskegon-lumberjacks-youngstown-phantoms-1909591"
+            },
+            {
+              "time": "2026-12-28T20:05:00-05:00",
+              "title": "Tri-City Storm @ Omaha Lancers",
+              "away": "Tri-City Storm",
+              "home": "Omaha Lancers",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/omaha-lancers-tri-city-storm-1909592"
+            },
+            {
+              "time": "2026-12-28T20:05:00-05:00",
+              "title": "Fargo Force @ Sioux Falls Stampede",
+              "away": "Fargo Force",
+              "home": "Sioux Falls Stampede",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/sioux-falls-stampede-fargo-force-1909593"
+            }
+          ]
+        },
+        {
+          "league": "WHL",
+          "country": "Canada",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-28T21:05:00-05:00",
+              "title": "Prince George Cougars @ Victoria Royals",
+              "away": "Prince George Cougars",
+              "home": "Victoria Royals",
+              "channels": [
+                "YouTube US"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/victoria-royals-prince-george-cougars-1993290"
+            }
+          ]
+        },
+        {
           "league": "World Junior Championship",
           "country": "International",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-28T15:30:00-05:00",
-              "title": "USA U20 @ Slovakia U20",
-              "away": "USA U20",
-              "home": "Slovakia U20",
-              "channels": [
-                "Sling TV",
-                "NHL Network",
-                "TSN+",
-                "TSN5",
-                "RDS 2"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/slovakia-u20-usa-u20-1986946"
-            },
             {
               "time": "2026-12-28T18:00:00-05:00",
               "title": "Latvia U20 @ Canada U20",
