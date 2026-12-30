@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T03:26:31.796263+00:00",
+  "generated_at": "2026-12-30T11:45:30.277322+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 28,
+  "total_events": 60,
   "sports": [
     {
       "sport": "American Football",
@@ -13,20 +13,74 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Houston @ Oregon",
-              "away": "Houston",
-              "home": "Oregon",
+              "time": "2026-12-30T11:30:00-05:00",
+              "title": "Louisville @ Auburn",
+              "away": "Louisville",
+              "home": "Auburn",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ESPN",
+                "TSN+",
+                "TSN3"
+              ],
+              "notes": [],
+              "venue": "EverBank Stadium, Jacksonville, FL",
+              "raw": "https://www.livesportsontv.com/match/auburn-louisville-1966706"
+            },
+            {
+              "time": "2026-12-30T15:00:00-05:00",
+              "title": "Penn State @ Kentucky",
+              "away": "Penn State",
+              "home": "Kentucky",
               "channels": [
                 "Sling TV",
                 "ESPN Unlimited",
                 "ESPN",
                 "ESPN Deportes",
-                "TSN+"
+                "TSN+",
+                "TSN3"
               ],
               "notes": [],
-              "venue": "Alamodome, San Antonio, TX",
-              "raw": "https://www.livesportsontv.com/match/oregon-houston-1966705"
+              "venue": "Nissan Stadium, Nashville, TN",
+              "raw": "https://www.livesportsontv.com/match/kentucky-penn-state-1966707"
+            },
+            {
+              "time": "2026-12-30T19:30:00-05:00",
+              "title": "Miami @ Utah",
+              "away": "Miami",
+              "home": "Utah",
+              "channels": [
+                "Sling TV",
+                "HBO Max (US)",
+                "TBS",
+                "TNT",
+                "truTV",
+                "TSN+",
+                "TSN3"
+              ],
+              "notes": [],
+              "venue": "State Farm Stadium, Glendale, AZ",
+              "raw": "https://www.livesportsontv.com/match/utah-miami-1966708"
+            }
+          ]
+        },
+        {
+          "league": "High School Football",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Bayou Bowl",
+              "away": null,
+              "home": null,
+              "channels": [
+                "Space City Home Network"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/bayou-bowl-2009487"
             }
           ]
         }
@@ -36,139 +90,236 @@
       "sport": "Basketball",
       "leagues": [
         {
+          "league": "ACB",
+          "country": "Spain",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-30T12:00:00-05:00",
+              "title": "Forca Lleida @ Bilbao",
+              "away": "Forca Lleida",
+              "home": "Bilbao",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/bilbao-forca-lleida-1950024"
+            },
+            {
+              "time": "2026-12-30T12:00:00-05:00",
+              "title": "Leyma Coruna @ Breogan",
+              "away": "Leyma Coruna",
+              "home": "Breogan",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/breogan-leyma-coruna-1950025"
+            },
+            {
+              "time": "2026-12-30T13:30:00-05:00",
+              "title": "MoraBanc Andorra @ Basquet Girona",
+              "away": "MoraBanc Andorra",
+              "home": "Basquet Girona",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/basquet-girona-morabanc-andorra-1950026"
+            },
+            {
+              "time": "2026-12-30T15:00:00-05:00",
+              "title": "Joventut Badalona @ Murcia",
+              "away": "Joventut Badalona",
+              "home": "Murcia",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/murcia-joventut-badalona-1950027"
+            },
+            {
+              "time": "2026-12-30T15:00:00-05:00",
+              "title": "Obradoiro CAB @ Unicaja",
+              "away": "Obradoiro CAB",
+              "home": "Unicaja",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/unicaja-obradoiro-cab-1950028"
+            }
+          ]
+        },
+        {
+          "league": "Euroleague",
+          "country": "International",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-30T14:30:00-05:00",
+              "title": "Olimpia Milano @ Virtus Bologna",
+              "away": "Olimpia Milano",
+              "home": "Virtus Bologna",
+              "channels": [
+                "Yahoo! Sports"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/virtus-bologna-olimpia-milano-1937908"
+            }
+          ]
+        },
+        {
           "league": "Men's College Basketball",
           "country": "USA",
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T20:30:00-05:00",
-              "title": "Morgan State @ Auburn",
-              "away": "Morgan State",
-              "home": "Auburn",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "SEC Network +"
-              ],
-              "notes": [],
-              "venue": "Neville Arena, Auburn, AL",
-              "raw": "https://www.livesportsontv.com/match/auburn-morgan-state-2001823"
-            },
-            {
-              "time": "2026-12-29T20:30:00-05:00",
-              "title": "South Dakota @ Iowa",
-              "away": "South Dakota",
-              "home": "Iowa",
+              "time": "2026-12-30T12:00:00-05:00",
+              "title": "Toledo @ Michigan",
+              "away": "Toledo",
+              "home": "Michigan",
               "channels": [
                 "Sling TV",
                 "Big Ten Network",
                 "DAZN Canada"
               ],
               "notes": [],
-              "venue": "Carver-Hawkeye Arena, Iowa City, IA",
-              "raw": "https://www.livesportsontv.com/match/iowa-south-dakota-2001824"
+              "venue": "Crisler Center, Ann Arbor, MI",
+              "raw": "https://www.livesportsontv.com/match/michigan-toledo-2001929"
             },
             {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "New Mexico @ UTEP",
-              "away": "New Mexico",
-              "home": "UTEP",
-              "channels": [
-                "MW+"
-              ],
-              "notes": [],
-              "venue": "Don Haskins Center, El Paso, TX",
-              "raw": "https://www.livesportsontv.com/match/utep-new-mexico-2001826"
-            },
-            {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Lamar @ Boise State",
-              "away": "Lamar",
-              "home": "Boise State",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "ExtraMile Arena, Boise, ID",
-              "raw": "https://www.livesportsontv.com/match/boise-state-lamar-2001827"
-            },
-            {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Valparaiso @ Bradley",
-              "away": "Valparaiso",
-              "home": "Bradley",
+              "time": "2026-12-30T13:00:00-05:00",
+              "title": "Chattanooga @ Western Carolina",
+              "away": "Chattanooga",
+              "home": "Western Carolina",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Carver Arena, Peoria, IL",
-              "raw": "https://www.livesportsontv.com/match/bradley-valparaiso-2001828"
+              "venue": "Ramsey Center, Cullowhee, NC",
+              "raw": "https://www.livesportsontv.com/match/western-carolina-chattanooga-2001931"
             },
             {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Southern Illinois @ Arizona State",
-              "away": "Southern Illinois",
-              "home": "Arizona State",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Desert Financial Arena, Tempe, AZ",
-              "raw": "https://www.livesportsontv.com/match/arizona-state-southern-illinois-2001829"
-            },
-            {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Pacific @ Utah State",
-              "away": "Pacific",
-              "home": "Utah State",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "Dee Glen Smith Spectrum, Logan, UT",
-              "raw": "https://www.livesportsontv.com/match/utah-state-pacific-2001830"
-            },
-            {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Fresno State @ UC Irvine",
-              "away": "Fresno State",
-              "home": "UC Irvine",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Bren Events Center, Irvine, CA",
-              "raw": "https://www.livesportsontv.com/match/uc-irvine-fresno-state-2001833"
-            },
-            {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Northern New Mexico @ New Mexico",
-              "away": "Northern New Mexico",
-              "home": "New Mexico",
-              "channels": [
-                "MW+"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/new-mexico-northern-new-mexico-2015657"
-            },
-            {
-              "time": "2026-12-29T22:00:00-05:00",
-              "title": "San Diego State @ UCLA",
-              "away": "San Diego State",
-              "home": "UCLA",
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "New Haven @ Nebraska",
+              "away": "New Haven",
+              "home": "Nebraska",
               "channels": [
                 "Sling TV",
-                "FOX Sports 1",
-                "FOX One",
+                "Big Ten Network",
                 "DAZN Canada"
               ],
               "notes": [],
-              "venue": "Pauley Pavilion, Los Angeles, CA",
-              "raw": "https://www.livesportsontv.com/match/ucla-san-diego-state-2001831"
+              "venue": "Pinnacle Bank Arena, Lincoln, NE",
+              "raw": "https://www.livesportsontv.com/match/nebraska-new-haven-2001935"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Temple @ Rice",
+              "away": "Temple",
+              "home": "Rice",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Tudor Fieldhouse, Houston, TX",
+              "raw": "https://www.livesportsontv.com/match/rice-temple-2001936"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Army @ Holy Cross",
+              "away": "Army",
+              "home": "Holy Cross",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Hart Center Arena, Worcester, MA",
+              "raw": "https://www.livesportsontv.com/match/holy-cross-army-2001937"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Boston University @ Loyola Maryland",
+              "away": "Boston University",
+              "home": "Loyola Maryland",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Patriot League TV"
+              ],
+              "notes": [],
+              "venue": "Reitz Arena, Baltimore, MD",
+              "raw": "https://www.livesportsontv.com/match/loyola-maryland-boston-university-2001938"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Stanford @ Notre Dame",
+              "away": "Stanford",
+              "home": "Notre Dame",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ACC Network"
+              ],
+              "notes": [],
+              "venue": "Purcell Pavilion, South Bend, IN",
+              "raw": "https://www.livesportsontv.com/match/notre-dame-stanford-2001939"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Culver-Stockton @ Western Illinois",
+              "away": "Culver-Stockton",
+              "home": "Western Illinois",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/western-illinois-culver-stockton-2006917"
+            },
+            {
+              "time": "2026-12-30T16:00:00-05:00",
+              "title": "Oregon @ Ohio State",
+              "away": "Oregon",
+              "home": "Ohio State",
+              "channels": [
+                "Sling TV",
+                "Big Ten Network",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "Schottenstein Center, Columbus, OH",
+              "raw": "https://www.livesportsontv.com/match/ohio-state-oregon-2001943"
+            },
+            {
+              "time": "2026-12-30T16:00:00-05:00",
+              "title": "Lafayette @ Navy",
+              "away": "Lafayette",
+              "home": "Navy",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Patriot League TV"
+              ],
+              "notes": [],
+              "venue": "Alumni Hall (Navy), Annapolis, MD",
+              "raw": "https://www.livesportsontv.com/match/navy-lafayette-2001944"
             }
           ]
         },
@@ -178,56 +329,117 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T22:00:00-05:00",
-              "title": "Brooklyn Nets @ Portland Trail Blazers",
-              "away": "Brooklyn Nets",
-              "home": "Portland Trail Blazers",
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "New Orleans Pelicans @ Detroit Pistons",
+              "away": "New Orleans Pelicans",
+              "home": "Detroit Pistons",
               "channels": [
                 "NBA League Pass",
-                "BlazerVision",
-                "YES",
-                "KUNP Portland",
-                "DAZN (Local)"
-              ],
-              "notes": [],
-              "venue": "Portland Moda Center",
-              "raw": "https://www.livesportsontv.com/match/portland-trail-blazers-brooklyn-nets-1950864"
-            },
-            {
-              "time": "2026-12-29T22:00:00-05:00",
-              "title": "Philadelphia 76ers @ Sacramento Kings",
-              "away": "Philadelphia 76ers",
-              "home": "Sacramento Kings",
-              "channels": [
-                "NBA League Pass",
-                "NBC Sports California",
-                "NBC Sports Philadelphia Plus",
-                "Peacock (Local)",
-                "TSN+"
-              ],
-              "notes": [],
-              "venue": "Sacramento Golden 1 Center",
-              "raw": "https://www.livesportsontv.com/match/sacramento-kings-philadelphia-76ers-1950865"
-            },
-            {
-              "time": "2026-12-29T22:30:00-05:00",
-              "title": "Houston Rockets @ Los Angeles Lakers",
-              "away": "Houston Rockets",
-              "home": "Los Angeles Lakers",
-              "channels": [
-                "Sling TV",
-                "Peacock",
-                "Space City Home Network",
-                "NBC",
-                "Spectrum SportsNet",
-                "Spectrum SportsNet+",
+                "Pelicans+",
+                "TV20 Detroit",
+                "WVUE-FOX",
+                "Gulf Coast Sports & Entertainment Network",
+                "DAZN (Local)",
                 "Sportsnet",
+                "Sportsnet East",
                 "Sportsnet One",
+                "Sportsnet West",
                 "Sportsnet NOW"
               ],
               "notes": [],
-              "venue": "Los Angeles Crypto.com Arena",
-              "raw": "https://www.livesportsontv.com/match/los-angeles-lakers-houston-rockets-1950866"
+              "venue": "Detroit Little Caesars Arena",
+              "raw": "https://www.livesportsontv.com/match/detroit-pistons-new-orleans-pelicans-1950867"
+            },
+            {
+              "time": "2026-12-30T19:30:00-05:00",
+              "title": "Washington Wizards @ Toronto Raptors",
+              "away": "Washington Wizards",
+              "home": "Toronto Raptors",
+              "channels": [
+                "Sling TV",
+                "NBA TV",
+                "Monumental Sports Network",
+                "Monumental Sports Network+",
+                "TSN+",
+                "TSN1",
+                "TSN4",
+                "RDS 2"
+              ],
+              "notes": [],
+              "venue": "Toronto Scotiabank Arena",
+              "raw": "https://www.livesportsontv.com/match/toronto-raptors-washington-wizards-1950868"
+            },
+            {
+              "time": "2026-12-30T20:00:00-05:00",
+              "title": "Boston Celtics @ Chicago Bulls",
+              "away": "Boston Celtics",
+              "home": "Chicago Bulls",
+              "channels": [
+                "NBA League Pass",
+                "NBC Sports Boston",
+                "Chicago Sports Network",
+                "Peacock (Local)"
+              ],
+              "notes": [],
+              "venue": "Chicago United Center",
+              "raw": "https://www.livesportsontv.com/match/chicago-bulls-boston-celtics-1950869"
+            },
+            {
+              "time": "2026-12-30T21:00:00-05:00",
+              "title": "Philadelphia 76ers @ Phoenix Suns",
+              "away": "Philadelphia 76ers",
+              "home": "Phoenix Suns",
+              "channels": [
+                "NBA League Pass",
+                "NBC Sports Philadelphia",
+                "Arizona's Family Sports",
+                "Suns+",
+                "3TV",
+                "Peacock (Local)",
+                "NBA TV Canada"
+              ],
+              "notes": [],
+              "venue": "Phoenix Mortgage Matchup Center",
+              "raw": "https://www.livesportsontv.com/match/phoenix-suns-philadelphia-76ers-1950870"
+            },
+            {
+              "time": "2026-12-30T21:00:00-05:00",
+              "title": "New York Knicks @ Utah Jazz",
+              "away": "New York Knicks",
+              "home": "Utah Jazz",
+              "channels": [
+                "NBA League Pass",
+                "MSG Sportsnet",
+                "Jazz+",
+                "KJZZ 14",
+                "DAZN (Local)",
+                "Sportsnet+",
+                "TSN+"
+              ],
+              "notes": [],
+              "venue": "Salt Lake City Delta Center",
+              "raw": "https://www.livesportsontv.com/match/utah-jazz-new-york-knicks-1950871"
+            },
+            {
+              "time": "2026-12-30T22:00:00-05:00",
+              "title": "Houston Rockets @ Golden State Warriors",
+              "away": "Houston Rockets",
+              "home": "Golden State Warriors",
+              "channels": [
+                "Sling TV",
+                "Space City Home Network",
+                "NBA TV",
+                "NBC Sports Bay Area",
+                "Peacock (Local)",
+                "Sportsnet",
+                "Sportsnet East",
+                "Sportsnet One",
+                "Sportsnet West",
+                "Sportsnet NOW"
+              ],
+              "notes": [],
+              "venue": "San Francisco Chase Center",
+              "raw": "https://www.livesportsontv.com/match/golden-state-warriors-houston-rockets-1950872"
             }
           ]
         },
@@ -237,31 +449,205 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T22:00:00-05:00",
-              "title": "Austin Spurs @ Agua Caliente Clippers",
-              "away": "Austin Spurs",
-              "home": "Agua Caliente Clippers",
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Capital City Go-Go @ College Park Skyhawks",
+              "away": "Capital City Go-Go",
+              "home": "College Park Skyhawks",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/agua-caliente-clippers-austin-spurs-1960703"
+              "raw": "https://www.livesportsontv.com/match/college-park-skyhawks-capital-city-go-go-1960705"
             },
             {
-              "time": "2026-12-29T22:00:00-05:00",
-              "title": "Rio Grande Valley Vipers @ Santa Cruz Warriors",
-              "away": "Rio Grande Valley Vipers",
-              "home": "Santa Cruz Warriors",
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Windy City Bulls @ Greensboro Swarm",
+              "away": "Windy City Bulls",
+              "home": "Greensboro Swarm",
               "channels": [
                 "ESPN Select",
-                "ESPN Unlimited",
-                "NBC Sports Bay Area"
+                "ESPN Unlimited"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/santa-cruz-warriors-rio-grande-valley-vipers-1960704"
+              "raw": "https://www.livesportsontv.com/match/greensboro-swarm-windy-city-bulls-1960706"
+            },
+            {
+              "time": "2026-12-30T19:30:00-05:00",
+              "title": "Stockton Kings @ Iowa Wolves",
+              "away": "Stockton Kings",
+              "home": "Iowa Wolves",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/iowa-wolves-stockton-kings-1960707"
+            },
+            {
+              "time": "2026-12-30T20:00:00-05:00",
+              "title": "Salt Lake City Stars @ Oklahoma City Blue",
+              "away": "Salt Lake City Stars",
+              "home": "Oklahoma City Blue",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/oklahoma-city-blue-salt-lake-city-stars-1960708"
+            },
+            {
+              "time": "2026-12-30T22:00:00-05:00",
+              "title": "Memphis Hustle @ Coachella Valley Lakers",
+              "away": "Memphis Hustle",
+              "home": "Coachella Valley Lakers",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/coachella-valley-lakers-memphis-hustle-1960709"
+            }
+          ]
+        },
+        {
+          "league": "Women's College Basketball",
+          "country": "USA",
+          "gender": "female",
+          "events": [
+            {
+              "time": "2026-12-30T12:00:00-05:00",
+              "title": "Dayton @ George Mason",
+              "away": "Dayton",
+              "home": "George Mason",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "EagleBank Arena, Fairfax, VA",
+              "raw": "https://www.livesportsontv.com/match/george-mason-dayton-2001930"
+            },
+            {
+              "time": "2026-12-30T13:00:00-05:00",
+              "title": "Charlotte @ Temple",
+              "away": "Charlotte",
+              "home": "Temple",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Liacouras Center, Philadelphia, PA",
+              "raw": "https://www.livesportsontv.com/match/temple-charlotte-2001932"
+            },
+            {
+              "time": "2026-12-30T13:00:00-05:00",
+              "title": "Navy @ Lafayette",
+              "away": "Navy",
+              "home": "Lafayette",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "NBC Sports Philadelphia Plus"
+              ],
+              "notes": [],
+              "venue": "Kirby Sports Center, Easton, PA",
+              "raw": "https://www.livesportsontv.com/match/lafayette-navy-2001933"
+            },
+            {
+              "time": "2026-12-30T13:00:00-05:00",
+              "title": "Creighton @ Seton Hall",
+              "away": "Creighton",
+              "home": "Seton Hall",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Walsh Gymnasium, South Orange, NJ",
+              "raw": "https://www.livesportsontv.com/match/seton-hall-creighton-2001934"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "St. Francis (PA) @ University of Delaware",
+              "away": "St. Francis (PA)",
+              "home": "University of Delaware",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Bob Carpenter Center, Newark, DE",
+              "raw": "https://www.livesportsontv.com/match/university-of-delaware-st-francis-pa-2001940"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Presbyterian @ Longwood",
+              "away": "Presbyterian",
+              "home": "Longwood",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Joan Perry Brock Center, Farmville, VA",
+              "raw": "https://www.livesportsontv.com/match/longwood-presbyterian-2001941"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "American @ Lehigh",
+              "away": "American",
+              "home": "Lehigh",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Stabler Arena, Bethlehem, PA",
+              "raw": "https://www.livesportsontv.com/match/lehigh-american-2001942"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Bucknell @ Colgate",
+              "away": "Bucknell",
+              "home": "Colgate",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Cotterell Court, Hamilton, NY",
+              "raw": "https://www.livesportsontv.com/match/colgate-bucknell-2001964"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "SUNY-New Paltz @ Wagner",
+              "away": "SUNY-New Paltz",
+              "home": "Wagner",
+              "channels": [
+                "NEC Front Row"
+              ],
+              "notes": [],
+              "venue": "Spiro Sports Center, Staten Island, NY",
+              "raw": "https://www.livesportsontv.com/match/wagner-suny-new-paltz-2004649"
+            },
+            {
+              "time": "2026-12-30T15:00:00-05:00",
+              "title": "South Dakota Mines @ Colorado State",
+              "away": "South Dakota Mines",
+              "home": "Colorado State",
+              "channels": [
+                "YouTube US"
+              ],
+              "notes": [],
+              "venue": "Moby Arena, Fort Collins, CO",
+              "raw": "https://www.livesportsontv.com/match/colorado-state-south-dakota-mines-2002043"
             }
           ]
         }
@@ -276,16 +662,100 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T20:30:00-05:00",
-              "title": "Colorado Eagles @ Tucson Roadrunners",
-              "away": "Colorado Eagles",
-              "home": "Tucson Roadrunners",
+              "time": "2026-12-30T18:35:00-05:00",
+              "title": "Providence Bruins @ Wilkes-Barre/Scranton",
+              "away": "Providence Bruins",
+              "home": "Wilkes-Barre/Scranton",
               "channels": [
                 "FloHockey"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/tucson-roadrunners-colorado-eagles-1926119"
+              "raw": "https://www.livesportsontv.com/match/wilkes-barrescranton-providence-bruins-1926120"
+            },
+            {
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Henderson Silver Knights @ Calgary Wranglers",
+              "away": "Henderson Silver Knights",
+              "home": "Calgary Wranglers",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/calgary-wranglers-henderson-silver-knights-1926121"
+            },
+            {
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Syracuse Crunch @ Hamilton Hammers",
+              "away": "Syracuse Crunch",
+              "home": "Hamilton Hammers",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/hamilton-syracuse-crunch-1926122"
+            },
+            {
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Rochester Americans @ Hershey Bears",
+              "away": "Rochester Americans",
+              "home": "Hershey Bears",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/hershey-bears-rochester-americans-1926123"
+            },
+            {
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Belleville Senators @ Laval Rocket",
+              "away": "Belleville Senators",
+              "home": "Laval Rocket",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/laval-rocket-belleville-senators-1926124"
+            },
+            {
+              "time": "2026-12-30T19:05:00-05:00",
+              "title": "Hartford Wolf Pack @ Springfield Thunderbirds",
+              "away": "Hartford Wolf Pack",
+              "home": "Springfield Thunderbirds",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/springfield-thunderbirds-hartford-wolf-pack-1926125"
+            },
+            {
+              "time": "2026-12-30T19:30:00-05:00",
+              "title": "Chicago Wolves @ Milwaukee Admirals",
+              "away": "Chicago Wolves",
+              "home": "Milwaukee Admirals",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/milwaukee-admirals-chicago-wolves-1926126"
+            },
+            {
+              "time": "2026-12-30T22:00:00-05:00",
+              "title": "San Jose Barracuda @ San Diego Gulls",
+              "away": "San Jose Barracuda",
+              "home": "San Diego Gulls",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/san-diego-gulls-san-jose-barracuda-1926127"
             }
           ]
         },
@@ -295,16 +765,59 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T20:30:00-05:00",
-              "title": "Northern Michigan @ Wisconsin",
+              "time": "2026-12-30T17:00:00-05:00",
+              "title": "Northern Michigan @ Arizona State",
               "away": "Northern Michigan",
+              "home": "Arizona State",
+              "channels": [
+                "Big Ten Plus"
+              ],
+              "notes": [],
+              "venue": "Fiserv Forum, Milwaukee, WI",
+              "raw": "https://www.livesportsontv.com/match/arizona-state-northern-michigan-2015991"
+            },
+            {
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Western Michigan @ Michigan State",
+              "away": "Western Michigan",
+              "home": "Michigan State",
+              "channels": [
+                "Big Ten Plus"
+              ],
+              "notes": [],
+              "venue": "Van Andel Arena, Grand Rapids, MI",
+              "raw": "https://www.livesportsontv.com/match/michigan-state-western-michigan-2015978"
+            },
+            {
+              "time": "2026-12-30T20:30:00-05:00",
+              "title": "UMass Amherst @ Wisconsin",
+              "away": "UMass Amherst",
               "home": "Wisconsin",
               "channels": [
                 "Big Ten Plus"
               ],
               "notes": [],
               "venue": "Fiserv Forum, Milwaukee, WI",
-              "raw": "https://www.livesportsontv.com/match/wisconsin-northern-michigan-2001825"
+              "raw": "https://www.livesportsontv.com/match/wisconsin-umass-amherst-2015992"
+            }
+          ]
+        },
+        {
+          "league": "ECHL",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "South Carolina Stingrays @ Jacksonville IceMen",
+              "away": "South Carolina Stingrays",
+              "home": "Jacksonville IceMen",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/jacksonville-icemen-south-carolina-stingrays-1904351"
             }
           ]
         },
@@ -314,155 +827,87 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "St. Louis Blues @ Colorado Avalanche",
-              "away": "St. Louis Blues",
-              "home": "Colorado Avalanche",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited",
-                "Altitude",
-                "KTVD",
-                "Blue Note+",
-                "Sportsnet+"
-              ],
-              "notes": [],
-              "venue": "Ball Arena",
-              "raw": "https://www.livesportsontv.com/match/colorado-avalanche-st-louis-blues-1975938"
-            },
-            {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "New Jersey Devils @ Utah Mammoth",
-              "away": "New Jersey Devils",
-              "home": "Utah Mammoth",
+              "time": "2026-12-30T16:00:00-05:00",
+              "title": "Washington Capitals @ New York Islanders",
+              "away": "Washington Capitals",
+              "home": "New York Islanders",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited",
                 "MSG Sportsnet",
-                "Utah 16",
-                "Mammoth+",
+                "Monumental Sports Network",
                 "Sportsnet+"
               ],
               "notes": [],
-              "venue": "Delta Center",
-              "raw": "https://www.livesportsontv.com/match/utah-mammoth-new-jersey-devils-1975939"
+              "venue": "UBS Arena",
+              "raw": "https://www.livesportsontv.com/match/new-york-islanders-washington-capitals-1976128"
             },
             {
-              "time": "2026-12-29T21:40:00-05:00",
-              "title": "Philadelphia Flyers @ Seattle Kraken",
-              "away": "Philadelphia Flyers",
-              "home": "Seattle Kraken",
+              "time": "2026-12-30T19:00:00-05:00",
+              "title": "Buffalo Sabres @ Florida Panthers",
+              "away": "Buffalo Sabres",
+              "home": "Florida Panthers",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited",
-                "NBC Sports Philadelphia",
+                "MSG Sportsnet",
+                "Scripps 66",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Amerant Bank Arena",
+              "raw": "https://www.livesportsontv.com/match/florida-panthers-buffalo-sabres-1976129"
+            },
+            {
+              "time": "2026-12-30T19:30:00-05:00",
+              "title": "Edmonton Oilers @ Boston Bruins",
+              "away": "Edmonton Oilers",
+              "home": "Boston Bruins",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "NESN",
+                "Prime Video (CA)"
+              ],
+              "notes": [],
+              "venue": "TD Garden",
+              "raw": "https://www.livesportsontv.com/match/boston-bruins-edmonton-oilers-1976130"
+            },
+            {
+              "time": "2026-12-30T21:30:00-05:00",
+              "title": "Seattle Kraken @ Vancouver Canucks",
+              "away": "Seattle Kraken",
+              "home": "Vancouver Canucks",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
                 "KONG",
+                "KING-NBC",
                 "Prime Video (Local)",
-                "Sportsnet+"
-              ],
-              "notes": [],
-              "venue": "Climate Pledge Arena",
-              "raw": "https://www.livesportsontv.com/match/seattle-kraken-philadelphia-flyers-1975940"
-            },
-            {
-              "time": "2026-12-29T22:00:00-05:00",
-              "title": "Toronto Maple Leafs @ Anaheim Ducks",
-              "away": "Toronto Maple Leafs",
-              "home": "Anaheim Ducks",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited",
-                "KCOP-FOX",
-                "Prime Video (Local)",
-                "Sportsnet",
-                "Sportsnet East",
-                "Sportsnet Ontario",
                 "Sportsnet Pacific",
                 "Sportsnet NOW",
-                "Sportsnet+",
-                "TVA Sports"
+                "Sportsnet+"
               ],
               "notes": [],
-              "venue": "Honda Center",
-              "raw": "https://www.livesportsontv.com/match/anaheim-ducks-toronto-maple-leafs-1975941"
-            }
-          ]
-        },
-        {
-          "league": "PWHL",
-          "country": "USA",
-          "gender": "female",
-          "events": [
-            {
-              "time": "2026-12-29T22:00:00-05:00",
-              "title": "New York Sirens @ Vegas Vanguards W",
-              "away": "New York Sirens",
-              "home": "Vegas Vanguards W",
-              "channels": [
-                "YouTube US",
-                "SportsNet Pittsburgh +",
-                "MSG Sportsnet",
-                "MSG Sportsnet 2",
-                "NESN"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/vegas-vanguards-w-new-york-sirens-1979792"
-            }
-          ]
-        },
-        {
-          "league": "WHL",
-          "country": "Canada",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2026-12-29T21:00:00-05:00",
-              "title": "Kelowna Rockets @ Vancouver Giants",
-              "away": "Kelowna Rockets",
-              "home": "Vancouver Giants",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/vancouver-giants-kelowna-rockets-1993300"
+              "venue": "Rogers Arena",
+              "raw": "https://www.livesportsontv.com/match/vancouver-canucks-seattle-kraken-1976131"
             },
             {
-              "time": "2026-12-29T22:05:00-05:00",
-              "title": "Edmonton Oil Kings @ Seattle Thunderbirds",
-              "away": "Edmonton Oil Kings",
-              "home": "Seattle Thunderbirds",
+              "time": "2026-12-30T22:00:00-05:00",
+              "title": "Toronto Maple Leafs @ Los Angeles Kings",
+              "away": "Toronto Maple Leafs",
+              "home": "Los Angeles Kings",
               "channels": [
-                "YouTube US"
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Angels Broadcast Television",
+                "Sportsnet Ontario",
+                "Sportsnet NOW",
+                "Sportsnet+"
               ],
               "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/seattle-thunderbirds-edmonton-oil-kings-1993301"
-            },
-            {
-              "time": "2026-12-29T22:05:00-05:00",
-              "title": "Wenatchee Wild @ Spokane Chiefs",
-              "away": "Wenatchee Wild",
-              "home": "Spokane Chiefs",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/spokane-chiefs-wenatchee-wild-1993302"
-            },
-            {
-              "time": "2026-12-29T22:05:00-05:00",
-              "title": "Portland Winterhawks @ Tri-City Americans",
-              "away": "Portland Winterhawks",
-              "home": "Tri-City Americans",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/tri-city-americans-portland-winterhawks-1993303"
+              "venue": "Crypto.com Arena",
+              "raw": "https://www.livesportsontv.com/match/los-angeles-kings-toronto-maple-leafs-1976132"
             }
           ]
         },
@@ -472,26 +917,43 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-29T20:30:00-05:00",
-              "title": "Germany U20 @ Sweden U20",
-              "away": "Germany U20",
-              "home": "Sweden U20",
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Latvia U20 @ Norway U20",
+              "away": "Latvia U20",
+              "home": "Norway U20",
               "channels": [
                 "Sling TV",
                 "NHL Network",
                 "TSN+",
-                "TSN3",
-                "TSN4",
-                "RDS 2"
+                "RDS",
+                "TSN1",
+                "TSN5"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/sweden-u20-germany-u20-1986951"
+              "raw": "https://www.livesportsontv.com/match/norway-u20-latvia-u20-1986952"
+            },
+            {
+              "time": "2026-12-30T17:30:00-05:00",
+              "title": "Slovakia U20 @ Germany U20",
+              "away": "Slovakia U20",
+              "home": "Germany U20",
+              "channels": [
+                "Sling TV",
+                "NHL Network",
+                "TSN+",
+                "RDS",
+                "TSN1",
+                "TSN5"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/germany-u20-slovakia-u20-1986953"
             }
           ]
         }
       ]
     }
   ],
-  "parsed_from": "jsonld:28 match pages"
+  "parsed_from": "jsonld:60 match pages"
 }
