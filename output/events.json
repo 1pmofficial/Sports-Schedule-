@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:45:30.277322+00:00",
+  "generated_at": "2026-12-30T19:24:12.809409+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -12,22 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-30T11:30:00-05:00",
-              "title": "Louisville @ Auburn",
-              "away": "Louisville",
-              "home": "Auburn",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ESPN",
-                "TSN+",
-                "TSN3"
-              ],
-              "notes": [],
-              "venue": "EverBank Stadium, Jacksonville, FL",
-              "raw": "https://www.livesportsontv.com/match/auburn-louisville-1966706"
-            },
             {
               "time": "2026-12-30T15:00:00-05:00",
               "title": "Penn State @ Kentucky",
@@ -95,32 +79,6 @@
           "gender": "male",
           "events": [
             {
-              "time": "2026-12-30T12:00:00-05:00",
-              "title": "Forca Lleida @ Bilbao",
-              "away": "Forca Lleida",
-              "home": "Bilbao",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/bilbao-forca-lleida-1950024"
-            },
-            {
-              "time": "2026-12-30T12:00:00-05:00",
-              "title": "Leyma Coruna @ Breogan",
-              "away": "Leyma Coruna",
-              "home": "Breogan",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/breogan-leyma-coruna-1950025"
-            },
-            {
               "time": "2026-12-30T13:30:00-05:00",
               "title": "MoraBanc Andorra @ Basquet Girona",
               "away": "MoraBanc Andorra",
@@ -185,20 +143,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2026-12-30T12:00:00-05:00",
-              "title": "Toledo @ Michigan",
-              "away": "Toledo",
-              "home": "Michigan",
-              "channels": [
-                "Sling TV",
-                "Big Ten Network",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "Crisler Center, Ann Arbor, MI",
-              "raw": "https://www.livesportsontv.com/match/michigan-toledo-2001929"
-            },
             {
               "time": "2026-12-30T13:00:00-05:00",
               "title": "Chattanooga @ Western Carolina",
@@ -320,6 +264,20 @@
               "notes": [],
               "venue": "Alumni Hall (Navy), Annapolis, MD",
               "raw": "https://www.livesportsontv.com/match/navy-lafayette-2001944"
+            },
+            {
+              "time": "2026-12-30T16:00:00-05:00",
+              "title": "Seton Hall @ DePaul",
+              "away": "Seton Hall",
+              "home": "DePaul",
+              "channels": [
+                "Sling TV",
+                "HBO Max (US)",
+                "truTV"
+              ],
+              "notes": [],
+              "venue": "Wintrust Arena, Chicago, IL",
+              "raw": "https://www.livesportsontv.com/match/depaul-seton-hall-2001945"
             }
           ]
         },
@@ -521,19 +479,6 @@
           "gender": "female",
           "events": [
             {
-              "time": "2026-12-30T12:00:00-05:00",
-              "title": "Dayton @ George Mason",
-              "away": "Dayton",
-              "home": "George Mason",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "EagleBank Arena, Fairfax, VA",
-              "raw": "https://www.livesportsontv.com/match/george-mason-dayton-2001930"
-            },
-            {
               "time": "2026-12-30T13:00:00-05:00",
               "title": "Charlotte @ Temple",
               "away": "Charlotte",
@@ -624,6 +569,18 @@
               "notes": [],
               "venue": "Cotterell Court, Hamilton, NY",
               "raw": "https://www.livesportsontv.com/match/colgate-bucknell-2001964"
+            },
+            {
+              "time": "2026-12-30T14:00:00-05:00",
+              "title": "Marywood @ Le Moyne",
+              "away": "Marywood",
+              "home": "Le Moyne",
+              "channels": [
+                "NEC Front Row"
+              ],
+              "notes": [],
+              "venue": "Ted Grant Court, Syracuse, NY",
+              "raw": "https://www.livesportsontv.com/match/le-moyne-marywood-2002045"
             },
             {
               "time": "2026-12-30T14:00:00-05:00",
@@ -765,6 +722,18 @@
           "gender": "male",
           "events": [
             {
+              "time": "2026-12-30T15:30:00-05:00",
+              "title": "Lindenwood @ Michigan Tech",
+              "away": "Lindenwood",
+              "home": "Michigan Tech",
+              "channels": [
+                "SSSEN"
+              ],
+              "notes": [],
+              "venue": "Van Andel Arena, Grand Rapids, MI",
+              "raw": "https://www.livesportsontv.com/match/michigan-tech-lindenwood-2015977"
+            },
+            {
               "time": "2026-12-30T17:00:00-05:00",
               "title": "Northern Michigan @ Arizona State",
               "away": "Northern Michigan",
@@ -782,7 +751,8 @@
               "away": "Western Michigan",
               "home": "Michigan State",
               "channels": [
-                "Big Ten Plus"
+                "Big Ten Plus",
+                "SSSEN"
               ],
               "notes": [],
               "venue": "Van Andel Arena, Grand Rapids, MI",
@@ -818,6 +788,30 @@
               "notes": [],
               "venue": "TBD",
               "raw": "https://www.livesportsontv.com/match/jacksonville-icemen-south-carolina-stingrays-1904351"
+            },
+            {
+              "time": "2026-12-30T19:15:00-05:00",
+              "title": "Wheeling Nailers @ Indy Fuel",
+              "away": "Wheeling Nailers",
+              "home": "Indy Fuel",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/indy-fuel-wheeling-nailers-1904352"
+            },
+            {
+              "time": "2026-12-30T21:10:00-05:00",
+              "title": "New Mexico Goatheads @ Idaho Steelheads",
+              "away": "New Mexico Goatheads",
+              "home": "Idaho Steelheads",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/idaho-steelheads-new-mexico-goatheads-1904353"
             }
           ]
         },
