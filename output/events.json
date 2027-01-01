@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:33:36.819230+00:00",
+  "generated_at": "2027-01-01T20:48:42.801154+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -12,26 +12,6 @@
           "country": "USA",
           "gender": "male",
           "events": [
-            {
-              "time": "2027-01-01T12:00:00-05:00",
-              "title": "Iowa @ Notre Dame",
-              "away": "Iowa",
-              "home": "Notre Dame",
-              "channels": [
-                "Sling TV",
-                "HBO Max (US)",
-                "TBS",
-                "TNT",
-                "truTV",
-                "TSN+",
-                "TSN1",
-                "TSN3",
-                "TSN4"
-              ],
-              "notes": [],
-              "venue": "AT&T Stadium, Arlington, TX",
-              "raw": "https://www.livesportsontv.com/match/notre-dame-iowa-2003850"
-            },
             {
               "time": "2027-01-01T16:00:00-05:00",
               "title": "BYU @ University of Georgia",
@@ -54,28 +34,6 @@
               "notes": [],
               "venue": "Mercedes-Benz Stadium, Atlanta, GA",
               "raw": "https://www.livesportsontv.com/match/university-of-georgia-byu-2003851"
-            },
-            {
-              "time": "2027-01-01T20:00:00-05:00",
-              "title": "Texas @ Wake Forest",
-              "away": "Texas",
-              "home": "Wake Forest",
-              "channels": [
-                "Sling TV",
-                "ESPN Unlimited",
-                "ACC Network",
-                "ESPN",
-                "ESPN U",
-                "ESPN2",
-                "ESPN Deportes",
-                "SEC Network",
-                "TSN+",
-                "TSN1",
-                "TSN3"
-              ],
-              "notes": [],
-              "venue": "Rose Bowl, Pasadena, CA",
-              "raw": "https://www.livesportsontv.com/match/wake-forest-texas-2003852"
             }
           ]
         }
@@ -379,146 +337,10 @@
           ]
         },
         {
-          "league": "Super League Basketball",
-          "country": "United Kingdom",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2027-01-01T11:00:00-05:00",
-              "title": "Liverpool @ Leicester Riders",
-              "away": "Liverpool",
-              "home": "Leicester Riders",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/leicester-riders-liverpool-1955165"
-            }
-          ]
-        },
-        {
           "league": "Women's College Basketball",
           "country": "USA",
           "gender": "female",
           "events": [
-            {
-              "time": "2027-01-01T12:00:00-05:00",
-              "title": "Michigan @ Purdue",
-              "away": "Michigan",
-              "home": "Purdue",
-              "channels": [
-                "Sling TV",
-                "Big Ten Network",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "Mackey Arena, West Lafayette, IN",
-              "raw": "https://www.livesportsontv.com/match/purdue-michigan-2002681"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Sacred Heart @ Niagara",
-              "away": "Sacred Heart",
-              "home": "Niagara",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Gallagher Center, Niagara Falls, NY",
-              "raw": "https://www.livesportsontv.com/match/niagara-sacred-heart-2002682"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Manhattan @ Merrimack",
-              "away": "Manhattan",
-              "home": "Merrimack",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Hammel Court, North Andover, MA",
-              "raw": "https://www.livesportsontv.com/match/merrimack-manhattan-2002683"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Siena @ Iona",
-              "away": "Siena",
-              "home": "Iona",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Hynes Athletics Center, New Rochelle, NY",
-              "raw": "https://www.livesportsontv.com/match/iona-siena-2002684"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Marist @ Canisius",
-              "away": "Marist",
-              "home": "Canisius",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Koessler Athletic Center, Buffalo, NY",
-              "raw": "https://www.livesportsontv.com/match/canisius-marist-2002685"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Oregon State @ Princeton",
-              "away": "Oregon State",
-              "home": "Princeton",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Jadwin Gymnasium, Princeton, NJ",
-              "raw": "https://www.livesportsontv.com/match/princeton-oregon-state-2002686"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Campbell @ William & Mary",
-              "away": "Campbell",
-              "home": "William & Mary",
-              "channels": [
-                "FloSports"
-              ],
-              "notes": [],
-              "venue": "Kaplan Arena, Williamsburg, VA",
-              "raw": "https://www.livesportsontv.com/match/william-mary-campbell-2002687"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Elon @ Drexel",
-              "away": "Elon",
-              "home": "Drexel",
-              "channels": [
-                "FloSports"
-              ],
-              "notes": [],
-              "venue": "Daskalakis Athletic Center, Philadelphia, PA",
-              "raw": "https://www.livesportsontv.com/match/drexel-elon-2002688"
-            },
-            {
-              "time": "2027-01-01T13:00:00-05:00",
-              "title": "Hofstra @ Northeastern",
-              "away": "Hofstra",
-              "home": "Northeastern",
-              "channels": [
-                "NESN+",
-                "FloSports"
-              ],
-              "notes": [],
-              "venue": "Cabot Center, Boston, MA",
-              "raw": "https://www.livesportsontv.com/match/northeastern-hofstra-2002689"
-            },
             {
               "time": "2027-01-01T14:00:00-05:00",
               "title": "Iowa @ Michigan State",
@@ -532,6 +354,109 @@
               "notes": [],
               "venue": "Breslin Center, East Lansing, MI",
               "raw": "https://www.livesportsontv.com/match/michigan-state-iowa-2002691"
+            },
+            {
+              "time": "2027-01-01T14:00:00-05:00",
+              "title": "UIC @ Belmont",
+              "away": "UIC",
+              "home": "Belmont",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Curb Event Center Arena, Nashville, TN",
+              "raw": "https://www.livesportsontv.com/match/belmont-uic-2002692"
+            },
+            {
+              "time": "2027-01-01T14:00:00-05:00",
+              "title": "Rider @ Fairfield",
+              "away": "Rider",
+              "home": "Fairfield",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Leo D. Mahoney Arena, Fairfield, CT",
+              "raw": "https://www.livesportsontv.com/match/fairfield-rider-2002693"
+            },
+            {
+              "time": "2027-01-01T14:00:00-05:00",
+              "title": "Hampton @ North Carolina A&T",
+              "away": "Hampton",
+              "home": "North Carolina A&T",
+              "channels": [
+                "FloSports"
+              ],
+              "notes": [],
+              "venue": "Ellis Corbett Sports Center, Greensboro, NC",
+              "raw": "https://www.livesportsontv.com/match/north-carolina-at-hampton-2002694"
+            },
+            {
+              "time": "2027-01-01T14:00:00-05:00",
+              "title": "Towson @ Stony Brook",
+              "away": "Towson",
+              "home": "Stony Brook",
+              "channels": [
+                "SNY",
+                "FloSports"
+              ],
+              "notes": [],
+              "venue": "Stony Brook Arena, Stony Brook, NY",
+              "raw": "https://www.livesportsontv.com/match/stony-brook-towson-2002695"
+            },
+            {
+              "time": "2027-01-01T16:00:00-05:00",
+              "title": "Oregon @ Penn State",
+              "away": "Oregon",
+              "home": "Penn State",
+              "channels": [
+                "Sling TV",
+                "Big Ten Network",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "Rec Hall, University Park, PA",
+              "raw": "https://www.livesportsontv.com/match/penn-state-oregon-2002699"
+            },
+            {
+              "time": "2027-01-01T18:00:00-05:00",
+              "title": "Quinnipiac @ Saint Peter's",
+              "away": "Quinnipiac",
+              "home": "Saint Peter's",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Yanitelli Center, Jersey City, NJ",
+              "raw": "https://www.livesportsontv.com/match/saint-peters-quinnipiac-2002701"
+            },
+            {
+              "time": "2027-01-01T18:00:00-05:00",
+              "title": "Monmouth @ UNC Wilmington",
+              "away": "Monmouth",
+              "home": "UNC Wilmington",
+              "channels": [
+                "FloSports"
+              ],
+              "notes": [],
+              "venue": "Trask Coliseum, Wilmington, NC",
+              "raw": "https://www.livesportsontv.com/match/unc-wilmington-monmouth-2002702"
+            },
+            {
+              "time": "2027-01-01T19:00:00-05:00",
+              "title": "Valparaiso @ Bradley",
+              "away": "Valparaiso",
+              "home": "Bradley",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Renaissance Coliseum, Peoria, IL",
+              "raw": "https://www.livesportsontv.com/match/bradley-valparaiso-2002708"
             }
           ]
         }
@@ -939,6 +864,61 @@
               "notes": [],
               "venue": "TBD",
               "raw": "https://www.livesportsontv.com/match/fargo-force-usa-u18-1909605"
+            },
+            {
+              "time": "2027-01-01T20:05:00-05:00",
+              "title": "Dubuque Fighting Saints @ Madison Capitols",
+              "away": "Dubuque Fighting Saints",
+              "home": "Madison Capitols",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/madison-capitols-dubuque-fighting-saints-1909606"
+            },
+            {
+              "time": "2027-01-01T20:05:00-05:00",
+              "title": "Sioux Falls Stampede @ Sioux City",
+              "away": "Sioux Falls Stampede",
+              "home": "Sioux City",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/sioux-city-sioux-falls-stampede-1909607"
+            },
+            {
+              "time": "2027-01-01T20:05:00-05:00",
+              "title": "Lincoln Stars @ Tri-City Storm",
+              "away": "Lincoln Stars",
+              "home": "Tri-City Storm",
+              "channels": [
+                "FloHockey"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/tri-city-storm-lincoln-stars-1909608"
+            }
+          ]
+        },
+        {
+          "league": "WHL",
+          "country": "Canada",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2027-01-01T14:00:00-05:00",
+              "title": "Red Deer Rebels @ Calgary Hitmen",
+              "away": "Red Deer Rebels",
+              "home": "Calgary Hitmen",
+              "channels": [
+                "YouTube US"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/calgary-hitmen-red-deer-rebels-1993338"
             }
           ]
         }
