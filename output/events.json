@@ -1,29 +1,360 @@
 {
-  "generated_at": "2027-01-02T01:55:34.350810+00:00",
+  "generated_at": "2027-01-02T09:00:37.490598+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
-  "total_events": 34,
+  "total_events": 60,
   "sports": [
+    {
+      "sport": "American Football",
+      "leagues": [
+        {
+          "league": "College Football",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Oklahoma @ Wisconsin",
+              "away": "Oklahoma",
+              "home": "Wisconsin",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "TSN+",
+                "TSN3"
+              ],
+              "notes": [],
+              "venue": "Camping World Stadium, Orlando, FL",
+              "raw": "https://www.livesportsontv.com/match/wisconsin-oklahoma-1966713"
+            },
+            {
+              "time": "2027-01-02T16:00:00-05:00",
+              "title": "Memphis @ Louisiana Tech",
+              "away": "Memphis",
+              "home": "Louisiana Tech",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ESPN",
+                "TSN+"
+              ],
+              "notes": [],
+              "venue": "Gerald J. Ford Stadium, Dallas, TX",
+              "raw": "https://www.livesportsontv.com/match/louisiana-tech-memphis-1966714"
+            },
+            {
+              "time": "2027-01-02T16:00:00-05:00",
+              "title": "Texas @ Wake Forest",
+              "away": "Texas",
+              "home": "Wake Forest",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "ESPN Deportes"
+              ],
+              "notes": [],
+              "venue": "Rose Bowl, Pasadena, CA",
+              "raw": "https://www.livesportsontv.com/match/wake-forest-texas-2003852"
+            },
+            {
+              "time": "2027-01-02T16:30:00-05:00",
+              "title": "Ohio @ North Dakota State",
+              "away": "Ohio",
+              "home": "North Dakota State",
+              "channels": [
+                "ESPN Unlimited",
+                "CW",
+                "MyNetworkTV",
+                "Peachtree TV",
+                "KUNS-TV",
+                "WGN Canada"
+              ],
+              "notes": [],
+              "venue": "Casino Del Sol Stadium, Tucson, AZ",
+              "raw": "https://www.livesportsontv.com/match/north-dakota-state-ohio-1972776"
+            },
+            {
+              "time": "2027-01-02T19:30:00-05:00",
+              "title": "Iowa State @ LSU",
+              "away": "Iowa State",
+              "home": "LSU",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ABC",
+                "TSN+",
+                "TSN2"
+              ],
+              "notes": [],
+              "venue": "Simmons Bank Liberty Stadium, Memphis, TN",
+              "raw": "https://www.livesportsontv.com/match/lsu-iowa-state-1966715"
+            }
+          ]
+        },
+        {
+          "league": "NFL",
+          "country": "USA",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2027-01-02T16:30:00-05:00",
+              "title": "Washington Commanders @ Jacksonville Jaguars",
+              "away": "Washington Commanders",
+              "home": "Jacksonville Jaguars",
+              "channels": [
+                "Sling TV",
+                "Peacock",
+                "NFL+",
+                "NBC",
+                "NBC Universo",
+                "TeleXitos",
+                "TSN+",
+                "TSN3",
+                "RDS 2",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "EverBank Stadium",
+              "raw": "https://www.livesportsontv.com/match/jacksonville-jaguars-washington-commanders-2010796"
+            },
+            {
+              "time": "2027-01-02T20:00:00-05:00",
+              "title": "Kansas City Chiefs @ Los Angeles Chargers",
+              "away": "Kansas City Chiefs",
+              "home": "Los Angeles Chargers",
+              "channels": [
+                "Peacock",
+                "NFL+",
+                "KSHB-NBC",
+                "KNBC-NBC",
+                "TSN+",
+                "TSN3",
+                "RDS 2",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "SoFi Stadium",
+              "raw": "https://www.livesportsontv.com/match/los-angeles-chargers-kansas-city-chiefs-2010797"
+            }
+          ]
+        }
+      ]
+    },
     {
       "sport": "Basketball",
       "leagues": [
+        {
+          "league": "ACB",
+          "country": "Spain",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Valencia @ Obradoiro CAB",
+              "away": "Valencia",
+              "home": "Obradoiro CAB",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/obradoiro-cab-valencia-1950029"
+            },
+            {
+              "time": "2027-01-02T13:30:00-05:00",
+              "title": "Bilbao @ Unicaja",
+              "away": "Bilbao",
+              "home": "Unicaja",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/unicaja-bilbao-1950030"
+            },
+            {
+              "time": "2027-01-02T15:00:00-05:00",
+              "title": "Tenerife @ Real Madrid",
+              "away": "Tenerife",
+              "home": "Real Madrid",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/real-madrid-tenerife-1950031"
+            }
+          ]
+        },
+        {
+          "league": "Lega Basket Serie A",
+          "country": "Italy",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2027-01-02T11:00:00-05:00",
+              "title": "Varese @ Olimpia Milano",
+              "away": "Varese",
+              "home": "Olimpia Milano",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/olimpia-milano-varese-1940583"
+            }
+          ]
+        },
         {
           "league": "Men's College Basketball",
           "country": "USA",
           "gender": "male",
           "events": [
             {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Fairfield @ Rider",
-              "away": "Fairfield",
-              "home": "Rider",
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Texas Tech @ Cincinnati",
+              "away": "Texas Tech",
+              "home": "Cincinnati",
               "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
+                "Sling TV",
+                "FOX",
+                "FOX One",
+                "DAZN Canada"
               ],
               "notes": [],
-              "venue": "Canastra Hammer Arena, Lawrenceville, NJ",
-              "raw": "https://www.livesportsontv.com/match/rider-fairfield-2004435"
+              "venue": "Fifth Third Arena (OH), Cincinnati, OH",
+              "raw": "https://www.livesportsontv.com/match/cincinnati-texas-tech-2002788"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Kansas State @ Baylor",
+              "away": "Kansas State",
+              "home": "Baylor",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ESPN2",
+                "TSN+"
+              ],
+              "notes": [],
+              "venue": "Foster Pavilion, Waco, TX",
+              "raw": "https://www.livesportsontv.com/match/baylor-kansas-state-2002789"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Rutgers @ Purdue",
+              "away": "Rutgers",
+              "home": "Purdue",
+              "channels": [
+                "Sling TV",
+                "Big Ten Network",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "Mackey Arena, West Lafayette, IN",
+              "raw": "https://www.livesportsontv.com/match/purdue-rutgers-2002790"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Ohio State @ Iowa",
+              "away": "Ohio State",
+              "home": "Iowa",
+              "channels": [
+                "Peacock",
+                "NBC Sports Network",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "Carver-Hawkeye Arena, Iowa City, IA",
+              "raw": "https://www.livesportsontv.com/match/iowa-ohio-state-2002791"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Seton Hall @ Xavier",
+              "away": "Seton Hall",
+              "home": "Xavier",
+              "channels": [
+                "Sling TV",
+                "FOX Sports 1",
+                "FOX One",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "Cintas Center, Cincinnati, OH",
+              "raw": "https://www.livesportsontv.com/match/xavier-seton-hall-2002792"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Georgia Tech @ Syracuse",
+              "away": "Georgia Tech",
+              "home": "Syracuse",
+              "channels": [
+                "ESPN Unlimited",
+                "CW"
+              ],
+              "notes": [],
+              "venue": "JMA Wireless Dome, Syracuse, NY",
+              "raw": "https://www.livesportsontv.com/match/syracuse-georgia-tech-2002793"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Towson @ Campbell",
+              "away": "Towson",
+              "home": "Campbell",
+              "channels": [
+                "CBS Sports Network"
+              ],
+              "notes": [],
+              "venue": "John W. Pope Jr. Convocation Center, Buies Creek, NC",
+              "raw": "https://www.livesportsontv.com/match/campbell-towson-2002794"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "New Hampshire @ UMass Lowell",
+              "away": "New Hampshire",
+              "home": "UMass Lowell",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ESPN U"
+              ],
+              "notes": [],
+              "venue": "Kennedy Family Athletic Complex, Lowell, MA",
+              "raw": "https://www.livesportsontv.com/match/umass-lowell-new-hampshire-2002841"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "Arizona @ Iowa State",
+              "away": "Arizona",
+              "home": "Iowa State",
+              "channels": [
+                "Sling TV",
+                "ESPN Unlimited",
+                "ESPN",
+                "TSN+"
+              ],
+              "notes": [],
+              "venue": "Hilton Coliseum, Ames, IA",
+              "raw": "https://www.livesportsontv.com/match/iowa-state-arizona-2003049"
+            },
+            {
+              "time": "2027-01-02T12:30:00-05:00",
+              "title": "Duquesne @ VCU",
+              "away": "Duquesne",
+              "home": "VCU",
+              "channels": [
+                "Sling TV",
+                "USA Network"
+              ],
+              "notes": [],
+              "venue": "Siegel Center, Richmond, VA",
+              "raw": "https://www.livesportsontv.com/match/vcu-duquesne-2003028"
             }
           ]
         },
@@ -33,91 +364,170 @@
           "gender": "male",
           "events": [
             {
-              "time": "2027-01-01T19:30:00-05:00",
-              "title": "Orlando Magic @ Detroit Pistons",
-              "away": "Orlando Magic",
-              "home": "Detroit Pistons",
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Cleveland Cavaliers @ Charlotte Hornets",
+              "away": "Cleveland Cavaliers",
+              "home": "Charlotte Hornets",
               "channels": [
                 "NBA League Pass",
-                "TV20 Detroit",
-                "MagicTV 27",
+                "TV 64",
+                "Rock Entertainment Sports Network",
+                "WOIO-CBS",
                 "DAZN (Local)"
               ],
               "notes": [],
-              "venue": "Detroit Little Caesars Arena",
-              "raw": "https://www.livesportsontv.com/match/detroit-pistons-orlando-magic-1950891"
+              "venue": "Charlotte Spectrum Center",
+              "raw": "https://www.livesportsontv.com/match/charlotte-hornets-cleveland-cavaliers-1950896"
             },
             {
-              "time": "2027-01-01T19:30:00-05:00",
-              "title": "Los Angeles Clippers @ Toronto Raptors",
-              "away": "Los Angeles Clippers",
-              "home": "Toronto Raptors",
-              "channels": [
-                "NBA League Pass",
-                "ClipperVision",
-                "TSN+",
-                "TSN1",
-                "TSN3",
-                "TSN4",
-                "TSN5"
-              ],
-              "notes": [],
-              "venue": "Toronto Scotiabank Arena",
-              "raw": "https://www.livesportsontv.com/match/toronto-raptors-los-angeles-clippers-1950892"
-            },
-            {
-              "time": "2027-01-01T20:00:00-05:00",
-              "title": "Philadelphia 76ers @ Milwaukee Bucks",
-              "away": "Philadelphia 76ers",
-              "home": "Milwaukee Bucks",
-              "channels": [
-                "NBA League Pass",
-                "Bucks+",
-                "MY24",
-                "NBC Sports Philadelphia",
-                "Peacock (Local)",
-                "Sportsnet",
-                "Sportsnet One",
-                "Sportsnet NOW"
-              ],
-              "notes": [],
-              "venue": "Milwaukee Fiserv Forum",
-              "raw": "https://www.livesportsontv.com/match/milwaukee-bucks-philadelphia-76ers-1950893"
-            },
-            {
-              "time": "2027-01-01T20:30:00-05:00",
-              "title": "Dallas Mavericks @ Houston Rockets",
-              "away": "Dallas Mavericks",
-              "home": "Houston Rockets",
+              "time": "2027-01-02T17:00:00-05:00",
+              "title": "New York Knicks @ Denver Nuggets",
+              "away": "New York Knicks",
+              "home": "Denver Nuggets",
               "channels": [
                 "Sling TV",
-                "Space City Home Network",
-                "MavsTV+",
+                "Altitude",
+                "Altitude 2",
+                "MSG Sportsnet",
                 "NBA TV",
-                "KFAA 29",
-                "Sportsnet+",
+                "Altitude+",
+                "DAZN (Local)",
                 "TSN+"
               ],
               "notes": [],
-              "venue": "Houston Toyota Center",
-              "raw": "https://www.livesportsontv.com/match/houston-rockets-dallas-mavericks-1950894"
+              "venue": "Denver Ball Arena",
+              "raw": "https://www.livesportsontv.com/match/denver-nuggets-new-york-knicks-1950897"
             },
             {
-              "time": "2027-01-01T21:30:00-05:00",
-              "title": "Boston Celtics @ Utah Jazz",
-              "away": "Boston Celtics",
-              "home": "Utah Jazz",
+              "time": "2027-01-02T19:00:00-05:00",
+              "title": "Minnesota Timberwolves @ Indiana Pacers",
+              "away": "Minnesota Timberwolves",
+              "home": "Indiana Pacers",
               "channels": [
                 "NBA League Pass",
-                "NBC Sports Boston",
-                "Jazz+",
-                "KJZZ 14",
-                "Peacock (Local)",
+                "DAZN (Local)"
+              ],
+              "notes": [],
+              "venue": "Indianapolis Gainbridge Fieldhouse",
+              "raw": "https://www.livesportsontv.com/match/indiana-pacers-minnesota-timberwolves-1950898"
+            },
+            {
+              "time": "2027-01-02T19:00:00-05:00",
+              "title": "Miami Heat @ New Orleans Pelicans",
+              "away": "Miami Heat",
+              "home": "New Orleans Pelicans",
+              "channels": [
+                "NBA League Pass",
+                "Pelicans+",
+                "Gulf Coast Sports & Entertainment Network",
+                "WPLG Local 10",
+                "Local10+ Platinum"
+              ],
+              "notes": [],
+              "venue": "New Orleans Smoothie King Center",
+              "raw": "https://www.livesportsontv.com/match/new-orleans-pelicans-miami-heat-1950899"
+            },
+            {
+              "time": "2027-01-02T19:30:00-05:00",
+              "title": "Dallas Mavericks @ Atlanta Hawks",
+              "away": "Dallas Mavericks",
+              "home": "Atlanta Hawks",
+              "channels": [
+                "Sling TV",
+                "MavsTV+",
+                "NBA TV",
+                "Atlanta News First",
+                "Peachtree Sports Network",
+                "KFAA 29",
+                "Prime Video (Local)",
                 "NBA TV Canada"
               ],
               "notes": [],
-              "venue": "Salt Lake City Delta Center",
-              "raw": "https://www.livesportsontv.com/match/utah-jazz-boston-celtics-1950895"
+              "venue": "Atlanta State Farm Arena",
+              "raw": "https://www.livesportsontv.com/match/atlanta-hawks-dallas-mavericks-1950900"
+            },
+            {
+              "time": "2027-01-02T20:00:00-05:00",
+              "title": "Los Angeles Lakers @ Chicago Bulls",
+              "away": "Los Angeles Lakers",
+              "home": "Chicago Bulls",
+              "channels": [
+                "NBA League Pass",
+                "Chicago Sports Network",
+                "Spectrum SportsNet",
+                "Spectrum SportsNet+",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Chicago United Center",
+              "raw": "https://www.livesportsontv.com/match/chicago-bulls-los-angeles-lakers-1950901"
+            },
+            {
+              "time": "2027-01-02T20:00:00-05:00",
+              "title": "Utah Jazz @ Oklahoma City Thunder",
+              "away": "Utah Jazz",
+              "home": "Oklahoma City Thunder",
+              "channels": [
+                "NBA League Pass",
+                "Thunder+",
+                "Jazz+",
+                "KJZZ 14",
+                "KSBI Channel 52",
+                "KQCW-CW"
+              ],
+              "notes": [],
+              "venue": "Oklahoma City Paycom Center",
+              "raw": "https://www.livesportsontv.com/match/oklahoma-city-thunder-utah-jazz-1950902"
+            },
+            {
+              "time": "2027-01-02T20:30:00-05:00",
+              "title": "Brooklyn Nets @ Golden State Warriors",
+              "away": "Brooklyn Nets",
+              "home": "Golden State Warriors",
+              "channels": [
+                "NBA League Pass",
+                "NBC Sports Bay Area",
+                "YES",
+                "Peacock (Local)",
+                "DAZN (Local)"
+              ],
+              "notes": [],
+              "venue": "San Francisco Chase Center",
+              "raw": "https://www.livesportsontv.com/match/golden-state-warriors-brooklyn-nets-1950903"
+            },
+            {
+              "time": "2027-01-02T21:00:00-05:00",
+              "title": "Sacramento Kings @ Phoenix Suns",
+              "away": "Sacramento Kings",
+              "home": "Phoenix Suns",
+              "channels": [
+                "NBA League Pass",
+                "NBC Sports California",
+                "Arizona's Family Sports",
+                "Suns+",
+                "3TV",
+                "Peacock (Local)"
+              ],
+              "notes": [],
+              "venue": "Phoenix Mortgage Matchup Center",
+              "raw": "https://www.livesportsontv.com/match/phoenix-suns-sacramento-kings-1950904"
+            },
+            {
+              "time": "2027-01-02T22:00:00-05:00",
+              "title": "Boston Celtics @ Portland Trail Blazers",
+              "away": "Boston Celtics",
+              "home": "Portland Trail Blazers",
+              "channels": [
+                "Sling TV",
+                "BlazerVision",
+                "NBA TV",
+                "NBC Sports Boston",
+                "KUNP Portland",
+                "Peacock (Local)"
+              ],
+              "notes": [],
+              "venue": "Portland Moda Center",
+              "raw": "https://www.livesportsontv.com/match/portland-trail-blazers-boston-celtics-1950905"
             }
           ]
         },
@@ -127,17 +537,154 @@
           "gender": "male",
           "events": [
             {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Windy City Bulls @ Grand Rapids Gold",
-              "away": "Windy City Bulls",
-              "home": "Grand Rapids Gold",
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Motor City Cruise @ Maine Celtics",
+              "away": "Motor City Cruise",
+              "home": "Maine Celtics",
               "channels": [
-                "Chicago Sports Network",
+                "Sling TV",
+                "NBA TV",
+                "NBC Sports Boston"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/maine-celtics-motor-city-cruise-1960718"
+            },
+            {
+              "time": "2027-01-02T14:00:00-05:00",
+              "title": "Wisconsin Herd @ Laketown Squadron",
+              "away": "Wisconsin Herd",
+              "home": "Laketown Squadron",
+              "channels": [
+                "NBA App",
+                "TV 32"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/laketown-squadron-wisconsin-herd-1960719"
+            },
+            {
+              "time": "2027-01-02T14:00:00-05:00",
+              "title": "College Park Skyhawks @ Raptors 905",
+              "away": "College Park Skyhawks",
+              "home": "Raptors 905",
+              "channels": [
+                "NBA App",
+                "Sportsnet NOW",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/raptors-905-college-park-skyhawks-1960720"
+            },
+            {
+              "time": "2027-01-02T19:00:00-05:00",
+              "title": "Delaware Blue Coats @ Cleveland Charge",
+              "away": "Delaware Blue Coats",
+              "home": "Cleveland Charge",
+              "channels": [
                 "NBA App"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/grand-rapids-gold-windy-city-bulls-1960717"
+              "raw": "https://www.livesportsontv.com/match/cleveland-charge-delaware-blue-coats-1960721"
+            },
+            {
+              "time": "2027-01-02T19:00:00-05:00",
+              "title": "Windy City Bulls @ Grand Rapids Gold",
+              "away": "Windy City Bulls",
+              "home": "Grand Rapids Gold",
+              "channels": [
+                "NBA App"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/grand-rapids-gold-windy-city-bulls-1960722"
+            },
+            {
+              "time": "2027-01-02T20:00:00-05:00",
+              "title": "Salt Lake City Stars @ Iowa Wolves",
+              "away": "Salt Lake City Stars",
+              "home": "Iowa Wolves",
+              "channels": [
+                "Roku Sports",
+                "NBA App"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/iowa-wolves-salt-lake-city-stars-1960723"
+            },
+            {
+              "time": "2027-01-02T20:00:00-05:00",
+              "title": "Agua Caliente Clippers @ Memphis Hustle",
+              "away": "Agua Caliente Clippers",
+              "home": "Memphis Hustle",
+              "channels": [
+                "NBA App"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/memphis-hustle-agua-caliente-clippers-1960724"
+            },
+            {
+              "time": "2027-01-02T20:00:00-05:00",
+              "title": "Valley Suns @ Texas Legends",
+              "away": "Valley Suns",
+              "home": "Texas Legends",
+              "channels": [
+                "NBA App"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/texas-legends-valley-suns-1960725"
+            },
+            {
+              "time": "2027-01-02T20:30:00-05:00",
+              "title": "Santa Cruz Warriors @ Rio Grande Valley Vipers",
+              "away": "Santa Cruz Warriors",
+              "home": "Rio Grande Valley Vipers",
+              "channels": [
+                "Space City Home Network",
+                "NBC Sports Bay Area",
+                "NBC Sports Bay Area Plus",
+                "NBA App"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/rio-grande-valley-vipers-santa-cruz-warriors-1960726"
+            }
+          ]
+        },
+        {
+          "league": "Super League Basketball",
+          "country": "United Kingdom",
+          "gender": "male",
+          "events": [
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Sheffield Sharks @ London Lions",
+              "away": "Sheffield Sharks",
+              "home": "London Lions",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/london-lions-sheffield-sharks-1955166"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Cheshire Phoenix @ Surrey 89ers",
+              "away": "Cheshire Phoenix",
+              "home": "Surrey 89ers",
+              "channels": [
+                "DAZN US",
+                "DAZN Canada"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/surrey-89ers-cheshire-phoenix-1955167"
             }
           ]
         },
@@ -147,17 +694,134 @@
           "gender": "female",
           "events": [
             {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Valparaiso @ Bradley",
-              "away": "Valparaiso",
-              "home": "Bradley",
+              "time": "2027-01-02T11:00:00-05:00",
+              "title": "North Carolina Central @ Norfolk State",
+              "away": "North Carolina Central",
+              "home": "Norfolk State",
+              "channels": [
+                "MEAC Network"
+              ],
+              "notes": [],
+              "venue": "Joseph G. Echols Hall, Norfolk, VA",
+              "raw": "https://www.livesportsontv.com/match/norfolk-state-north-carolina-central-2002872"
+            },
+            {
+              "time": "2027-01-02T12:00:00-05:00",
+              "title": "New Mexico State @ Florida International",
+              "away": "New Mexico State",
+              "home": "Florida International",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited"
               ],
               "notes": [],
-              "venue": "Renaissance Coliseum, Peoria, IL",
-              "raw": "https://www.livesportsontv.com/match/bradley-valparaiso-2002708"
+              "venue": "Ocean Bank Convocation Center, Miami, FL",
+              "raw": "https://www.livesportsontv.com/match/florida-international-new-mexico-state-2002796"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Richmond @ St. Bonaventure",
+              "away": "Richmond",
+              "home": "St. Bonaventure",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "YES"
+              ],
+              "notes": [],
+              "venue": "Reilly Center, Saint Bonaventure, NY",
+              "raw": "https://www.livesportsontv.com/match/st-bonaventure-richmond-2002807"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Arizona State @ UCF",
+              "away": "Arizona State",
+              "home": "UCF",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Addition Financial Arena, Orlando, FL",
+              "raw": "https://www.livesportsontv.com/match/ucf-arizona-state-2002808"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Mercyhurst @ Le Moyne",
+              "away": "Mercyhurst",
+              "home": "Le Moyne",
+              "channels": [
+                "NEC Front Row"
+              ],
+              "notes": [],
+              "venue": "Ted Grant Court, Syracuse, NY",
+              "raw": "https://www.livesportsontv.com/match/le-moyne-mercyhurst-2002809"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Loyola Maryland @ Army",
+              "away": "Loyola Maryland",
+              "home": "Army",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Patriot League TV"
+              ],
+              "notes": [],
+              "venue": "Christl Arena, West Point, NY",
+              "raw": "https://www.livesportsontv.com/match/army-loyola-maryland-2002811"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Youngstown State @ Northern Kentucky",
+              "away": "Youngstown State",
+              "home": "Northern Kentucky",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Truist Arena, Highland Heights, KY",
+              "raw": "https://www.livesportsontv.com/match/northern-kentucky-youngstown-state-2002812"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Bethune-Cookman @ Florida A&M",
+              "away": "Bethune-Cookman",
+              "home": "Florida A&M",
+              "channels": [
+                "HBCU GO",
+                "SWAC TV"
+              ],
+              "notes": [],
+              "venue": "Al Lawson Center, Tallahassee, FL",
+              "raw": "https://www.livesportsontv.com/match/florida-am-bethune-cookman-2002813"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Wofford @ Furman",
+              "away": "Wofford",
+              "home": "Furman",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Timmons Arena, Greenville, SC",
+              "raw": "https://www.livesportsontv.com/match/furman-wofford-2002814"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Bryant @ Maine",
+              "away": "Bryant",
+              "home": "Maine",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited"
+              ],
+              "notes": [],
+              "venue": "Skip Chappelle Court in Memorial Gymnasium, Orono, ME",
+              "raw": "https://www.livesportsontv.com/match/maine-bryant-2002815"
             }
           ]
         }
@@ -167,326 +831,123 @@
       "sport": "Ice Hockey",
       "leagues": [
         {
-          "league": "AHL",
+          "league": "NHL",
           "country": "USA",
           "gender": "male",
           "events": [
             {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Calgary Wranglers @ Manitoba Moose",
-              "away": "Calgary Wranglers",
-              "home": "Manitoba Moose",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/manitoba-moose-calgary-wranglers-1926137"
-            },
-            {
-              "time": "2027-01-01T19:05:00-05:00",
-              "title": "Lehigh Valley Phantoms @ Wilkes-Barre/Scranton",
-              "away": "Lehigh Valley Phantoms",
-              "home": "Wilkes-Barre/Scranton",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/wilkes-barrescranton-lehigh-valley-phantoms-1926136"
-            }
-          ]
-        },
-        {
-          "league": "College Ice Hockey",
-          "country": "USA",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Miami (OH) @ Maine",
-              "away": "Miami (OH)",
-              "home": "Maine",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Harold Alfond Sports Arena, Orono, ME",
-              "raw": "https://www.livesportsontv.com/match/maine-miami-oh-2002710"
-            },
-            {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "UMass Lowell @ Princeton",
-              "away": "UMass Lowell",
-              "home": "Princeton",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Hobey Baker Memorial Rink, Princeton, NJ",
-              "raw": "https://www.livesportsontv.com/match/princeton-umass-lowell-2002711"
-            },
-            {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Harvard @ Yale",
-              "away": "Harvard",
-              "home": "Yale",
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Montreal Canadiens @ Florida Panthers",
+              "away": "Montreal Canadiens",
+              "home": "Florida Panthers",
               "channels": [
                 "ESPN Select",
                 "ESPN Unlimited",
-                "NESN+"
+                "Scripps 66",
+                "Sportsnet+",
+                "TSN+",
+                "TSN2",
+                "TVA Sports"
               ],
               "notes": [],
-              "venue": "Ingalls Rink, New Haven, CT",
-              "raw": "https://www.livesportsontv.com/match/yale-harvard-2002713"
-            },
-            {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Dartmouth @ Brown",
-              "away": "Dartmouth",
-              "home": "Brown",
-              "channels": [
-                "ESPN Select",
-                "ESPN Unlimited",
-                "SNY"
-              ],
-              "notes": [],
-              "venue": "Meehan Auditorium, Providence, RI",
-              "raw": "https://www.livesportsontv.com/match/brown-dartmouth-2002714"
-            },
-            {
-              "time": "2027-01-01T20:00:00-05:00",
-              "title": "Alaska Fairbanks @ St. Cloud State",
-              "away": "Alaska Fairbanks",
-              "home": "St. Cloud State",
-              "channels": [
-                "Gulf Coast Sports & Entertainment Network"
-              ],
-              "notes": [],
-              "venue": "Herb Brooks National Hockey Center, Saint Cloud, MN",
-              "raw": "https://www.livesportsontv.com/match/st-cloud-state-alaska-fairbanks-2002716"
+              "venue": "Amerant Bank Arena",
+              "raw": "https://www.livesportsontv.com/match/florida-panthers-montreal-canadiens-1978719"
             }
           ]
         },
         {
-          "league": "ECHL",
-          "country": "USA",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "South Carolina Stingrays @ Orlando Solar Bears",
-              "away": "South Carolina Stingrays",
-              "home": "Orlando Solar Bears",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/orlando-solar-bears-south-carolina-stingrays-1904367"
-            },
-            {
-              "time": "2027-01-01T19:15:00-05:00",
-              "title": "Kalamazoo Wings @ Toledo Walleye",
-              "away": "Kalamazoo Wings",
-              "home": "Toledo Walleye",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/toledo-walleye-kalamazoo-wings-1904368"
-            },
-            {
-              "time": "2027-01-01T20:05:00-05:00",
-              "title": "Tulsa Oilers @ Kansas City",
-              "away": "Tulsa Oilers",
-              "home": "Kansas City",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/kansas-city-tulsa-oilers-1904369"
-            },
-            {
-              "time": "2027-01-01T20:05:00-05:00",
-              "title": "Rapid City Rush @ Wichita Thunder",
-              "away": "Rapid City Rush",
-              "home": "Wichita Thunder",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/wichita-thunder-rapid-city-rush-1904370"
-            },
-            {
-              "time": "2027-01-01T20:10:00-05:00",
-              "title": "Savannah Ghost Pirates @ Allen Americans",
-              "away": "Savannah Ghost Pirates",
-              "home": "Allen Americans",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/allen-americans-savannah-ghost-pirates-1904371"
-            },
-            {
-              "time": "2027-01-01T21:10:00-05:00",
-              "title": "New Mexico Goatheads @ Idaho Steelheads",
-              "away": "New Mexico Goatheads",
-              "home": "Idaho Steelheads",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/idaho-steelheads-new-mexico-goatheads-1904372"
-            }
-          ]
-        },
-        {
-          "league": "OHL",
-          "country": "Canada",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2027-01-01T19:07:00-05:00",
-              "title": "Peterborough Petes @ Guelph Storm",
-              "away": "Peterborough Petes",
-              "home": "Guelph Storm",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/guelph-storm-peterborough-petes-1993345"
-            }
-          ]
-        },
-        {
-          "league": "USHL",
-          "country": "USA",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Cedar Rapids @ Youngstown Phantoms",
-              "away": "Cedar Rapids",
-              "home": "Youngstown Phantoms",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/youngstown-phantoms-cedar-rapids-1909604"
-            },
-            {
-              "time": "2027-01-01T20:05:00-05:00",
-              "title": "USA U18 @ Fargo Force",
-              "away": "USA U18",
-              "home": "Fargo Force",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/fargo-force-usa-u18-1909605"
-            },
-            {
-              "time": "2027-01-01T20:05:00-05:00",
-              "title": "Dubuque Fighting Saints @ Madison Capitols",
-              "away": "Dubuque Fighting Saints",
-              "home": "Madison Capitols",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/madison-capitols-dubuque-fighting-saints-1909606"
-            },
-            {
-              "time": "2027-01-01T20:05:00-05:00",
-              "title": "Sioux Falls Stampede @ Sioux City",
-              "away": "Sioux Falls Stampede",
-              "home": "Sioux City",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/sioux-city-sioux-falls-stampede-1909607"
-            },
-            {
-              "time": "2027-01-01T20:05:00-05:00",
-              "title": "Lincoln Stars @ Tri-City Storm",
-              "away": "Lincoln Stars",
-              "home": "Tri-City Storm",
-              "channels": [
-                "FloHockey"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/tri-city-storm-lincoln-stars-1909608"
-            }
-          ]
-        },
-        {
-          "league": "WHL",
-          "country": "Canada",
-          "gender": "male",
-          "events": [
-            {
-              "time": "2027-01-01T19:00:00-05:00",
-              "title": "Moose Jaw Warriors @ Brandon Wheat Kings",
-              "away": "Moose Jaw Warriors",
-              "home": "Brandon Wheat Kings",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/brandon-wheat-kings-moose-jaw-warriors-1993344"
-            },
-            {
-              "time": "2027-01-01T20:05:00-05:00",
-              "title": "Seattle Thunderbirds @ Everett Silvertips",
-              "away": "Seattle Thunderbirds",
-              "home": "Everett Silvertips",
-              "channels": [
-                "YouTube US"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/everett-silvertips-seattle-thunderbirds-1993346"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Lacrosse",
-      "leagues": [
-        {
-          "league": "NLL",
+          "league": "World Junior Championship",
           "country": "International",
           "gender": "male",
           "events": [
             {
-              "time": "2027-01-01T21:00:00-05:00",
-              "title": "Georgia Swarm @ Colorado Mammoth",
-              "away": "Georgia Swarm",
-              "home": "Colorado Mammoth",
+              "time": "2027-01-02T11:00:00-05:00",
+              "title": "Norway U20 @ Germany U20",
+              "away": "Norway U20",
+              "home": "Germany U20",
               "channels": [
-                "FloSports"
+                "TSN+",
+                "TSN4"
               ],
               "notes": [],
-              "venue": "Ball Arena",
-              "raw": "https://www.livesportsontv.com/match/colorado-mammoth-georgia-swarm-2002203"
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/germany-u20-norway-u20-2016458"
+            },
+            {
+              "time": "2027-01-02T13:00:00-05:00",
+              "title": "Switzerland U20 @ Finland U20",
+              "away": "Switzerland U20",
+              "home": "Finland U20",
+              "channels": [
+                "Sling TV",
+                "NHL Network",
+                "TSN+",
+                "RDS",
+                "TSN1",
+                "TSN5"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/finland-u20-switzerland-u20-2016569"
+            },
+            {
+              "time": "2027-01-02T15:30:00-05:00",
+              "title": "Sweden U20 @ Czech Republic U20",
+              "away": "Sweden U20",
+              "home": "Czech Republic U20",
+              "channels": [
+                "Sling TV",
+                "ESPN Select",
+                "ESPN Unlimited",
+                "NHL Network",
+                "TSN+",
+                "RDS",
+                "TSN4",
+                "TSN5",
+                "TSN 4K"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/czech-republic-u20-sweden-u20-2016570"
+            },
+            {
+              "time": "2027-01-02T18:00:00-05:00",
+              "title": "Latvia U20 @ USA U20",
+              "away": "Latvia U20",
+              "home": "USA U20",
+              "channels": [
+                "Sling TV",
+                "NHL Network",
+                "TSN+",
+                "RDS",
+                "TSN1",
+                "TSN5",
+                "RDS Info"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/usa-u20-latvia-u20-2016571"
+            },
+            {
+              "time": "2027-01-02T20:30:00-05:00",
+              "title": "Slovakia U20 @ Canada U20",
+              "away": "Slovakia U20",
+              "home": "Canada U20",
+              "channels": [
+                "Sling TV",
+                "ESPN Select",
+                "ESPN Unlimited",
+                "NHL Network",
+                "TSN+",
+                "RDS",
+                "TSN1",
+                "TSN4",
+                "TSN5",
+                "TSN 4K"
+              ],
+              "notes": [],
+              "venue": "TBD",
+              "raw": "https://www.livesportsontv.com/match/canada-u20-slovakia-u20-2016572"
             }
           ]
         }
@@ -496,87 +957,40 @@
       "sport": "Soccer",
       "leagues": [
         {
-          "league": "A-League",
-          "country": "Australia",
+          "league": "Süper Lig",
+          "country": "Turkiye",
           "gender": "male",
           "events": [
             {
-              "time": "2027-01-01T23:00:00-05:00",
-              "title": "Newcastle Jets @ Wellington Phoenix",
-              "away": "Newcastle Jets",
-              "home": "Wellington Phoenix",
+              "time": "2027-01-02T07:30:00-05:00",
+              "title": "Galatasaray @ Fenerbahce",
+              "away": "Galatasaray",
+              "home": "Fenerbahce",
               "channels": [
-                "ESPN Select",
-                "ESPN Unlimited"
-              ],
-              "notes": [],
-              "venue": "Sky Stadium",
-              "raw": "https://www.livesportsontv.com/match/wellington-phoenix-newcastle-jets-1929887"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Tennis",
-      "leagues": [
-        {
-          "league": "United Cup",
-          "country": "International",
-          "gender": "mixed",
-          "events": [
-            {
-              "time": "2027-01-01T21:00:00-05:00",
-              "title": "United Cup",
-              "away": null,
-              "home": null,
-              "channels": [
-                "TSN+"
+                "DAZN US",
+                "DAZN Canada"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/united-cup-2006968"
+              "raw": "https://www.livesportsontv.com/match/fenerbahce-galatasaray-1945054"
             },
             {
-              "time": "2027-01-01T21:00:00-05:00",
-              "title": "Denmark @ Italy",
-              "away": "Denmark",
-              "home": "Italy",
+              "time": "2027-01-02T10:00:00-05:00",
+              "title": "Bahcesehir Kol. @ Turk Telekom",
+              "away": "Bahcesehir Kol.",
+              "home": "Turk Telekom",
               "channels": [
-                "T2"
+                "DAZN US",
+                "DAZN Canada"
               ],
               "notes": [],
               "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/italy-denmark-2010449"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Volleyball",
-      "leagues": [
-        {
-          "league": "League One Volleyball (LOVB)",
-          "country": "USA",
-          "gender": "female",
-          "events": [
-            {
-              "time": "2027-01-01T20:00:00-05:00",
-              "title": "LOVB Atlanta @ LOVB Madison",
-              "away": "LOVB Atlanta",
-              "home": "LOVB Madison",
-              "channels": [
-                "Fandango"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/lovb-madison-lovb-atlanta-1995361"
+              "raw": "https://www.livesportsontv.com/match/turk-telekom-bahcesehir-kol-1945057"
             }
           ]
         }
       ]
     }
   ],
-  "parsed_from": "jsonld:34 match pages"
+  "parsed_from": "jsonld:60 match pages"
 }
