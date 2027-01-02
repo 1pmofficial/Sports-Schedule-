@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:00:37.490598+00:00",
+  "generated_at": "2027-01-02T16:08:56.575503+00:00",
   "source": "https://www.livesportsontv.com",
   "timezone": "America/New_York",
   "total_events": 60,
@@ -52,7 +52,9 @@
                 "Sling TV",
                 "ESPN Unlimited",
                 "ABC",
-                "ESPN Deportes"
+                "ESPN Deportes",
+                "TSN+",
+                "TSN2"
               ],
               "notes": [],
               "venue": "Rose Bowl, Pasadena, CA",
@@ -76,7 +78,7 @@
               "raw": "https://www.livesportsontv.com/match/north-dakota-state-ohio-1972776"
             },
             {
-              "time": "2027-01-02T19:30:00-05:00",
+              "time": "2027-01-02T19:50:00-05:00",
               "title": "Iowa State @ LSU",
               "away": "Iowa State",
               "home": "LSU",
@@ -113,6 +115,7 @@
                 "TSN+",
                 "TSN3",
                 "RDS 2",
+                "CTV",
                 "DAZN Canada"
               ],
               "notes": [],
@@ -132,6 +135,7 @@
                 "TSN+",
                 "TSN3",
                 "RDS 2",
+                "CTV",
                 "DAZN Canada"
               ],
               "notes": [],
@@ -852,6 +856,24 @@
               "notes": [],
               "venue": "Amerant Bank Arena",
               "raw": "https://www.livesportsontv.com/match/florida-panthers-montreal-canadiens-1978719"
+            },
+            {
+              "time": "2027-01-02T15:30:00-05:00",
+              "title": "Edmonton Oilers @ Detroit Red Wings",
+              "away": "Edmonton Oilers",
+              "home": "Detroit Red Wings",
+              "channels": [
+                "ESPN Select",
+                "ESPN Unlimited",
+                "Detroit SportsNet",
+                "KMOV-TV",
+                "Sportsnet",
+                "Sportsnet NOW",
+                "Sportsnet+"
+              ],
+              "notes": [],
+              "venue": "Little Caesars Arena",
+              "raw": "https://www.livesportsontv.com/match/detroit-red-wings-edmonton-oilers-1978720"
             }
           ]
         },
@@ -882,7 +904,6 @@
                 "Sling TV",
                 "NHL Network",
                 "TSN+",
-                "RDS",
                 "TSN1",
                 "TSN5"
               ],
@@ -901,7 +922,6 @@
                 "ESPN Unlimited",
                 "NHL Network",
                 "TSN+",
-                "RDS",
                 "TSN4",
                 "TSN5",
                 "TSN 4K"
@@ -919,10 +939,8 @@
                 "Sling TV",
                 "NHL Network",
                 "TSN+",
-                "RDS",
                 "TSN1",
-                "TSN5",
-                "RDS Info"
+                "TSN5"
               ],
               "notes": [],
               "venue": "TBD",
@@ -939,7 +957,6 @@
                 "ESPN Unlimited",
                 "NHL Network",
                 "TSN+",
-                "RDS",
                 "TSN1",
                 "TSN4",
                 "TSN5",
@@ -961,19 +978,6 @@
           "country": "Turkiye",
           "gender": "male",
           "events": [
-            {
-              "time": "2027-01-02T07:30:00-05:00",
-              "title": "Galatasaray @ Fenerbahce",
-              "away": "Galatasaray",
-              "home": "Fenerbahce",
-              "channels": [
-                "DAZN US",
-                "DAZN Canada"
-              ],
-              "notes": [],
-              "venue": "TBD",
-              "raw": "https://www.livesportsontv.com/match/fenerbahce-galatasaray-1945054"
-            },
             {
               "time": "2027-01-02T10:00:00-05:00",
               "title": "Bahcesehir Kol. @ Turk Telekom",
